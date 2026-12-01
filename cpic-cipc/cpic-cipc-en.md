@@ -14,7 +14,7 @@ issued: 2026-11-03
 <style>
 .gc-more {
  background-color: #f2f2f2;   
- padding: 5px 15px 15px 15px;
+ padding: 5px 15px 5px 15px;
  }
 </style>
 <div class="row">
@@ -57,7 +57,7 @@ issued: 2026-11-03
 </section>
 <div class="gc-more">
 <section class="gc-srvinfo">
-<h2>Learn more</h2>
+<h2 class="h4">Learn more</h2>
 <h3><a href="faq-en.html">Frequently Asked Questions</a></h3>
 <p>Find more information about stolen property and what to do. </p> 
 </section>

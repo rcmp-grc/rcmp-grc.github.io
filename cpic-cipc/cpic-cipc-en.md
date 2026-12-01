@@ -57,7 +57,7 @@ issued: 2026-11-03
 </section>
 <div class="gc-more">
 <section class="gc-srvinfo">
-<h2 class="h4">Learn more</h2>
+<h2 class="h5">Learn more</h2>
 <h3><a href="faq-en.html">Frequently Asked Questions</a></h3>
 <p>Find more information about stolen property and what to do. </p> 
 </section>

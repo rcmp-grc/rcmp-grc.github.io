@@ -14,7 +14,7 @@ issued: 2026-11-03
 <style>
 .gc-more {
  background-color: #f2f2f2;   
- padding: 5px 15px 5px 15px;
+ padding: 0px 15px 0px 15px;
  }
 </style>
 <div class="row">

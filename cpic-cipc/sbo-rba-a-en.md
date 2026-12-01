@@ -136,5 +136,7 @@ margin: 18px 12px;
 </div></form></div>
 <footer class="panel-footer mrgn-lft-sm mrgn-rght-sm mrgn-bttm-lg mrgn-tp-md">
 <p><strong>No records</strong> were found matching <strong>XXX000000</strong> as of November 23, 2026.</p>
-<p><strong>1 record</strong> was found matching <strong>XXX00000000</strong> as of November 23, 2026.</p> <p>Please contact your <a href="https://rcmp.ca/en/corporate-information/rcmp-locations">local police</a> to confirm the information and ask for assistance. </p></footer>
+<p><strong>1 record</strong> was found matching <strong>XXX00000000</strong> as of November 23, 2026.</p> 
+<div class="alert alert-info">
+<p>Please contact your <a href="https://rcmp.ca/en/corporate-information/rcmp-locations">local police</a> to confirm the information and ask for assistance. </p></div></footer>
 </div></div>  

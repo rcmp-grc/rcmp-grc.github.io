@@ -103,7 +103,7 @@ margin: 18px 12px;
 <p>Transactions resulting from this search may be shared with law enforcement agencies upon request.</p>
 <p>To continue with your inquiry, you must agree to and accept these terms and conditions of use.</p>
 </div>		
-<label class="checkbox-row checkbox required mrgn-lft-lg" for="agree"><input id="agree" name="agree" type="checkbox" required value="1">&nbsp;<strong>I agree to the terms and conditions</strong> <strong class="required" aria-hidden="true">(required)</strong></label>
+<label class="checkbox-row checkbox required mrgn-lft-md" for="agree"><input id="agree" name="agree" type="checkbox" required value="1">&nbsp;<strong>I agree to the terms and conditions</strong> <strong class="required" aria-hidden="true">(required)</strong></label>
 </fieldset></div>
 <ul class="list-inline lst-spcd">	
 <li><button type="submit" value="Search" class="btn btn-danger mrgn-bttm-sm mrgn-lft-sm"><strong>Search</strong></button></li> <li><input type="reset" value="Reset search" class="btn btn-link show p-0 mrgn-lft-md mrgn-bttm-sm"></li>

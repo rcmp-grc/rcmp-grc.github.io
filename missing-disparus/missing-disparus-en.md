@@ -58,10 +58,7 @@ lang_url: missing-disparus-fr.html
   --rcmp-grey-light: #f3f2f1;
   --rcmp-grey-medium: #d8d8d8;
   --rcmp-white: #ffffff;
-  --hero-start: #1f2c40;
-  --hero-end: #404f6a;
-  --missing-blue-light: #e1e7f2;
-  --missing-blue-medium: #b1bbcc;
+
  }
     
     @layer base {
@@ -72,6 +69,9 @@ lang_url: missing-disparus-fr.html
       }
     
       body {
+          background: var(--rcmp-white);
+  font-family: "Lato", sans-serif;
+  color: var(--rcmp-black);
         min-width: 320px;
       }
     

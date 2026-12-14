@@ -51,13 +51,18 @@ lang_url: missing-disparus-fr.html
       font-weight: 400;
     }
     
-    :root {
-      color: #0b0c0c;
-      background: #ffffff;
-      font-family: "Noto Sans:Display Regular", Arial, sans-serif;
-      font-size: 18px;
-      font-variation-settings: "CTGR" 100, "wdth" 100;
-    }
+ :root {
+  --rcmp-red: #b50315;
+  --rcmp-gold: #ecb731;
+  --rcmp-black: #0b0c0c;
+  --rcmp-grey-light: #f3f2f1;
+  --rcmp-grey-medium: #d8d8d8;
+  --rcmp-white: #ffffff;
+  --hero-start: #1f2c40;
+  --hero-end: #404f6a;
+  --missing-blue-light: #e1e7f2;
+  --missing-blue-medium: #b1bbcc;
+ }
     
     @layer base {
       html {

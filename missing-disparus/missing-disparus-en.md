@@ -538,13 +538,13 @@ lang_url: missing-disparus-fr.html
 
 <!-- App -->
 
-  <!-- <section class="hero" aria-labelledby="campaign-title">
+  <section class="hero" aria-labelledby="campaign-title">
     <img src="runaway-prevention-banner.png" alt="">
     <div class="hero-overlay">
       <h2 id="campaign-title">November is Runaway Prevention Month</h2>
       <a class="hero-button" href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm" target="_blank" rel="noreferrer">Learn more</a>
     </div>
-  </section> -->
+  </section>
   <section>
     <div class="col-md-8">
       <p>

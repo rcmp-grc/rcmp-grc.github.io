@@ -521,10 +521,10 @@ lang_url: missing-disparus-fr.html
 
 
 <!-- CaseCard -->
-<article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
+<!--><article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
   <span class="case-badge">{item.badge}</span>
   <div class="case-image"><img class="{item.imageClass}" src="{item.image}" alt=""></div>
-  <a class="case-name" href="{item.href}" target="_blank" rel="noreferrer">{item.name}</a>
+  <a class="case-name" href="{item.href}">{item.name}</a>
   <dl class="case-details">
     <div>
       <dt>
@@ -534,38 +534,35 @@ lang_url: missing-disparus-fr.html
     </div>
   </dl>
 </article>
+-->
 
 <!-- App -->
-<main>
-  <header class="page-header">
-    <h1>Canada’s Missing</h1>
-    <p>View missing person cases from across Canada, submit information, and learn how to assist in the search for loved ones.</p>
-  </header>
-  <section class="hero" aria-labelledby="campaign-title">
-    <img src="/assets/348271c6fdd1a7b3.png" alt="">
+
+  <!-- <section class="hero" aria-labelledby="campaign-title">
+    <img src="runaway-prevention-banner.png" alt="">
     <div class="hero-overlay">
       <h2 id="campaign-title">November is Runaway Prevention Month</h2>
       <a class="hero-button" href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm" target="_blank" rel="noreferrer">Learn more</a>
     </div>
-  </section>
-  <section class="intro page-width">
-    <div class="intro-copy">
+  </section> -->
+  <section>
+    <div class="col-md-8">
       <p>
-        The <a href="https://canadasmissing.ca/about-ausujet/index-eng.htm" target="_blank" rel="noreferrer">National Centre for Missing Persons and Unidentified Remains</a> (NCMPUR) of the Royal Canadian Mounted Police (RCMP) is Canada&apos;s national centre that assists law enforcement, medical examiners and chief coroners with missing persons and unidentified remains investigations across the country.
+        The <a href="https://canadasmissing.ca/about-ausujet/index-eng.htm">National Centre for Missing Persons and Unidentified Remains</a> (NCMPUR) of the Royal Canadian Mounted Police (RCMP) is Canada&apos;s national centre that assists law enforcement, medical examiners and chief coroners with missing persons and unidentified remains investigations across the country.
       </p>
       <p>This website features profiles of missing persons and unidentified remains that have been published at the request of the primary investigator from either police, coroner or medical examiner agency. The lead investigator determines when and whether to publish a case.</p>
       <p>This website does not include a listing of profiles for all missing persons and unidentified remains in Canada.</p>
       <p>This site provides descriptions and images of missing persons, along with details about where they were last seen.</p>
       <p>Please review the cases and learn how to submit a tip. Investigators review every tip that comes in, and even a small detail could be the key to bringing another child home.</p>
-      <aside class="warning">
+      <section class="alert alert-warning">
         <h3>Content warning</h3>
         <p>Images and information contained in this website may be disturbing to some viewers. Reasonable effort has been made to present cases of unidentified remains in a way that is not offensive or uncomfortable for the viewer or disrespectful of the deceased.</p>
-      </aside>
+      </section>
     </div>
-    <aside class="topics">
+    <div class="col-md-4">
       <h3>Current topics</h3>
-      <a href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm" target="_blank" rel="noreferrer">Exploring the Phenomenon of Reported Runaways in Canada 2015 to 2021</a><a href="https://canadasmissing.ca/pubs/index-eng.htm" target="_blank" rel="noreferrer">Statistics - Fast Fact Sheet</a><a href="https://www.youtube.com/watch?v=zaqoHtMAniA" target="_blank" rel="noreferrer">Video: About the National Centre for Missing Persons and Unidentified Remains</a>
-    </aside>
+      <a href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm">Exploring the Phenomenon of Reported Runaways in Canada 2015 to 2021</a><a href="https://canadasmissing.ca/pubs/index-eng.htm">Statistics - Fast Fact Sheet</a><a href="https://www.youtube.com/watch?v=zaqoHtMAniA">Video: About the National Centre for Missing Persons and Unidentified Remains</a>
+    </div>
   </section>
   <section class="featured" aria-labelledby="featured-title">
     <div class="page-width">
@@ -573,9 +570,23 @@ lang_url: missing-disparus-fr.html
       <div class="carousel-viewport">
         <div class="case-track">
           <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
-            <span class="case-badge">{item.badge}</span>
-            <div class="case-image"><img class="{item.imageClass}" src="{item.image}" alt=""></div>
-            <a class="case-name" href="{item.href}" target="_blank" rel="noreferrer">{item.name}</a>
+            <span class="case-badge">Missing Person</span>
+            <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
+            <a class="case-name" href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
+            <dl class="case-details">
+              <div>
+                <ul>
+                  <li><strong>Born</strong> October 29, 1942</li>
+                  <li><strong>Missing since</strong> November 4, 1995</li>
+                  <li><strong>Missing from</strong> Kuuchisinivamiskahikan, QC</li>
+                </ul>
+              </div>
+            </dl>
+          </article>
+          <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
+            <span class="case-badge">Missing Child</span>
+            <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
+            <a class="case-name" href="{item.href}">{item.name}</a>
             <dl class="case-details">
               <div>
                 <dt>
@@ -596,14 +607,14 @@ lang_url: missing-disparus-fr.html
     <h2 id="focus-title">Focus on</h2>
     <div class="focus-grid">
       <div>
-        <a href="#">{group.title}</a>
+        <a href="#">Search current cases</a>
         <ul>
-          <li>{item}</li>
+          <li>Missing children</li>
+          <li>Missing adults</li>
+          <li>Unidentified remains</li>
+          <li>Associated persons</li>
+          <li>Search all cases</li>
         </ul>
       </div>
     </div>
   </section>
-  <footer>
-    <img src="/assets/f734c14c52c179c2.png" alt="Canada's Missing and Royal Canadian Mounted Police footer navigation">
-  </footer>
-</main>

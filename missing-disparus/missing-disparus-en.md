@@ -521,7 +521,7 @@ lang_url: missing-disparus-fr.html
 
 
 <!-- CaseCard -->
-<!--><article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
+<!--<article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
   <span class="case-badge">{item.badge}</span>
   <div class="case-image"><img class="{item.imageClass}" src="{item.image}" alt=""></div>
   <a class="case-name" href="{item.href}">{item.name}</a>

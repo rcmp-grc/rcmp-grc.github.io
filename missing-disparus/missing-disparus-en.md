@@ -33,8 +33,8 @@ lang_url: missing-disparus-fr.html
     
       body {
         background: var(--rcmp-white);
-        font-family: "Lato", sans-serif;
-        color: var(--rcmp-black);
+  font-family: "Lato", sans-serif;
+  color: var(--rcmp-black);
         min-width: 320px;
       }
     
@@ -109,7 +109,7 @@ lang_url: missing-disparus-fr.html
       padding: 32px max(8%, calc((100% - 1190px) / 2));
     }
     
-    /* .hero h2,
+    .hero h2,
     .featured h2,
     .focus h2 {
       font-family: "Noto Sans:Bold", Arial, sans-serif;
@@ -118,7 +118,7 @@ lang_url: missing-disparus-fr.html
       line-height: 29px;
       letter-spacing: -0.58px;
       font-variation-settings: "CTGR" 0, "wdth" 100;
-    } */
+    }
     
     .hero-button {
       flex: 0 0 234px;
@@ -364,9 +364,9 @@ lang_url: missing-disparus-fr.html
       padding-block: 34px 60px;
     }
     
-    /* .focus h2 {
+    .focus h2 {
       margin-bottom: 32px;
-    } */
+    }
     
     .focus-grid {
       display: grid;
@@ -456,11 +456,11 @@ lang_url: missing-disparus-fr.html
         padding: 24px 16px;
       }
     
-      /* .hero h2,
+      .hero h2,
       .featured h2,
       .focus h2 {
         font-size: 25px;
-      } */
+      }
     
       .hero-button {
         flex-basis: auto;
@@ -488,6 +488,24 @@ lang_url: missing-disparus-fr.html
 </style>
 
 
+<!-- CaseCard -->
+<!--<article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
+  <span class="case-badge">{item.badge}</span>
+  <div class="case-image"><img class="{item.imageClass}" src="{item.image}" alt=""></div>
+  <a class="case-name" href="{item.href}">{item.name}</a>
+  <dl class="case-details">
+    <div>
+      <dt>
+        <img src="/assets/{iconFiles[detail.icon as keyof typeof iconFiles]}" alt=""><strong>{detail.label}</strong>
+      </dt>
+      <dd>{detail.value}</dd>
+    </div>
+  </dl>
+</article>
+-->
+
+<!-- App -->
+
   <section class="hero" aria-labelledby="campaign-title">
     <img src="runaway-prevention-banner.png" alt="">
     <div class="hero-overlay">
@@ -505,7 +523,7 @@ lang_url: missing-disparus-fr.html
       <p>This site provides descriptions and images of missing persons, along with details about where they were last seen.</p>
       <p>Please review the cases and learn how to submit a tip. Investigators review every tip that comes in, and even a small detail could be the key to bringing another child home.</p>
       <section class="alert alert-warning">
-        <h3 class="h4">Content warning</h3>
+        <h3>Content warning</h3>
         <p>Images and information contained in this website may be disturbing to some viewers. Reasonable effort has been made to present cases of unidentified remains in a way that is not offensive or uncomfortable for the viewer or disrespectful of the deceased.</p>
       </section>
     </div>

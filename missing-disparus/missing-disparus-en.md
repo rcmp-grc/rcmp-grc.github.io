@@ -7,57 +7,20 @@ lang: en
 lang_url: missing-disparus-fr.html
 ---
 <style>
-    @import "tailwindcss";
-    
-    @font-face {
-      font-family: "Lato:Bold";
-      src: url("https://static.figma.com/font/Lato-Bold_1") format("woff2");
-      font-style: normal;
-      font-weight: 700;
-    }
-    
-    @font-face {
-      font-family: "Noto Sans:Bold";
-      src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2");
-      font-style: normal;
-      font-weight: 700;
-    }
-    
-    @font-face {
-      font-family: "Noto Sans:Display Bold";
-      src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2");
-      font-style: normal;
-      font-weight: 700;
-    }
-    
-    @font-face {
-      font-family: "Noto Sans:Display Regular";
-      src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2");
-      font-style: normal;
-      font-weight: 400;
-    }
-    
-    @font-face {
-      font-family: "Noto Sans:Medium";
-      src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2");
-      font-style: normal;
-      font-weight: 500;
-    }
-    
-    @font-face {
-      font-family: "Noto Sans:Regular";
-      src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2");
-      font-style: normal;
-      font-weight: 400;
-    }
     
  :root {
-  --rcmp-red: #b50315;
-  --rcmp-gold: #ecb731;
-  --rcmp-black: #0b0c0c;
-  --rcmp-grey-light: #f3f2f1;
-  --rcmp-grey-medium: #d8d8d8;
-  --rcmp-white: #ffffff;
+    --rcmp-red: #b50315;
+    --rcmp-red-dark: #82373e;
+    --rcmp-gold: #bea468;
+    --rcmp-gold-warn: #ecb731;
+    --rcmp-yellow: #f5d000;
+    --rcmp-black: #0b0c0c;
+    --rcmp-grey-dk: #505a5f;
+    --rcmp-grey-md: #b1b4b6;
+    --rcmp-grey-lt: #f3f2f1;
+    --rcmp-charcoil: #363636;
+    --rcmp-white: #fff;
+    --rcmp-focus: #fd0;
 
  }
     
@@ -69,9 +32,9 @@ lang_url: missing-disparus-fr.html
       }
     
       body {
-          background: var(--rcmp-white);
-  font-family: "Lato", sans-serif;
-  color: var(--rcmp-black);
+        background: var(--rcmp-white);
+        font-family: "Lato", sans-serif;
+        color: var(--rcmp-black);
         min-width: 320px;
       }
     
@@ -96,29 +59,29 @@ lang_url: missing-disparus-fr.html
       }
     }
     
-    .page-width {
+    /* .page-width {
       width: min(1190px, calc(100% - 48px));
       margin-inline: auto;
-    }
+    } */
     
-    .page-header {
-      border-top: 10px solid #82373e;
+    /* .page-header {
+      border-top: 10px solid var(--rcmp-red-dark);
       padding: 70px max(24px, calc((100% - 1190px) / 2)) 42px;
-    }
+    } */
     
-    .page-header h1 {
+    /* .page-header h1 {
       font-family: "Noto Sans:Bold", Arial, sans-serif;
       font-size: 50px;
       font-weight: 700;
       line-height: 1.25;
       letter-spacing: -1px;
       font-variation-settings: "CTGR" 0, "wdth" 100;
-    }
+    } */
     
-    .page-header p {
+    /* .page-header p {
       margin-top: 12px;
       letter-spacing: -0.36px;
-    }
+    } */
     
     .hero {
       position: relative;
@@ -136,7 +99,7 @@ lang_url: missing-disparus-fr.html
       position: absolute;
       inset: auto 0 0;
       min-height: 166px;
-      border-bottom: 8px solid #82373e;
+      border-bottom: 8px solid var(--rcmp-red-dark);
       background: rgb(11 12 12 / 80%);
       color: white;
       display: flex;
@@ -146,7 +109,7 @@ lang_url: missing-disparus-fr.html
       padding: 32px max(8%, calc((100% - 1190px) / 2));
     }
     
-    .hero h2,
+    /* .hero h2,
     .featured h2,
     .focus h2 {
       font-family: "Noto Sans:Bold", Arial, sans-serif;
@@ -155,12 +118,12 @@ lang_url: missing-disparus-fr.html
       line-height: 29px;
       letter-spacing: -0.58px;
       font-variation-settings: "CTGR" 0, "wdth" 100;
-    }
+    } */
     
     .hero-button {
       flex: 0 0 234px;
       border-radius: 6px;
-      background: #82373e;
+      background: var(--rcmp-red-dark);
       padding: 10px 16px;
       color: white;
       text-align: center;
@@ -233,7 +196,7 @@ lang_url: missing-disparus-fr.html
     }
     
     .featured {
-      border-block: 4px solid #82373e;
+      border-block: 4px solid var(--rcmp-red-dark);
       background: #f3f2f1;
       padding: 28px 0 34px;
     }
@@ -266,14 +229,14 @@ lang_url: missing-disparus-fr.html
     
     .case-card:hover,
     .case-card:focus {
-      border-color: #82373e;
+      border-color: var(--rcmp-red-dark);
       box-shadow: 0 8px 18px rgb(11 12 12 / 15%);
       transform: translateY(-3px);
       outline: none;
     }
     
     .case-card-selected {
-      border: 3px solid #82373e;
+      border: 3px solid var(--rcmp-red-dark);
       padding: 34px 22px;
     }
     
@@ -282,7 +245,7 @@ lang_url: missing-disparus-fr.html
       z-index: 1;
       top: -1px;
       left: -1px;
-      background: #82373e;
+      background: var(--rcmp-red-dark);
       color: white;
       padding: 0 32px;
       font-family: "Noto Sans:Bold", Arial, sans-serif;
@@ -401,9 +364,9 @@ lang_url: missing-disparus-fr.html
       padding-block: 34px 60px;
     }
     
-    .focus h2 {
+    /* .focus h2 {
       margin-bottom: 32px;
-    }
+    } */
     
     .focus-grid {
       display: grid;
@@ -493,11 +456,11 @@ lang_url: missing-disparus-fr.html
         padding: 24px 16px;
       }
     
-      .hero h2,
+      /* .hero h2,
       .featured h2,
       .focus h2 {
         font-size: 25px;
-      }
+      } */
     
       .hero-button {
         flex-basis: auto;
@@ -524,102 +487,86 @@ lang_url: missing-disparus-fr.html
     }
 </style>
 
-
-<!-- CaseCard -->
-<!--<article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
-  <span class="case-badge">{item.badge}</span>
-  <div class="case-image"><img class="{item.imageClass}" src="{item.image}" alt=""></div>
-  <a class="case-name" href="{item.href}">{item.name}</a>
-  <dl class="case-details">
-    <div>
-      <dt>
-        <img src="/assets/{iconFiles[detail.icon as keyof typeof iconFiles]}" alt=""><strong>{detail.label}</strong>
-      </dt>
-      <dd>{detail.value}</dd>
-    </div>
-  </dl>
-</article>
--->
-
-<!-- App -->
-
-  <section class="hero" aria-labelledby="campaign-title">
-    <img src="runaway-prevention-banner.png" alt="">
-    <div class="hero-overlay">
-      <h2 id="campaign-title">November is Runaway Prevention Month</h2>
-      <a class="hero-button" href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm" target="_blank" rel="noreferrer">Learn more</a>
-    </div>
-  </section>
-  <section>
-    <div class="col-md-8">
-      <p>
-        The <a href="https://canadasmissing.ca/about-ausujet/index-eng.htm">National Centre for Missing Persons and Unidentified Remains</a> (NCMPUR) of the Royal Canadian Mounted Police (RCMP) is Canada&apos;s national centre that assists law enforcement, medical examiners and chief coroners with missing persons and unidentified remains investigations across the country.
-      </p>
-      <p>This website features profiles of missing persons and unidentified remains that have been published at the request of the primary investigator from either police, coroner or medical examiner agency. The lead investigator determines when and whether to publish a case.</p>
-      <p>This website does not include a listing of profiles for all missing persons and unidentified remains in Canada.</p>
-      <p>This site provides descriptions and images of missing persons, along with details about where they were last seen.</p>
-      <p>Please review the cases and learn how to submit a tip. Investigators review every tip that comes in, and even a small detail could be the key to bringing another child home.</p>
-      <section class="alert alert-warning">
-        <h3>Content warning</h3>
-        <p>Images and information contained in this website may be disturbing to some viewers. Reasonable effort has been made to present cases of unidentified remains in a way that is not offensive or uncomfortable for the viewer or disrespectful of the deceased.</p>
-      </section>
-    </div>
-    <div class="col-md-4">
-      <h3>Current topics</h3>
-      <a href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm">Exploring the Phenomenon of Reported Runaways in Canada 2015 to 2021</a><a href="https://canadasmissing.ca/pubs/index-eng.htm">Statistics - Fast Fact Sheet</a><a href="https://www.youtube.com/watch?v=zaqoHtMAniA">Video: About the National Centre for Missing Persons and Unidentified Remains</a>
-    </div>
-  </section>
-  <section class="featured" aria-labelledby="featured-title">
-    <div class="page-width">
-      <h2 id="featured-title">Featured Cases</h2>
-      <div class="carousel-viewport">
-        <div class="case-track">
-          <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
-            <span class="case-badge">Missing Person</span>
-            <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
-            <a class="case-name" href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
-            <dl class="case-details">
-              <div>
-                <ul>
-                  <li><strong>Born</strong> October 29, 1942</li>
-                  <li><strong>Missing since</strong> November 4, 1995</li>
-                  <li><strong>Missing from</strong> Kuuchisinivamiskahikan, QC</li>
-                </ul>
-              </div>
-            </dl>
-          </article>
-          <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
-            <span class="case-badge">Missing Child</span>
-            <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
-            <a class="case-name" href="{item.href}">{item.name}</a>
-            <dl class="case-details">
-              <div>
-                <dt>
-                  <img src="/assets/{iconFiles[detail.icon as keyof typeof iconFiles]}" alt=""><strong>{detail.label}</strong>
-                </dt>
-                <dd>{detail.value}</dd>
-              </div>
-            </dl>
-          </article>
+<div>
+  
+    <section class="hero" aria-labelledby="campaign-title">
+      <img src="runaway-prevention-banner.png" alt="">
+      <div class="hero-overlay">
+        <h2 id="campaign-title">November is Runaway Prevention Month</h2>
+        <a class="hero-button" href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm" target="_blank" rel="noreferrer">Learn more</a>
+      </div>
+    </section>
+    <section>
+      <div class="col-md-8">
+        <p>
+          The <a href="https://canadasmissing.ca/about-ausujet/index-eng.htm">National Centre for Missing Persons and Unidentified Remains</a> (NCMPUR) of the Royal Canadian Mounted Police (RCMP) is Canada&apos;s national centre that assists law enforcement, medical examiners and chief coroners with missing persons and unidentified remains investigations across the country.
+        </p>
+        <p>This website features profiles of missing persons and unidentified remains that have been published at the request of the primary investigator from either police, coroner or medical examiner agency. The lead investigator determines when and whether to publish a case.</p>
+        <p>This website does not include a listing of profiles for all missing persons and unidentified remains in Canada.</p>
+        <p>This site provides descriptions and images of missing persons, along with details about where they were last seen.</p>
+        <p>Please review the cases and learn how to submit a tip. Investigators review every tip that comes in, and even a small detail could be the key to bringing another child home.</p>
+        <section class="alert alert-warning">
+          <h3 class="h4">Content warning</h3>
+          <p>Images and information contained in this website may be disturbing to some viewers. Reasonable effort has been made to present cases of unidentified remains in a way that is not offensive or uncomfortable for the viewer or disrespectful of the deceased.</p>
+        </section>
+      </div>
+      <div class="col-md-4">
+        <h3>Current topics</h3>
+        <a href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm">Exploring the Phenomenon of Reported Runaways in Canada 2015 to 2021</a><a href="https://canadasmissing.ca/pubs/index-eng.htm">Statistics - Fast Fact Sheet</a><a href="https://www.youtube.com/watch?v=zaqoHtMAniA">Video: About the National Centre for Missing Persons and Unidentified Remains</a>
+      </div>
+    </section>
+    <section class="featured" aria-labelledby="featured-title">
+      <div class="page-width">
+        <h2 id="featured-title">Featured Cases</h2>
+        <div class="carousel-viewport">
+          <div class="case-track">
+            <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
+              <span class="case-badge">Missing Person</span>
+              <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
+              <a class="case-name" href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
+              <dl class="case-details">
+                <div>
+                  <ul>
+                    <li><strong>Born</strong> October 29, 1942</li>
+                    <li><strong>Missing since</strong> November 4, 1995</li>
+                    <li><strong>Missing from</strong> Kuuchisinivamiskahikan, QC</li>
+                  </ul>
+                </div>
+              </dl>
+            </article>
+            <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
+              <span class="case-badge">Missing Child</span>
+              <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
+              <a class="case-name" href="{item.href}">{item.name}</a>
+              <dl class="case-details">
+                <div>
+                  <dt>
+                    <img src="/assets/{iconFiles[detail.icon as keyof typeof iconFiles]}" alt=""><strong>{detail.label}</strong>
+                  </dt>
+                  <dd>{detail.value}</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button aria-label="Show previous case"><img src="/assets/37e284ad5258eab9.svg" alt=""></button><button aria-label="Show next case"><img src="/assets/3afa78c1e5a0e4f6.svg" alt=""></button>
         </div>
       </div>
-      <div class="carousel-controls">
-        <button aria-label="Show previous case"><img src="/assets/37e284ad5258eab9.svg" alt=""></button><button aria-label="Show next case"><img src="/assets/3afa78c1e5a0e4f6.svg" alt=""></button>
+    </section>
+    <section class="focus page-width" aria-labelledby="focus-title">
+      <h2 id="focus-title">Focus on</h2>
+      <div class="focus-grid">
+        <div>
+          <a href="#">Search current cases</a>
+          <ul>
+            <li>Missing children</li>
+            <li>Missing adults</li>
+            <li>Unidentified remains</li>
+            <li>Associated persons</li>
+            <li>Search all cases</li>
+          </ul>
+        </div>
       </div>
-    </div>
-  </section>
-  <section class="focus page-width" aria-labelledby="focus-title">
-    <h2 id="focus-title">Focus on</h2>
-    <div class="focus-grid">
-      <div>
-        <a href="#">Search current cases</a>
-        <ul>
-          <li>Missing children</li>
-          <li>Missing adults</li>
-          <li>Unidentified remains</li>
-          <li>Associated persons</li>
-          <li>Search all cases</li>
-        </ul>
-      </div>
-    </div>
-  </section>
+    </section>
+</div>

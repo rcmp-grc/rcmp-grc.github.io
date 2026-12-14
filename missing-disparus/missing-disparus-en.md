@@ -487,86 +487,84 @@ lang_url: missing-disparus-fr.html
     }
 </style>
 
-<div>
-  
-    <section class="hero" aria-labelledby="campaign-title">
-      <img src="runaway-prevention-banner.png" alt="">
-      <div class="hero-overlay">
-        <h2 id="campaign-title">November is Runaway Prevention Month</h2>
-        <a class="hero-button" href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm" target="_blank" rel="noreferrer">Learn more</a>
-      </div>
-    </section>
-    <section>
-      <div class="col-md-8">
-        <p>
-          The <a href="https://canadasmissing.ca/about-ausujet/index-eng.htm">National Centre for Missing Persons and Unidentified Remains</a> (NCMPUR) of the Royal Canadian Mounted Police (RCMP) is Canada&apos;s national centre that assists law enforcement, medical examiners and chief coroners with missing persons and unidentified remains investigations across the country.
-        </p>
-        <p>This website features profiles of missing persons and unidentified remains that have been published at the request of the primary investigator from either police, coroner or medical examiner agency. The lead investigator determines when and whether to publish a case.</p>
-        <p>This website does not include a listing of profiles for all missing persons and unidentified remains in Canada.</p>
-        <p>This site provides descriptions and images of missing persons, along with details about where they were last seen.</p>
-        <p>Please review the cases and learn how to submit a tip. Investigators review every tip that comes in, and even a small detail could be the key to bringing another child home.</p>
-        <section class="alert alert-warning">
-          <h3 class="h4">Content warning</h3>
-          <p>Images and information contained in this website may be disturbing to some viewers. Reasonable effort has been made to present cases of unidentified remains in a way that is not offensive or uncomfortable for the viewer or disrespectful of the deceased.</p>
-        </section>
-      </div>
-      <div class="col-md-4">
-        <h3>Current topics</h3>
-        <a href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm">Exploring the Phenomenon of Reported Runaways in Canada 2015 to 2021</a><a href="https://canadasmissing.ca/pubs/index-eng.htm">Statistics - Fast Fact Sheet</a><a href="https://www.youtube.com/watch?v=zaqoHtMAniA">Video: About the National Centre for Missing Persons and Unidentified Remains</a>
-      </div>
-    </section>
-    <section class="featured" aria-labelledby="featured-title">
-      <div class="page-width">
-        <h2 id="featured-title">Featured Cases</h2>
-        <div class="carousel-viewport">
-          <div class="case-track">
-            <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
-              <span class="case-badge">Missing Person</span>
-              <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
-              <a class="case-name" href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
-              <dl class="case-details">
-                <div>
-                  <ul>
-                    <li><strong>Born</strong> October 29, 1942</li>
-                    <li><strong>Missing since</strong> November 4, 1995</li>
-                    <li><strong>Missing from</strong> Kuuchisinivamiskahikan, QC</li>
-                  </ul>
-                </div>
-              </dl>
-            </article>
-            <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
-              <span class="case-badge">Missing Child</span>
-              <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
-              <a class="case-name" href="{item.href}">{item.name}</a>
-              <dl class="case-details">
-                <div>
-                  <dt>
-                    <img src="/assets/{iconFiles[detail.icon as keyof typeof iconFiles]}" alt=""><strong>{detail.label}</strong>
-                  </dt>
-                  <dd>{detail.value}</dd>
-                </div>
-              </dl>
-            </article>
-          </div>
-        </div>
-        <div class="carousel-controls">
-          <button aria-label="Show previous case"><img src="/assets/37e284ad5258eab9.svg" alt=""></button><button aria-label="Show next case"><img src="/assets/3afa78c1e5a0e4f6.svg" alt=""></button>
+
+  <section class="hero" aria-labelledby="campaign-title">
+    <img src="runaway-prevention-banner.png" alt="">
+    <div class="hero-overlay">
+      <h2 id="campaign-title">November is Runaway Prevention Month</h2>
+      <a class="hero-button" href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm" target="_blank" rel="noreferrer">Learn more</a>
+    </div>
+  </section>
+  <section>
+    <div class="col-md-8">
+      <p>
+        The <a href="https://canadasmissing.ca/about-ausujet/index-eng.htm">National Centre for Missing Persons and Unidentified Remains</a> (NCMPUR) of the Royal Canadian Mounted Police (RCMP) is Canada&apos;s national centre that assists law enforcement, medical examiners and chief coroners with missing persons and unidentified remains investigations across the country.
+      </p>
+      <p>This website features profiles of missing persons and unidentified remains that have been published at the request of the primary investigator from either police, coroner or medical examiner agency. The lead investigator determines when and whether to publish a case.</p>
+      <p>This website does not include a listing of profiles for all missing persons and unidentified remains in Canada.</p>
+      <p>This site provides descriptions and images of missing persons, along with details about where they were last seen.</p>
+      <p>Please review the cases and learn how to submit a tip. Investigators review every tip that comes in, and even a small detail could be the key to bringing another child home.</p>
+      <section class="alert alert-warning">
+        <h3 class="h4">Content warning</h3>
+        <p>Images and information contained in this website may be disturbing to some viewers. Reasonable effort has been made to present cases of unidentified remains in a way that is not offensive or uncomfortable for the viewer or disrespectful of the deceased.</p>
+      </section>
+    </div>
+    <div class="col-md-4">
+      <h3>Current topics</h3>
+      <a href="https://canadasmissing.ca/pubs/2024/runaways-fugueurs-eng.htm">Exploring the Phenomenon of Reported Runaways in Canada 2015 to 2021</a><a href="https://canadasmissing.ca/pubs/index-eng.htm">Statistics - Fast Fact Sheet</a><a href="https://www.youtube.com/watch?v=zaqoHtMAniA">Video: About the National Centre for Missing Persons and Unidentified Remains</a>
+    </div>
+  </section>
+  <section class="featured" aria-labelledby="featured-title">
+    <div class="page-width">
+      <h2 id="featured-title">Featured Cases</h2>
+      <div class="carousel-viewport">
+        <div class="case-track">
+          <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
+            <span class="case-badge">Missing Person</span>
+            <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
+            <a class="case-name" href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
+            <dl class="case-details">
+              <div>
+                <ul>
+                  <li><strong>Born</strong> October 29, 1942</li>
+                  <li><strong>Missing since</strong> November 4, 1995</li>
+                  <li><strong>Missing from</strong> Kuuchisinivamiskahikan, QC</li>
+                </ul>
+              </div>
+            </dl>
+          </article>
+          <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
+            <span class="case-badge">Missing Child</span>
+            <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
+            <a class="case-name" href="{item.href}">{item.name}</a>
+            <dl class="case-details">
+              <div>
+                <dt>
+                  <img src="/assets/{iconFiles[detail.icon as keyof typeof iconFiles]}" alt=""><strong>{detail.label}</strong>
+                </dt>
+                <dd>{detail.value}</dd>
+              </div>
+            </dl>
+          </article>
         </div>
       </div>
-    </section>
-    <section class="focus page-width" aria-labelledby="focus-title">
-      <h2 id="focus-title">Focus on</h2>
-      <div class="focus-grid">
-        <div>
-          <a href="#">Search current cases</a>
-          <ul>
-            <li>Missing children</li>
-            <li>Missing adults</li>
-            <li>Unidentified remains</li>
-            <li>Associated persons</li>
-            <li>Search all cases</li>
-          </ul>
-        </div>
+      <div class="carousel-controls">
+        <button aria-label="Show previous case"><img src="/assets/37e284ad5258eab9.svg" alt=""></button><button aria-label="Show next case"><img src="/assets/3afa78c1e5a0e4f6.svg" alt=""></button>
       </div>
-    </section>
-</div>
+    </div>
+  </section>
+  <section class="focus page-width" aria-labelledby="focus-title">
+    <h2 id="focus-title">Focus on</h2>
+    <div class="focus-grid">
+      <div>
+        <a href="#">Search current cases</a>
+        <ul>
+          <li>Missing children</li>
+          <li>Missing adults</li>
+          <li>Unidentified remains</li>
+          <li>Associated persons</li>
+          <li>Search all cases</li>
+        </ul>
+      </div>
+    </div>
+  </section>

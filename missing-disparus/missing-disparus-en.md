@@ -116,6 +116,7 @@ lang_url: missing-disparus-fr.html
   }
 
   .hero-button {
+    margin-bottom: -32px;
     flex: 0 0 234px;
     border-radius: 6px;
     background: var(--rcmp-red-dark);
@@ -460,6 +461,7 @@ lang_url: missing-disparus-fr.html
     .hero-button {
       flex-basis: auto;
       width: 100%;
+      margin-bottom: -32px;
     }
 
     .case-track {

@@ -104,7 +104,7 @@ lang_url: missing-disparus-fr.html
     padding: 32px max(8%, calc((100% - 1190px) / 2));
   }
 
-  .hero h2,
+  /* .hero h2,
   .featured h2,
   .focus h2 {
     font-family: "Noto Sans:Bold", Arial, sans-serif;
@@ -113,7 +113,7 @@ lang_url: missing-disparus-fr.html
     line-height: 29px;
     letter-spacing: -0.58px;
     font-variation-settings: "CTGR" 0, "wdth" 100;
-  }
+  } */
 
   .hero-button {
     margin-bottom: -32px;
@@ -197,9 +197,9 @@ lang_url: missing-disparus-fr.html
     padding: 28px 0 34px;
   }
 
-  .featured h2 {
+  /* .featured h2 {
     margin-bottom: 24px;
-  }
+  } */
 
   .carousel-viewport {
     overflow: hidden;
@@ -360,9 +360,9 @@ lang_url: missing-disparus-fr.html
     padding-block: 34px 60px;
   }
 
-  .focus h2 {
+  /* .focus h2 {
     margin-bottom: 32px;
-  }
+  } */
 
   .focus-grid {
     display: grid;
@@ -452,11 +452,11 @@ lang_url: missing-disparus-fr.html
       padding: 24px 16px;
     }
 
-    .hero h2,
+    /* .hero h2,
     .featured h2,
     .focus h2 {
       font-size: 25px;
-    }
+    } */
 
     .hero-button {
       flex-basis: auto;
@@ -587,7 +587,7 @@ lang_url: missing-disparus-fr.html
 </section>
 
 <section class="focus page-width" aria-labelledby="focus-title">
-  <h2 id="focus-title">Focus on</h2>
+  <h2>Focus on</h2>
 
   <div class="focus-grid">
 

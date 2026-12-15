@@ -294,18 +294,29 @@ lang_url: missing-disparus-fr.html
     font-variation-settings: "CTGR" 0, "wdth" 100;
   } */
 
-  .case-details {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-    margin-top: 20px;
-  }
+.case-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.case-details > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  line-height: 1.5;
+}
 
   .case-details dt {
-    display: flex;
-    align-items: flex-end;
-    gap: 10px;
-  }
+  font-weight: 700;
+  margin: 0;
+}
+
+.case-details dd {
+  margin: 0;
+  color: #333;
+}
 
   .case-details dt img {
     width: 25px;
@@ -313,20 +324,20 @@ lang_url: missing-disparus-fr.html
     object-fit: cover;
   }
 
-  .case-details strong {
+  /* .case-details strong {
     font-family: "Noto Sans:Display Bold", Arial, sans-serif;
     font-weight: 700;
     line-height: 18px;
     letter-spacing: -0.36px;
     font-variation-settings: "CTGR" 100, "wdth" 100;
-  }
+  } */
 
-  .case-details dd {
+  /* .case-details dd {
     margin-top: 10px;
     color: #333;
     line-height: 1.25;
     letter-spacing: -0.36px;
-  }
+  } */
 
   .carousel-controls {
     display: flex;
@@ -556,22 +567,27 @@ lang_url: missing-disparus-fr.html
 
           <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
           <h4><a href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a></h4>
-          <dl class="case-details">
+<dl class="case-details">
+  <div>
+    <dt>Born</dt>
+    <dd>October 29, 1942</dd>
+  </div>
+  <div>
+    <dt>Missing since</dt>
+    <dd>November 4, 1995</dd>
+  </div>
+  <div>
+    <dt>Missing from</dt>
+    <dd>Kuuchisinivamiskahikan, QC</dd>
+  </div>
+</dl>
 
-            <div>
-              <ul>
-                <li><strong>Born</strong> October 29, 1942</li>
-                <li><strong>Missing since</strong> November 4, 1995</li>
-                <li><strong>Missing from</strong> Kuuchisinivamiskahikan, QC</li>
-              </ul>
-            </div>
-          </dl>
         </article>
         <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
           <span class="case-badge">Missing child</span>
 
           <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
-          <a class="h4" href="{item.href}">{item.name}</a>
+          <h4><a href="{item.href}">{item.name}</a></h4>
           <dl class="case-details">
 
             <div>

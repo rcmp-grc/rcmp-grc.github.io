@@ -236,6 +236,11 @@ lang_url: missing-disparus-fr.html
     padding: 34px 22px;
   }
 
+  .case-card a.h4 {
+    color: #1f497a;
+    text-decoration: underline;
+}
+
   .case-badge {
     position: absolute;
     z-index: 1;
@@ -276,7 +281,7 @@ lang_url: missing-disparus-fr.html
     transform: translate(-5.2%, -0.2%);
   } */
 
-  .case-name {
+  /* .case-name {
     display: block;
     margin-top: 24px;
     color: #1f497a;
@@ -287,7 +292,7 @@ lang_url: missing-disparus-fr.html
     letter-spacing: -0.438px;
     text-decoration: underline;
     font-variation-settings: "CTGR" 0, "wdth" 100;
-  }
+  } */
 
   .case-details {
     display: flex;
@@ -550,7 +555,7 @@ lang_url: missing-disparus-fr.html
           <span class="case-badge">Missing person</span>
 
           <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
-          <a class="h3" href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
+          <a class="h4" href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
           <dl class="case-details">
 
             <div>
@@ -566,7 +571,7 @@ lang_url: missing-disparus-fr.html
           <span class="case-badge">Missing child</span>
 
           <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
-          <a class="case-name" href="{item.href}">{item.name}</a>
+          <a class="h4" href="{item.href}">{item.name}</a>
           <dl class="case-details">
 
             <div>

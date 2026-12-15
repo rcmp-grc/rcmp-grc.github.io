@@ -109,7 +109,7 @@ lang_url: missing-disparus-fr.html
       padding: 32px max(8%, calc((100% - 1190px) / 2));
     }
     
-    .hero h2,
+    /* .hero h2,
     .featured h2,
     .focus h2 {
       font-family: "Noto Sans:Bold", Arial, sans-serif;
@@ -118,7 +118,7 @@ lang_url: missing-disparus-fr.html
       line-height: 29px;
       letter-spacing: -0.58px;
       font-variation-settings: "CTGR" 0, "wdth" 100;
-    }
+    } */
     
     .hero-button {
       flex: 0 0 234px;
@@ -128,7 +128,7 @@ lang_url: missing-disparus-fr.html
       color: white;
       text-align: center;
       text-decoration: none;
-      font-family: "Noto Sans:Medium", Arial, sans-serif;
+      /* font-family: "Noto Sans:Medium", Arial, sans-serif; */
       font-size: 20px;
       font-weight: 500;
       line-height: 28px;
@@ -142,6 +142,7 @@ lang_url: missing-disparus-fr.html
     }
     
     .intro {
+      background: var(--rcmp-white)
       display: grid;
       grid-template-columns: 2fr 1fr;
       gap: 30px;
@@ -514,7 +515,7 @@ lang_url: missing-disparus-fr.html
     </div>
   </section>
   <section>
-    <div class="col-md-8">
+    <div class="col-md-8 mrgn-tp-lg">
       <p>
         The <a href="https://canadasmissing.ca/about-ausujet/index-eng.htm">National Centre for Missing Persons and Unidentified Remains</a> (NCMPUR) of the Royal Canadian Mounted Police (RCMP) is Canada&apos;s national centre that assists law enforcement, medical examiners and chief coroners with missing persons and unidentified remains investigations across the country.
       </p>

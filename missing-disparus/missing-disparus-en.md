@@ -98,11 +98,10 @@ lang_url: missing-disparus-fr.html
     background: rgb(11 12 12 / 80%);
     color: white;
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-end;
-    gap: 20px;
-    padding: 24px max(8%, calc((100% - 1190px) / 2));
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 32px max(8%, calc((100% - 1190px) / 2));
   }
 
   .hero h2,

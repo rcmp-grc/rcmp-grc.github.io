@@ -98,10 +98,11 @@ lang_url: missing-disparus-fr.html
     background: rgb(11 12 12 / 80%);
     color: white;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-    padding: 32px max(8%, calc((100% - 1190px) / 2));
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 20px;
+    padding: 24px max(8%, calc((100% - 1190px) / 2));
   }
 
   .hero h2,
@@ -536,16 +537,16 @@ lang_url: missing-disparus-fr.html
   </div>
 </div>
 
-<section class="featured" aria-labelledby="featured-title">
+<section class="featured">
 
   <div class="page-width">
-    <h2 id="featured-title">Featured Cases</h2>
+    <h2>Featured Cases</h2>
 
     <div class="carousel-viewport">
 
       <div class="case-track">
         <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
-          <span class="case-badge">Missing Person</span>
+          <span class="case-badge">Missing person</span>
 
           <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
           <a class="case-name" href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
@@ -561,7 +562,7 @@ lang_url: missing-disparus-fr.html
           </dl>
         </article>
         <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
-          <span class="case-badge">Missing Child</span>
+          <span class="case-badge">Missing child</span>
 
           <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
           <a class="case-name" href="{item.href}">{item.name}</a>

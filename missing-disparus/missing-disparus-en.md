@@ -109,7 +109,7 @@ lang_url: missing-disparus-fr.html
       padding: 32px max(8%, calc((100% - 1190px) / 2));
     }
     
-    /* .hero h2,
+    .hero h2,
     .featured h2,
     .focus h2 {
       font-family: "Noto Sans:Bold", Arial, sans-serif;
@@ -118,7 +118,7 @@ lang_url: missing-disparus-fr.html
       line-height: 29px;
       letter-spacing: -0.58px;
       font-variation-settings: "CTGR" 0, "wdth" 100;
-    } */
+    }
     
     .hero-button {
       flex: 0 0 234px;

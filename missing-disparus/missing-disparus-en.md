@@ -194,7 +194,7 @@ lang_url: missing-disparus-fr.html
   .featured {
     border-block: 4px solid var(--rcmp-red-dark);
     background: #f3f2f1;
-    padding: 28px 0 34px;
+    padding: 0 0 34px;
   }
 
   /* .featured h2 {

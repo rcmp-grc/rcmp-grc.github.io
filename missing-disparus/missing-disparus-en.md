@@ -114,7 +114,6 @@ lang_url: missing-disparus-fr.html
     letter-spacing: -0.58px;
     font-variation-settings: "CTGR" 0, "wdth" 100;
   } */
-
   .hero-button {
     margin-bottom: -32px;
     flex: 0 0 234px;
@@ -200,7 +199,6 @@ lang_url: missing-disparus-fr.html
   /* .featured h2 {
     margin-bottom: 24px;
   } */
-
   .carousel-viewport {
     overflow: hidden;
     padding: 8px 2px;
@@ -239,7 +237,7 @@ lang_url: missing-disparus-fr.html
   .case-card a.h4 {
     color: #1f497a;
     text-decoration: underline;
-}
+  }
 
   .case-badge {
     position: absolute;
@@ -274,13 +272,11 @@ lang_url: missing-disparus-fr.html
     object-position: center 8%;
     transform: translateY(-7.8%);
   } */
-
   /* .case-image .portrait-lori {
     width: 109.5%;
     height: 156.7%;
     transform: translate(-5.2%, -0.2%);
   } */
-
   /* .case-name {
     display: block;
     margin-top: 24px;
@@ -293,30 +289,29 @@ lang_url: missing-disparus-fr.html
     text-decoration: underline;
     font-variation-settings: "CTGR" 0, "wdth" 100;
   } */
+  .case-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 20px;
+  }
 
-.case-details {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-top: 20px;
-}
-
-.case-details > div {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 5px;
-  line-height: .5;
-}
+  .case-details>div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    line-height: 1.5;
+  }
 
   .case-details dt {
-  font-weight: 700;
-  margin: 0;
-}
+    font-weight: 700;
+    margin: 0;
+  }
 
-.case-details dd {
-  margin: 0;
-  color: #333;
-}
+  .case-details dd {
+    margin: 0;
+    color: #333;
+  }
 
   .case-details dt img {
     width: 25px;
@@ -331,14 +326,12 @@ lang_url: missing-disparus-fr.html
     letter-spacing: -0.36px;
     font-variation-settings: "CTGR" 100, "wdth" 100;
   } */
-
   /* .case-details dd {
     margin-top: 10px;
     color: #333;
     line-height: 1.25;
     letter-spacing: -0.36px;
   } */
-
   .carousel-controls {
     display: flex;
     justify-content: space-between;
@@ -379,7 +372,6 @@ lang_url: missing-disparus-fr.html
   /* .focus h2 {
     margin-bottom: 32px;
   } */
-
   .focus-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -473,7 +465,6 @@ lang_url: missing-disparus-fr.html
     .focus h2 {
       font-size: 25px;
     } */
-
     .hero-button {
       flex-basis: auto;
       width: 100%;
@@ -567,34 +558,86 @@ lang_url: missing-disparus-fr.html
 
           <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
           <h4><a href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a></h4>
-<dl class="case-details">
-  <div>
-    <dt>Born</dt>
-    <dd>October 29, 1942</dd>
-  </div>
-  <div>
-    <dt>Missing since</dt>
-    <dd>November 4, 1995</dd>
-  </div>
-  <div>
-    <dt>Missing from</dt>
-    <dd>Kuuchisinivamiskahikan, QC</dd>
-  </div>
-</dl>
-
-        </article>
-        <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
-          <span class="case-badge">Missing child</span>
-
-          <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
-          <h4><a href="{item.href}">{item.name}</a></h4>
           <dl class="case-details">
 
             <div>
-              <dt>
-                <img src="/assets/{iconFiles[detail.icon as keyof typeof iconFiles]}" alt=""><strong>{detail.label}</strong>
-              </dt>
-              <dd>{detail.value}</dd>
+              <dt>Born</dt>
+              <dd>October 29, 1942</dd>
+            </div>
+
+            <div>
+              <dt>Missing since</dt>
+              <dd>November 4, 1995</dd>
+            </div>
+
+            <div>
+              <dt>Missing from</dt>
+              <dd>Kuuchisinivamiskahikan, QC</dd>
+            </div>
+          </dl>
+        </article>
+        <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
+        <span class="case-badge">Missing child</span>
+
+        <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
+        <h4><a href="{item.href}">KASPRICK, Lori Lee</a></h4>
+        <dl class="case-details">
+
+          <div>
+            <dt>Born</dt>
+            <dd>1961</dd>
+          </div>
+
+          <div>
+            <dt>Missing since</dt>
+            <dd>September 1, 1976</dd>
+          </div>
+
+          <div>
+            <dt>Missing from</dt>
+            <dd>Mundare, Alberta</dd>
+          </div>
+        </dl>
+        </article>
+                <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
+        <span class="case-badge">Unidentified remains</span>
+
+        <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
+        <h4><a href="{item.href}">Male, 50 to 65</a></h4>
+        <dl class="case-details">
+
+          <div>
+            <dt>Discovered on</dt>
+            <dd>May 2, 1980</dd>
+          </div>
+
+          <div>
+            <dt>Discovered at</dt>
+            <dd>Mission, British Columbia</dd>
+          </div>
+
+        </dl>
+        </article>
+        <article class="case-card {selected ? &quot;case-card-selected&quot; : &quot;&quot;}" tabindex="0">
+          <span class="case-badge">Missing person</span>
+
+          <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
+          <h4><a href="{item.href}">SALAMANDYK, Patricia Janice</a></h4>
+          <dl class="case-details">
+
+            <div>
+              <dt>Born</dt>
+              <dd>1955</dd>
+            </div>
+
+            <div>
+              <dt>Missing since</dt>
+              <dd>June 1, 1972</dd>
+            </div>
+
+            <div>
+              <dt>Missing from</dt>
+              <dd>Spruce Grove, Parkland County, Alberta</dd>
             </div>
           </dl>
         </article>
@@ -620,6 +663,35 @@ lang_url: missing-disparus-fr.html
         <li>Unidentified remains</li>
         <li>Associated persons</li>
         <li>Search all cases</li>
+      </ul>
+    </div>
+
+    <div>
+      <a href="#">Reporting</a>
+      <ul>
+        <li>Report a missing person or unidentified remains</li>
+        <li>Report a sighting of a missing person</li>
+        <li>Submit a tip</li>
+      </ul>
+    </div>
+
+    <div>
+      <a href="#">Specialized services</a>
+      <ul>
+        <li>Computer photo age progression</li>
+        <li>Travel reunification services</li>
+        <li>Facial approximation</li>
+      </ul>
+    </div>
+
+    <div>
+      <a href="#">Partnerships</a>
+      <ul>
+        <li>AMBER Alert</li>
+        <li>Our Missing Children</li>
+        <li>Canadian Benefit for Parents of Young Victims of Crime</li>
+        <li>Identified Programs</li>
+        <li>International Partners</li>
       </ul>
     </div>
   </div>

@@ -216,8 +216,8 @@ lang_url: missing-disparus-fr.html
     position: relative;
     flex: 0 0 348px;
     min-height: 750px;
-    border: 1px solid #8c8c8c;
-    background: #fff;
+    border: 1px solid var(--rcmp-grey-dk);
+    background: var(--rcmp-white);
     padding: 36px 24px;
     cursor: pointer;
     transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
@@ -263,18 +263,18 @@ lang_url: missing-disparus-fr.html
     object-fit: cover;
   }
 
-  .case-image .portrait-bonnie,
+  /* .case-image .portrait-bonnie,
   .case-image .portrait-patricia {
     height: 143.13%;
     object-position: center 8%;
     transform: translateY(-7.8%);
-  }
+  } */
 
-  .case-image .portrait-lori {
+  /* .case-image .portrait-lori {
     width: 109.5%;
     height: 156.7%;
     transform: translate(-5.2%, -0.2%);
-  }
+  } */
 
   .case-name {
     display: block;
@@ -550,7 +550,7 @@ lang_url: missing-disparus-fr.html
           <span class="case-badge">Missing person</span>
 
           <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
-          <a class="case-name" href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
+          <a class="h3" href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
           <dl class="case-details">
 
             <div>

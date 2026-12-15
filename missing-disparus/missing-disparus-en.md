@@ -555,7 +555,7 @@ lang_url: missing-disparus-fr.html
           <span class="case-badge">Missing person</span>
 
           <div class="case-image"><img class="{item.imageClass}" src="https://via.placeholder.com/300x300" alt=""></div>
-          <a class="h4" href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
+          <h4><a href="{item.href}">AINSLIE LAFRAMBOISE, Bonnie Shirley</a></h4>
           <dl class="case-details">
 
             <div>

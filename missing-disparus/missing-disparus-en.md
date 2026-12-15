@@ -305,7 +305,7 @@ lang_url: missing-disparus-fr.html
   display: flex;
   flex-wrap: wrap;
   gap: 5px;
-  line-height: 1;
+  line-height: .5;
 }
 
   .case-details dt {

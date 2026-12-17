@@ -73,7 +73,7 @@ lang_url: missing-disparus-fr.html
     aspect-ratio: 16 / 9;
     justify-content: center;
     align-items: center;
-    background-color: var(--rcmp-gold);
+    background-color: var(--rcmp-grey-lt);
     margin: 0 0px;
     padding: 0;
     min-height: 205px;
@@ -101,24 +101,62 @@ lang_url: missing-disparus-fr.html
     margin: 0;
     line-height: 1.5;
 }
+/* Physical description */
+
+.rcmp-missing-details {
+    width: 100%;
+    padding: 10px 0;
+}
+
+.rcmp-missing-details dl {
+    margin: 0;
+}
+
+.rcmp-missing-details-row {
+    display: grid;
+    grid-template-columns: 36% 64%;
+    padding: 9px 0;
+    align-items: start;
+}
+
+.rcmp-missing-details dt {
+    font-weight: 700;
+    margin: 0;
+}
+
+.rcmp-missing-details dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Responsive layout */
+
+@media (max-width: 767px) {
+    .rcmp-missing-details {
+        margin-top: 25px;
+    }
+}
+
+
+
+
+
  </style>
 <!-- <h1>Bonnie Shirley AINSLIE LAFRAMBOISE</h1> -->
 <p class="lead mrgn-tp-0 mrgn-bttm-lg">Case reference: 2020008707
 <br>Missing from: Toronto, ON</p>
 
 <div class="row">
+
   <div class="col-md-6 col-sm-12">
 
     <div class="rcmp-missing-card">
-
       <span class="rcmp-missing-card-label">
         Missing person
       </span>
 
       <div class="rcmp-missing-card-image">
-        <img src="https://dummyimage.com/365x205/000000/FFFFFF.png"
-             alt="Bonnie Anise Laframboise"
-             class="img-responsive">
+        <img src="https://dummyimage.com/365x205/000000/FFFFFF.png" alt="Bonnie Anise Laframboise" class="img-responsive">
       </div>
 
       <div class="rcmp-missing-card-content">
@@ -130,9 +168,80 @@ lang_url: missing-disparus-fr.html
           tell him she was lost.
         </p>
       </div>
-
     </div>
+  </div>
 
+  <div class="col-md-6 col-sm-12">
+
+    <section class="rcmp-missing-details" aria-label="Physical description">
+      <dl>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Alias</dt>
+          <dd>Shirley Laframboise</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Missing since</dt>
+          <dd>June 23, 1978</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Year of birth</dt>
+          <dd>1951</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Age at disappearance</dt>
+          <dd>26</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Gender</dt>
+          <dd>Female</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Bio group</dt>
+          <dd>Indigenous (First Nations, Inuit, Métis)</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Eyes</dt>
+          <dd>Blue</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Hair</dt>
+          <dd>Red, long</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Teeth</dt>
+          <dd>Good</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Height</dt>
+          <dd>155 cm (5 ft 1 in)</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Weight</dt>
+          <dd>64 kg (141.1 lbs)</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Build</dt>
+          <dd>Heavy</dd>
+        </div>
+
+        <div class="rcmp-missing-details-row">
+          <dt>Complexion</dt>
+          <dd>Light/Fair</dd>
+        </div>
+      </dl>
+    </section>
   </div>
 </div>
  <!-- <div class="gcds-card">

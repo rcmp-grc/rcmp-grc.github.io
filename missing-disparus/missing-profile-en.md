@@ -135,7 +135,7 @@ lang_url: missing-disparus-fr.html
 
 .rcmp-missing-card {
     position: relative;
-    width: 100%;
+    /* width: 100%; */
     /* background: var(--rcmp-white); */
     border: 1px solid #0b0c0c;
     /* border-radius: 12px; */

@@ -426,7 +426,7 @@ lang_url: missing-disparus-fr.html
   <!-- Image gallery -->
 
   <div class="col-md-6 col-sm-12">
-  <section class=" wb-lbx lbx-gal" id="s1-1">
+  <section class="wb-lbx lbx-gal" id="Image gallery">
 	<h2>Image gallery</h2>
 	<ul class="list-inline">
 		<li class="mrgn-bttm-md">

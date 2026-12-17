@@ -22,6 +22,14 @@ lang_url: missing-disparus-fr.html
     --rcmp-focus: #fd0;
  }
 
+ .lead {
+    color: var(--c-black);
+    text-transform: uppercase;
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 300;
+}
+
 <!--gcds-card-->
 
 @layer reset, default, link, hover, focus;
@@ -43,7 +51,7 @@ lang_url: missing-disparus-fr.html
 }
 
 @layer default {
-  :host .gcds-card {
+  .gcds-card {
     background-color: var(--rcmp-white);
     display: block;
     padding: var(--rcmp-white);
@@ -52,7 +60,7 @@ lang_url: missing-disparus-fr.html
     position: relative;
     border: var(--rcmp-red-dark);
     overflow: hidden;
-    max-width: var(--gcds-card-max-width);
+    max-width: 34.125rem;
 
     .gcds-badge {
       background-color: var(--rcmp-red-dark);
@@ -148,7 +156,7 @@ lang_url: missing-disparus-fr.html
 
  </style>
 <h1>Bonnie Shirley AINSLIE LAFRAMBOISE</h1>
-<p class="wb-rd lead mrgn-tp-0 mrgn-bttm-0">Case reference: 2020008707
+<p class="lead mrgn-tp-0 mrgn-bttm-0">Case reference: 2020008707
 </br>Missing from: Toronto, ON</p>
 
 

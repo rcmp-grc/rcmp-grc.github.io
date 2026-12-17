@@ -32,7 +32,7 @@ lang_url: missing-disparus-fr.html
     font-weight: 300;
 }
 
-<!--gcds-card-->
+/*gcds-card*/
 /*
 
 
@@ -113,20 +113,16 @@ lang_url: missing-disparus-fr.html
   }
 }
 */
-<!--new-->
+/*new*/
 /* Missing person card */
 
 .rcmp-missing-card {
     position: relative;
-    /* width: 100%; */
-    /* background: var(--rcmp-white); */
-    border: 1px solid #0b0c0c !important;
-    /* border-radius: 12px; */
-    /* overflow: hidden; */
-    /* margin-bottom: 20px; */
-    /* box-sizing: border-box; */
-    /* box-shadow: 0 0.125rem 0.5rem 0.125rem #00000010; */
-    /* margin: 10px 0 25px; */
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border: 2px solid #0b0c0c;
     padding: 2rem;
 
 }
@@ -178,7 +174,7 @@ lang_url: missing-disparus-fr.html
 }
 
 
-<!--figma-->
+/*figma*/
 /* 
 
 @layer base {

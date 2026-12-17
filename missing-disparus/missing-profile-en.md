@@ -190,7 +190,7 @@ lang_url: missing-disparus-fr.html
     padding: 10px 15px;
 }
 
-.rcmp-gallery-item {
+.missing-person-gallery {
     display: block;
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -251,7 +251,7 @@ lang_url: missing-disparus-fr.html
       </span>
 
       <div class="rcmp-missing-card-image">
-        <img src="" alt="Bonnie Anise Laframboise" class="img-responsive">
+        <img src="missing-person-profile-16x9.jpg" alt="Bonnie Anise Laframboise" class="img-responsive">
       </div>
 
       <div class="rcmp-missing-card-content">
@@ -425,53 +425,56 @@ lang_url: missing-disparus-fr.html
   </div>
   <!-- Image gallery -->
 
-<div class="col-md-6 col-sm-12">
+ <div class="col-md-6 col-sm-12">
 
-  <section class="wb-lbx lbx-gal rcmp-profile-section"
-           id="image-gallery"
-           aria-labelledby="gallery-title">
+        <section class="rcmp-profile-section"
+                 aria-labelledby="gallery-title">
 
-    <h2 id="gallery-title">Image gallery</h2>
+            <h2 id="gallery-title">Image gallery</h2>
 
-    <ul class="list-inline rcmp-image-gallery">
+            <div class="rcmp-image-gallery">
 
-      <li class="mrgn-bttm-md">
-        <a href="image-1.jpg" title="Portrait photograph">
-          <img src="image-01-sm.jpg"
-               alt="Portrait photograph"
-               class="img-responsive">
-        </a>
-      </li>
+                <a class="rcmp-gallery-item"
+                   href="missing-person-gallery-1.jpg"
+                   aria-label="View image 1">
 
-      <li class="mrgn-bttm-md">
-        <a href="image-2.jpg" title="Additional portrait photograph">
-          <img src="image-02-sm.jpg"
-               alt="Additional portrait photograph"
-               class="img-responsive">
-        </a>
-      </li>
+                    <img src="missing-person-gallery-1.jpg"
+                         alt="Portrait photograph">
 
-      <li class="mrgn-bttm-md">
-        <a href="image-3.jpg" title="Mobile phone">
-          <img src="image-03-sm.jpg"
-               alt="Mobile phone"
-               class="img-responsive">
-        </a>
-      </li>
+                </a>
 
-      <li class="mrgn-bttm-md">
-        <a href="image-4.jpg" title="Purple purse">
-          <img src="image-04-sm.jpg"
-               alt="Purple purse"
-               class="img-responsive">
-        </a>
-      </li>
+                <a class="rcmp-gallery-item"
+                   href="missing-person-gallery-2.jpg"
+                   aria-label="View image 2">
 
-    </ul>
+                    <img src="missing-person-gallery-2.jpg"
+                         alt="Additional portrait photograph">
 
-  </section>
+                </a>
 
-</div>
+                <a class="rcmp-gallery-item"
+                   href="missing-person-gallery-3.jpg"
+                   aria-label="View image 3">
+
+                    <img src="missing-person-gallery-3.jpg"
+                         alt="Mobile phone">
+
+                </a>
+
+                <a class="rcmp-gallery-item"
+                   href="missing-person-gallery-4.jpg"
+                   aria-label="View image 4">
+
+                    <img src="missing-person-gallery-4.jpg"
+                         alt="Purple purse">
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </div>
 </div>
 <!-- Reporting -->
 

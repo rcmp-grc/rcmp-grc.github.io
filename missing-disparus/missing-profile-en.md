@@ -42,23 +42,27 @@ lang_url: missing-disparus-fr.html
     box-sizing: border-box;
     background-color: #ffffff;
     border: 2px solid var(--rcmp-red-dark);
+    border-radius: 25px;
     padding: 2.25rem 1.5rem;
     overflow: hidden;
-    outline: 1px var(--rcmp-red-dark) solid;
-    outline-offset: -1px;
 
 }
 
 /* Category label */
 
 .rcmp-missing-card-label {
+    position: absolute;
+    top: 0;
+    left: 0;
     display: inline-block;
     background-color: var(--rcmp-red-dark);
     color: var(--rcmp-white);
     font-size: 0.85em;
     font-weight: 700;
-    padding: 5px 15px;
-    border-radius: 0 0 4px 0;
+    line-height: 28px;
+    padding: 0 32px;
+    border-radius: 0;
+    z-index: 1;
 }
 
 /* Image container */

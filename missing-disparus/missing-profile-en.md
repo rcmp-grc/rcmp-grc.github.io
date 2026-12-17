@@ -137,7 +137,102 @@ lang_url: missing-disparus-fr.html
     }
 }
 
+/* Clothing and features / Image gallery */
 
+.rcmp-profile-sections {
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.rcmp-profile-section {
+    width: 100%;
+}
+
+.rcmp-profile-section h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--rcmp-red-dark);
+}
+
+/* Clothing and features */
+
+.rcmp-clothing-details {
+    margin: 0;
+}
+
+.rcmp-clothing-row {
+    display: grid;
+    grid-template-columns: 36% 64%;
+    padding: 7px 0;
+    align-items: start;
+}
+
+.rcmp-clothing-row dt {
+    font-weight: 700;
+    margin: 0;
+}
+
+.rcmp-clothing-row dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Image gallery */
+
+.rcmp-image-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    max-width: 360px;
+    padding: 10px 15px;
+}
+
+.rcmp-gallery-item {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background-color: var(--rcmp-grey-lt);
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+}
+
+.rcmp-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.rcmp-gallery-item:hover {
+    outline: 2px solid var(--rcmp-red-dark);
+    outline-offset: 2px;
+}
+
+.rcmp-gallery-item:focus-visible {
+    outline: 3px solid var(--rcmp-focus);
+    outline-offset: 3px;
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+    .rcmp-profile-sections {
+        margin-top: 25px;
+    }
+
+    .rcmp-profile-section {
+        margin-bottom: 30px;
+    }
+
+    .rcmp-image-gallery {
+        padding: 10px 0;
+    }
+}
 
 
 
@@ -243,6 +338,153 @@ lang_url: missing-disparus-fr.html
       </dl>
     </section>
   </div>
+</div>
+
+<!-- Clothing and features / Image gallery -->
+
+<div class="row rcmp-profile-sections">
+
+    <!-- Clothing and features -->
+
+    <div class="col-md-6 col-sm-12">
+
+        <section class="rcmp-profile-section"
+                 aria-labelledby="clothing-title">
+
+            <h2 id="clothing-title">Clothing and features</h2>
+
+            <dl class="rcmp-clothing-details">
+
+                <div class="rcmp-clothing-row">
+                    <dt>Belt</dt>
+                    <dd>Dark blue, Gold buckle</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Blouse</dt>
+                    <dd>Light blue, Dark blue flowers</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Pants</dt>
+                    <dd>Black, Denim</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Hat</dt>
+                    <dd>Orange, Dark blue flowers</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Socks</dt>
+                    <dd>Orange, Blue stripes</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Shoes</dt>
+                    <dd>Dark blue, Light blue stripes</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Vest</dt>
+                    <dd>Dark blue, Orange flowers</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Glasses</dt>
+                    <dd>Gold</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Purse</dt>
+                    <dd>Purple, Leather, GUESS</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Other</dt>
+                    <dd>Blackberry cell phone, model 8230 flip phone</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Amputation</dt>
+                    <dd>Right middle finger</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Broken bones</dt>
+                    <dd>Right little finger</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Deformity</dt>
+                    <dd>Right index finger. Previously broken and healed in a deformed position</dd>
+                </div>
+
+                <div class="rcmp-clothing-row">
+                    <dt>Tattoo</dt>
+                    <dd>Right Shoulder, BONNY + BRIAN</dd>
+                </div>
+
+            </dl>
+
+        </section>
+
+    </div>
+
+
+    <!-- Image gallery -->
+
+    <div class="col-md-6 col-sm-12">
+
+        <section class="rcmp-profile-section"
+                 aria-labelledby="gallery-title">
+
+            <h2 id="gallery-title">Image gallery</h2>
+
+            <div class="rcmp-image-gallery">
+
+                <a class="rcmp-gallery-item"
+                   href="image-1.jpg"
+                   aria-label="View image 1">
+
+                    <img src="image-1.jpg"
+                         alt="Portrait photograph">
+
+                </a>
+
+                <a class="rcmp-gallery-item"
+                   href="image-2.jpg"
+                   aria-label="View image 2">
+
+                    <img src="image-2.jpg"
+                         alt="Additional portrait photograph">
+
+                </a>
+
+                <a class="rcmp-gallery-item"
+                   href="image-3.jpg"
+                   aria-label="View image 3">
+
+                    <img src="image-3.jpg"
+                         alt="Mobile phone">
+
+                </a>
+
+                <a class="rcmp-gallery-item"
+                   href="image-4.jpg"
+                   aria-label="View image 4">
+
+                    <img src="image-4.jpg"
+                         alt="Purple purse">
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </div>
+
 </div>
  <!-- <div class="gcds-card">
     <span id="gcds-badge" class="gcds-badge"><strong>Missing person</strong></span><img src="https://dummyimage.com/365x205/000000/FFFFFF.png" alt="{imgAlt ? imgAlt : ''}" class="gcds-card__image"><gcds-link href="{href}"><slot name="title">{cardTitle}</slot></gcds-link>On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.

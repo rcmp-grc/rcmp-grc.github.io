@@ -163,10 +163,20 @@ lang_url: missing-disparus-fr.html
 <p class="lead mrgn-tp-0 mrgn-bttm-0">Case reference: 2020008707
 <br>Missing from: Toronto, ON</p>
 
-	<div>
-	<gcds-card card-title="Bonnie Ainslie Laframboise" description="On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost." href="#" img-src="https://dummyimage.com/365x205/000000/FFFFFF.png">
-	</gcds-card>
+<div data-layer="Card" data-badge?="true" data-description?="true" data-device="Desktop (4 columns)" data-image?="true" data-state="Rest" class="Card" style="width: 348px; max-width: 348px; min-width: 348px; padding-left: 24px; padding-right: 24px; padding-top: 36px; padding-bottom: 36px; position: relative; background: var(--background-white, white); overflow: hidden; outline: 1px var(--border-default, #8C8C8C) solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: inline-flex">
+  <div data-layer="Card image" data-aspect-ratio="16:9 image" class="CardImage" style="align-self: stretch; position: relative; background: #B1B4B6; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+    <div data-layer="your content goes here" class="YourContentGoesHere" style="width: 300px; height: 168px; left: 0px; top: 0px; position: absolute"></div>
   </div>
+  <div data-layer="Text" class="Text" style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10px; display: flex">
+    <div data-layer="Card title" class="CardTitle" style="align-self: stretch; justify-content: flex-start; align-items: flex-start; gap: 10px; display: inline-flex">
+      <div data-layer="Headline" class="Headline" style="flex: 1 1 0; color: var(--link-default, #1F497A); font-size: 29px; font-family: Lato; font-weight: 700; text-decoration: underline; line-height: 40px; word-wrap: break-word">Bonnie Shirley AINSLIE LAFRAMBOISE</div>
+    </div>
+    <div data-layer="Description or supporting text relating to the headline." class="DescriptionOrSupportingTextRelatingToTheHeadline" style="align-self: stretch; color: var(--text-primary, #333333); font-size: 20px; font-family: Noto Sans; font-weight: 400; line-height: 32px; word-wrap: break-word">On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.</div>
+  </div>
+  <div data-layer="Badge" data-device="Desktop" class="Badge" style="padding-left: 32px; padding-right: 32px; left: 0px; top: 0px; position: absolute; background: #82373E; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 10px; display: inline-flex">
+    <div data-layer="New" class="New" style="color: white; font-size: 18px; font-family: Noto Sans; font-weight: 700; line-height: 28px; word-wrap: break-word">New</div>
+  </div>
+</div>
  <!-- <div class="gcds-card">
     <span id="gcds-badge" class="gcds-badge"><strong>Missing person</strong></span><img src="{imgSrc}" alt="{imgAlt ? imgAlt : ''}" class="gcds-card__image"><gcds-link href="{href}"><slot name="title">{cardTitle}</slot></gcds-link>On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.
   </div>-->

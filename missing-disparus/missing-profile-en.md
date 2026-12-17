@@ -120,7 +120,7 @@ lang_url: missing-disparus-fr.html
     position: relative;
     /* width: 100%; */
     /* background: var(--rcmp-white); */
-    border: 1px solid #0b0c0c;
+    border: 1px solid #0b0c0c !important;
     /* border-radius: 12px; */
     /* overflow: hidden; */
     /* margin-bottom: 20px; */

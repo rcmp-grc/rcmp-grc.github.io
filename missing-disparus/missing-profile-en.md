@@ -137,7 +137,7 @@ lang_url: missing-disparus-fr.html
     position: relative;
     width: 100%;
     /* background: var(--rcmp-white); */
-    border: 1px solid var(--rcmp-red-dark);
+    border: 1px solid #0b0c0c;
     /* border-radius: 12px; */
     /* overflow: hidden; */
     /* margin-bottom: 20px; */
@@ -224,13 +224,13 @@ lang_url: missing-disparus-fr.html
 
  </style>
 <h1>Bonnie Shirley AINSLIE LAFRAMBOISE</h1>
-<p class="lead mrgn-tp-0 mrgn-bttm-0">Case reference: 2020008707
+<p class="lead mrgn-tp-0 mrgn-bttm-lg">Case reference: 2020008707
 <br>Missing from: Toronto, ON</p>
 
 <div class="row">
   <div class="col-md-6 col-sm-12">
 
-    <article class="rcmp-missing-card">
+    <div class="rcmp-missing-card">
 
       <span class="rcmp-missing-card-label">
         Missing person
@@ -252,7 +252,7 @@ lang_url: missing-disparus-fr.html
         </p>
       </div>
 
-    </article>
+    </div>
 
   </div>
 </div>

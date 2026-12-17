@@ -20,6 +20,8 @@ lang_url: missing-disparus-fr.html
     --rcmp-charcoil: #363636;
     --rcmp-white: #fff;
     --rcmp-focus: #fd0;
+
+        --gcds-card-box-shadow: 0 0.125rem 0.5rem 0.125rem #00000010;
  }
 
  .lead {
@@ -54,7 +56,7 @@ lang_url: missing-disparus-fr.html
 .gcds-card {
     background-color: var(--rcmp-white);
     box-shadow: var(--gcds-card-box-shadow);
-    color: var(--rcmp-white);
+    color: var(rcmp-grey-md);
     display: block;
     height: 100%;
     max-width: 34.125rem;
@@ -161,10 +163,13 @@ lang_url: missing-disparus-fr.html
 <p class="lead mrgn-tp-0 mrgn-bttm-0">Case reference: 2020008707
 <br>Missing from: Toronto, ON</p>
 
-
-  <div class="gcds-card">
-    <span id="gcds-badge" class="gcds-badge"><strong>Missing person</strong></span><img src="{imgSrc}" alt="{imgAlt ? imgAlt : ''}" class="gcds-card__image"><!-- <Element> --><gcds-link href="{href}"><slot name="title">{cardTitle}</slot></gcds-link><!-- </Element> -->On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.
+	<div>
+	<gcds-card card-title="Bonnie Ainslie Laframboise" description="On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost." href="#" img-src="https://dummyimage.com/365x205/000000/FFFFFF.png">
+	</gcds-card>
   </div>
+ <!-- <div class="gcds-card">
+    <span id="gcds-badge" class="gcds-badge"><strong>Missing person</strong></span><img src="{imgSrc}" alt="{imgAlt ? imgAlt : ''}" class="gcds-card__image"><gcds-link href="{href}"><slot name="title">{cardTitle}</slot></gcds-link>On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.
+  </div>-->
 
 
  <!-- Asset -->

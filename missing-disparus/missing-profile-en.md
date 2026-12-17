@@ -8,75 +8,119 @@ lang_url: missing-disparus-fr.html
 ---
 <style>
  :root {
-  --rcmp-red: #b50315;
-  --rcmp-gold: #ecb731;
-  --rcmp-black: #0b0c0c;
-  --rcmp-grey-light: #f3f2f1;
-  --rcmp-grey-medium: #d8d8d8;
-  --rcmp-white: #ffffff;
-  --hero-start: #1f2c40;
-  --hero-end: #404f6a;
-  --missing-blue-light: #e1e7f2;
-  --missing-blue-medium: #b1bbcc;
+    --rcmp-red: #b50315;
+    --rcmp-red-dark: #82373e;
+    --rcmp-gold: #bea468;
+    --rcmp-gold-warn: #ecb731;
+    --rcmp-yellow: #f5d000;
+    --rcmp-black: #0b0c0c;
+    --rcmp-grey-dk: #505a5f;
+    --rcmp-grey-md: #b1b4b6;
+    --rcmp-grey-lt: #f3f2f1;
+    --rcmp-charcoil: #363636;
+    --rcmp-white: #fff;
+    --rcmp-focus: #fd0;
  }
-@import 'tailwindcss';
 
-@font-face {
-  font-family: 'Lato:Bold';
-  src: url('https://static.figma.com/font/Lato-Bold_1') format('woff2');
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
+<!--gcds-card-->
+
+@layer reset, default, link, hover, focus;
+
+@layer reset {
+  :host {
+    display: block;
+
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    slot {
+      display: initial;
+    }
+  }
 }
 
-@font-face {
-  font-family: 'Noto Sans:Bold';
-  src: url('https://static.figma.com/font/NotoSans-VF_3') format('woff2');
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
+@layer default {
+  :host .gcds-card {
+    background-color: var(--rcmp-white);
+    display: block;
+    padding: var(--rcmp-white);
+    height: 100%;
+    color: var(--rcmp-white);
+    position: relative;
+    border: var(--rcmp-red-dark);
+    overflow: hidden;
+    max-width: var(--gcds-card-max-width);
+
+    .gcds-badge {
+      background-color: var(--rcmp-red-dark);
+      position: absolute;
+      top: 0;
+      left: 0;
+      padding: 0 1.5rem;
+      text-wrap: nowrap;
+
+      @media only screen and (width < 48em) {
+        padding: 0.125rem 1.5rem;
+      }
+    }
+
+    .gcds-card__image {
+      display: block;
+      width: 100%;
+      margin: 0 0 1.5rem;
+    }
+
+    .gcds-card__title {
+      width: fit-content;
+
+    }
+
+      }
 }
 
-@font-face {
-  font-family: 'Noto Sans:Display Bold';
-  src: url('https://static.figma.com/font/NotoSans-VF_3') format('woff2');
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
+/* @layer link {
+  :host .gcds-card gcds-link::part(link):after {
+    z-index: 0;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    pointer-events: auto;
+    content: '';
+  }
+} */
+
+@layer hover {
+  @media (hover: hover) {
+    :host .gcds-card:hover {
+      box-shadow: 0 0.25rem 0.75rem 0.25rem #00000020;
+      background-color: var(--rcmp-grey-md);
+      cursor: pointer;
+    }
+  }
 }
 
-@font-face {
-  font-family: 'Noto Sans:Display Regular';
-  src: url('https://static.figma.com/font/NotoSans-VF_3') format('woff2');
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
+@layer focus {
+  :host {
+    .gcds-card:focus-within {
+      box-shadow: inset 0 0 0 0.125rem #1354ec;
+      outline: 0.25rem solid #1354ec;
+      outline-offset: 0.125rem;
+    }
+
+    /* gcds-link::part(link):focus {
+      border: none;
+      box-shadow: none;
+    } */
+  }
 }
 
-@font-face {
-  font-family: 'Noto Sans:Medium';
-  src: url('https://static.figma.com/font/NotoSans-VF_3') format('woff2');
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Noto Sans:Regular';
-  src: url('https://static.figma.com/font/NotoSans-VF_3') format('woff2');
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-
-@theme {
-  --color-case-red: #82373e;
-  --font-case-bold: 'Noto Sans:Bold', Arial, sans-serif;
-  --font-case-display-bold: 'Noto Sans:Display Bold', Arial, sans-serif;
-  --font-case-display: 'Noto Sans:Display Regular', Arial, sans-serif;
-  --font-case-medium: 'Noto Sans:Medium', Arial, sans-serif;
-  --font-case-regular: 'Noto Sans:Regular', Arial, sans-serif;
-}
+<!--figma-->
+/* 
 
 @layer base {
   html {
@@ -99,10 +143,19 @@ lang_url: missing-disparus-fr.html
       transition-duration: 0.01ms !important;
     }
   }
-}
+} */
 
 
  </style>
+<h1>Bonnie Shirley AINSLIE LAFRAMBOISE</h1>
+<p class="wb-rd lead mrgn-tp-0 mrgn-bttm-0">Case reference: 2020008707
+</br>Missing from: Toronto, ON</p>
+
+
+  <div class="gcds-card">
+    <gcds-text id="gcds-badge" class="gcds-badge" text-role="light" margin-bottom="0" size="small"><strong><gcds-sr-only tag="span">{i18n[lang].tagged}</gcds-sr-only>{badge}</strong></gcds-text><img src="{imgSrc}" alt="{imgAlt ? imgAlt : ''}" class="gcds-card__image"><!-- <Element> --><gcds-link href="{href}"><slot name="title">{cardTitle}</slot></gcds-link><!-- </Element> -->{renderDescription}
+  </div>
+
 
  <!-- Asset -->
 <img src="/assets/{file}" alt="{alt}" class="{className}">
@@ -174,7 +227,7 @@ lang_url: missing-disparus-fr.html
   </div>
 </section>
 
-<!-- Poster -->
+<!-- Poster
 <article class="hidden print:block print:text-black">
   <h1 class="font-case-bold text-4xl font-bold" style="{textAxes}">Missing person</h1>
   <h2 class="mt-2 font-case-bold text-2xl font-bold" style="{textAxes}">Bonnie Shirley AINSLIE LAFRAMBOISE</h2>
@@ -192,9 +245,10 @@ lang_url: missing-disparus-fr.html
     <p>Crime Stoppers: 1-800-222-TIPS(8477)</p>
     <p>Verify current case information at www.canadasmissing.ca.</p>
   </div>
-</article>
+</article>-->
 
 <!-- App -->
+<!--
 <div class="min-h-screen border border-black bg-white text-[#151515] lg:min-h-[3176px] print:hidden">
   <main class="-mx-px -mt-px border-t-[10px] border-case-red">
     <div class="mx-auto w-[calc(100%-2rem)] max-w-[1170px] pt-8 pb-16 sm:w-[calc(100%-4rem)] lg:pt-[76px] lg:pb-[120px]">
@@ -309,4 +363,4 @@ lang_url: missing-disparus-fr.html
     <p>Crime Stoppers: 1-800-222-TIPS(8477)</p>
     <p>Verify current case information at www.canadasmissing.ca.</p>
   </div>
-</article>
+</article> -->

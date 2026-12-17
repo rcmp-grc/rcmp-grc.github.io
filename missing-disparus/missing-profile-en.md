@@ -33,26 +33,9 @@ lang_url: missing-disparus-fr.html
 }
 
 <!--gcds-card-->
+/*
 
-@layer reset, default, link, hover, focus;
 
-@layer reset {
-  :host {
-    display: block;
-
-    * {
-      padding: 0;
-      margin: 0;
-      box-sizing: border-box;
-    }
-
-    slot {
-      display: initial;
-    }
-  }
-}
-
-@layer default {
 .gcds-card {
     background-color: var(--rcmp-white);
     box-shadow: var(--gcds-card-box-shadow);
@@ -91,7 +74,6 @@ lang_url: missing-disparus-fr.html
     }
 
       }
-}
 
 /* @layer link {
   :host .gcds-card gcds-link::part(link):after {
@@ -130,6 +112,7 @@ lang_url: missing-disparus-fr.html
     } */
   }
 }
+*/
 <!--new-->
 /* Missing person card */
 

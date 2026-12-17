@@ -32,88 +32,6 @@ lang_url: missing-disparus-fr.html
     font-weight: 300;
 }
 
-/*gcds-card*/
-/*
-
-
-.gcds-card {
-    background-color: var(--rcmp-white);
-    box-shadow: var(--gcds-card-box-shadow);
-    color: var(rcmp-grey-md);
-    display: block;
-    height: 100%;
-    max-width: 34.125rem;
-    overflow: hidden;
-    padding: 2.25rem 1.5rem;
-    position: relative;
-
-    .gcds-badge {
-      background-color: var(--rcmp-red-dark);
-      position: absolute;
-      top: 0;
-      left: 0;
-      padding: 0 1.5rem;
-      text-wrap: nowrap;
-          font-size: 0.75rem;
-    font-weight: 700;
-
-      @media only screen and (width < 48em) {
-        padding: 0.125rem 1.5rem;
-      }
-    }
-
-    .gcds-card__image {
-      display: block;
-      width: 100%;
-      margin: 0 0 1.5rem;
-    }
-
-    .gcds-card__title {
-      width: fit-content;
-
-    }
-
-      }
-
-/* @layer link {
-  :host .gcds-card gcds-link::part(link):after {
-    z-index: 0;
-    position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    pointer-events: auto;
-    content: '';
-  }
-} */
-
-@layer hover {
-  @media (hover: hover) {
-    :host .gcds-card:hover {
-      box-shadow: 0 0.25rem 0.75rem 0.25rem #00000020;
-      background-color: var(--rcmp-grey-md);
-      cursor: pointer;
-    }
-  }
-}
-
-@layer focus {
-  :host {
-    .gcds-card:focus-within {
-      box-shadow: inset 0 0 0 0.125rem #1354ec;
-      outline: 0.25rem solid #1354ec;
-      outline-offset: 0.125rem;
-    }
-
-    /* gcds-link::part(link):focus {
-      border: none;
-      box-shadow: none;
-    } */
-  }
-}
-*/
-/*new*/
 /* Missing person card */
 
 .rcmp-missing-card {
@@ -172,37 +90,8 @@ lang_url: missing-disparus-fr.html
     margin: 0;
     line-height: 1.5;
 }
-
-
-/*figma*/
-/* 
-
-@layer base {
-  html {
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-  }
-
-  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-      animation-duration: 0.01ms !important;
-      animation-iteration-count: 1 !important;
-      scroll-behavior: auto !important;
-      transition-duration: 0.01ms !important;
-    }
-  }
-} */
-
-
  </style>
-<h1>Bonnie Shirley AINSLIE LAFRAMBOISE</h1>
+<!-- <h1>Bonnie Shirley AINSLIE LAFRAMBOISE</h1> -->
 <p class="lead mrgn-tp-0 mrgn-bttm-lg">Case reference: 2020008707
 <br>Missing from: Toronto, ON</p>
 

@@ -73,8 +73,8 @@ lang_url: missing-disparus-fr.html
     aspect-ratio: 16 / 9;
     justify-content: center;
     align-items: center;
-    background-color: var(--rcmp-grey-md);
-    margin: 0 15px;
+    background-color: var(--rcmp-gold);
+    margin: 0 0px;
     padding: 0;
     min-height: 205px;
     overflow: hidden;

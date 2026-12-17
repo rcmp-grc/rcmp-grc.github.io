@@ -131,83 +131,63 @@ lang_url: missing-disparus-fr.html
   }
 }
 <!--new-->
-/* Card container */
-.card {
-  box-sizing: border-box;
-  width: 348px;
-  max-width: 348px;
-  padding: 36px 24px;
-  position: relative;
-  background: #ffffff;
-  border: 1px solid #8c8c8c;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 24px;
-  overflow: hidden;
+/* Missing person card */
+
+.rcmp-missing-card {
+    position: relative;
+    width: 100%;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-sizing: border-box;
 }
 
-/* Card image */
-.card-image {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  background: #b1b4b6;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
+/* Category label */
+
+.rcmp-missing-card-label {
+    display: inline-block;
+    background-color: #82373e;
+    color: #fff;
+    font-size: 0.85em;
+    font-weight: 700;
+    padding: 5px 15px;
+    border-radius: 0 0 4px 0;
 }
 
-/* Card text container */
-.card-text {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 10px;
+/* Image container */
+
+.rcmp-missing-card-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f3f2f1;
+    margin: 0 15px;
+    padding: 0;
+    min-height: 200px;
 }
 
-/* Card title */
-.card-title {
-  width: 100%;
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-}
+/* Image */
 
-/* Headline */
-.card-headline {
-  color: #1f497a;
-  font-family: "Lato", sans-serif;
-  font-size: 29px;
-  font-weight: 700;
-  line-height: 40px;
-  text-decoration: underline;
-  overflow-wrap: break-word;
+.rcmp-missing-card-image img {
+    display: block;
+    max-width: 100%;
+    max-height: 300px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
 }
 
 /* Description */
-.card-description {
-  margin: 0;
-  color: #333333;
-  font-family: "Noto Sans", sans-serif;
-  font-size: 20px;
-  font-weight: 400;
-  line-height: 32px;
-  overflow-wrap: break-word;
+
+.rcmp-missing-card-content {
+    padding: 15px;
 }
 
-/* Badge */
-.card-badge {
-  position: absolute;
-  top: 0;
-  left: 0;
-  padding: 0 32px;
-  background: #82373e;
-  color: #ffffff;
-  font-family: "Noto Sans", sans-serif;
-  font-size: 18px;
-  font-weight: 700;
-  line-height: 28px;
+.rcmp-missing-card-content p {
+    margin: 0;
+    line-height: 1.5;
 }
 
 
@@ -243,37 +223,37 @@ lang_url: missing-disparus-fr.html
 <p class="lead mrgn-tp-0 mrgn-bttm-0">Case reference: 2020008707
 <br>Missing from: Toronto, ON</p>
 
-<div class="card">
+<div class="row">
+  <div class="col-md-6 col-sm-12">
 
-  <div class="card-image">
-    <img src="https://dummyimage.com/365x205/000000/FFFFFF.png" alt="">
+    <article class="rcmp-missing-card">
+
+      <span class="rcmp-missing-card-label">
+        Missing person
+      </span>
+
+      <div class="rcmp-missing-card-image">
+        <img src="https://dummyimage.com/365x205/000000/FFFFFF.png"
+             alt="Bonnie Anise Laframboise"
+             class="img-responsive">
+      </div>
+
+      <div class="rcmp-missing-card-content">
+        <p>
+          On the evening of June 23, 1978, Bonnie Anise
+          Laframboise was seen for the last time as she
+          went for a walk in Toronto, Ontario. Shortly
+          after midnight, Bonnie called her husband to
+          tell him she was lost.
+        </p>
+      </div>
+
+    </article>
+
   </div>
-
-  <div class="card-text">
-
-    <div class="card-title">
-      <a href="#" class="card-headline">
-        Bonnie Shirley AINSLIE LAFRAMBOISE
-      </a>
-    </div>
-
-    <p class="card-description">
-      On the evening of June 23, 1978, Bonnie Ainslie
-      Laframboise was seen for the last time as she went
-      for a walk in Toronto, Ontario. Shortly after
-      midnight, Bonnie called her husband to tell him
-      she was lost.
-    </p>
-
-  </div>
-
-  <div class="card-badge">
-    New
-  </div>
-
 </div>
  <!-- <div class="gcds-card">
-    <span id="gcds-badge" class="gcds-badge"><strong>Missing person</strong></span><img src="{imgSrc}" alt="{imgAlt ? imgAlt : ''}" class="gcds-card__image"><gcds-link href="{href}"><slot name="title">{cardTitle}</slot></gcds-link>On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.
+    <span id="gcds-badge" class="gcds-badge"><strong>Missing person</strong></span><img src="https://dummyimage.com/365x205/000000/FFFFFF.png" alt="{imgAlt ? imgAlt : ''}" class="gcds-card__image"><gcds-link href="{href}"><slot name="title">{cardTitle}</slot></gcds-link>On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.
   </div>-->
 
 

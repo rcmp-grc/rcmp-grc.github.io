@@ -51,16 +51,16 @@ lang_url: missing-disparus-fr.html
 }
 
 @layer default {
-  .gcds-card {
+.gcds-card {
     background-color: var(--rcmp-white);
-    display: block;
-    padding: var(--rcmp-white);
-    height: 100%;
+    box-shadow: var(--gcds-card-box-shadow);
     color: var(--rcmp-white);
-    position: relative;
-    border: var(--rcmp-red-dark);
-    overflow: hidden;
+    display: block;
+    height: 100%;
     max-width: 34.125rem;
+    overflow: hidden;
+    padding: 2.25rem 1.5rem;
+    position: relative;
 
     .gcds-badge {
       background-color: var(--rcmp-red-dark);
@@ -69,6 +69,8 @@ lang_url: missing-disparus-fr.html
       left: 0;
       padding: 0 1.5rem;
       text-wrap: nowrap;
+          font-size: 0.75rem;
+    font-weight: 700;
 
       @media only screen and (width < 48em) {
         padding: 0.125rem 1.5rem;
@@ -161,23 +163,23 @@ lang_url: missing-disparus-fr.html
 
 
   <div class="gcds-card">
-    <gcds-text id="gcds-badge" class="gcds-badge" text-role="light" margin-bottom="0" size="small"><strong><gcds-sr-only tag="span">{i18n[lang].tagged}</gcds-sr-only>{badge}</strong></gcds-text><img src="{imgSrc}" alt="{imgAlt ? imgAlt : ''}" class="gcds-card__image"><!-- <Element> --><gcds-link href="{href}"><slot name="title">{cardTitle}</slot></gcds-link><!-- </Element> -->{renderDescription}
+    <span id="gcds-badge" class="gcds-badge"><strong>Missing person</strong></span><img src="{imgSrc}" alt="{imgAlt ? imgAlt : ''}" class="gcds-card__image"><!-- <Element> --><gcds-link href="{href}"><slot name="title">{cardTitle}</slot></gcds-link><!-- </Element> -->On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.
   </div>
 
 
  <!-- Asset -->
-<img src="/assets/{file}" alt="{alt}" class="{className}">
+<!-- <img src="/assets/{file}" alt="{alt}" class="{className}"> -->
 
 <!-- Details -->
-<dl aria-label="{label}" class="w-full max-w-[554px] text-[18px] leading-[normal] tracking-[-0.36px]" style="{displayAxes}">
+<!-- <dl aria-label="{label}" class="w-full max-w-[554px] text-[18px] leading-[normal] tracking-[-0.36px]" style="{displayAxes}">
   <div class="grid grid-cols-[minmax(0,36%)_minmax(0,1fr)] gap-x-3 py-[9px] sm:gap-x-5 {term === 'Tattoo' || term === 'Deformity' ? 'lg:min-h-[72px]' : ''}">
     <dt class="font-case-display-bold font-bold">{term}</dt>
     <dd class="font-case-display [overflow-wrap:anywhere]">{value}</dd>
   </div>
-</dl>
+</dl> -->
 
 <!-- ProfileCard -->
-<button type="button" aria-pressed="{selected}" class="relative flex w-full max-w-[546px] cursor-pointer flex-col items-start gap-6 overflow-hidden rounded-[25px] border border-[#8c8c8c] bg-white px-6 py-9 text-left hover:bg-[#f2f2f2] focus-visible:outline-[#1354ec] aria-pressed:border-[#1354ec] aria-pressed:ring-3 aria-pressed:ring-[#1354ec] aria-pressed:ring-offset-2"><span class="relative block aspect-[498/279] w-full overflow-hidden bg-[#f2f2f2]"><img src="/assets/057dd0b102ca9035.png" alt="" class="absolute inset-0 size-full object-cover"><img src="/assets/32508275a726a4dc.png" alt="Portrait of Bonnie Ainslie Laframboise" class="absolute inset-0 size-full object-contain"></span><span class="font-case-display text-[18px] leading-[normal] tracking-[-0.36px] text-[#333]" style="{displayAxes}">On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.</span><span class="absolute -top-px -left-px bg-case-red px-8 font-case-bold text-[18px] font-bold leading-7 text-white" style="{textAxes}">Missing person</span></button>
+<!-- <button type="button" aria-pressed="{selected}" class="relative flex w-full max-w-[546px] cursor-pointer flex-col items-start gap-6 overflow-hidden rounded-[25px] border border-[#8c8c8c] bg-white px-6 py-9 text-left hover:bg-[#f2f2f2] focus-visible:outline-[#1354ec] aria-pressed:border-[#1354ec] aria-pressed:ring-3 aria-pressed:ring-[#1354ec] aria-pressed:ring-offset-2"><span class="relative block aspect-[498/279] w-full overflow-hidden bg-[#f2f2f2]"><img src="/assets/057dd0b102ca9035.png" alt="" class="absolute inset-0 size-full object-cover"><img src="/assets/32508275a726a4dc.png" alt="Portrait of Bonnie Ainslie Laframboise" class="absolute inset-0 size-full object-contain"></span><span class="font-case-display text-[18px] leading-[normal] tracking-[-0.36px] text-[#333]" style="{displayAxes}">On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.</span><span class="absolute -top-px -left-px bg-case-red px-8 font-case-bold text-[18px] font-bold leading-7 text-white" style="{textAxes}">Missing person</span></button> -->
 
 <!-- ImageGallery -->
 <section aria-labelledby="gallery-title">

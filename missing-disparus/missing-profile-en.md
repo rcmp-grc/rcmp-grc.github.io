@@ -425,26 +425,53 @@ lang_url: missing-disparus-fr.html
   </div>
   <!-- Image gallery -->
 
-  <div class="col-md-6 col-sm-12">
-  <section class="wb-lbx lbx-gal" id="Image gallery">
-	<h2>Image gallery</h2>
-	<ul class="list-inline">
-		<li class="mrgn-bttm-md">
-			<a href="image-1.jpg" title="Portrait photograph"><img alt="Portrait photograph" src="image-01-sm.jpg"></a>
-		</li>
-		<li class="mrgn-bttm-md">
-			<a href="image-2.jpg" title="Additional portrait photograph"><img alt="Additional portrait photograph" src="image-02-sm.jpg"></a>
-		</li>
-    <li class="mrgn-bttm-md">
-			<a href="image-3.jpg" title="Mobile phone"><img alt="Mobile phone" src="image-03-sm.jpg"></a>
-		</li>
-		<li class="mrgn-bttm-md">
-			<a href="image-4.jpg" title="Purple purse""><img alt="Purple purse"" src="image-04-sm.jpg"></a>
-		</li>
-	</ul>
-</section>
+<div class="col-md-6 col-sm-12">
 
-  </div>
+  <section class="wb-lbx lbx-gal rcmp-profile-section"
+           id="image-gallery"
+           aria-labelledby="gallery-title">
+
+    <h2 id="gallery-title">Image gallery</h2>
+
+    <ul class="list-inline rcmp-image-gallery">
+
+      <li class="mrgn-bttm-md">
+        <a href="image-1.jpg" title="Portrait photograph">
+          <img src="image-01-sm.jpg"
+               alt="Portrait photograph"
+               class="img-responsive">
+        </a>
+      </li>
+
+      <li class="mrgn-bttm-md">
+        <a href="image-2.jpg" title="Additional portrait photograph">
+          <img src="image-02-sm.jpg"
+               alt="Additional portrait photograph"
+               class="img-responsive">
+        </a>
+      </li>
+
+      <li class="mrgn-bttm-md">
+        <a href="image-3.jpg" title="Mobile phone">
+          <img src="image-03-sm.jpg"
+               alt="Mobile phone"
+               class="img-responsive">
+        </a>
+      </li>
+
+      <li class="mrgn-bttm-md">
+        <a href="image-4.jpg" title="Purple purse">
+          <img src="image-04-sm.jpg"
+               alt="Purple purse"
+               class="img-responsive">
+        </a>
+      </li>
+
+    </ul>
+
+  </section>
+
+</div>
 </div>
 <!-- Reporting -->
 

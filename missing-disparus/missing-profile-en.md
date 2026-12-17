@@ -251,7 +251,7 @@ lang_url: missing-disparus-fr.html
       </span>
 
       <div class="rcmp-missing-card-image">
-        <img src="https://dummyimage.com/478x278/000/fff.jpg" alt="Bonnie Anise Laframboise" class="img-responsive">
+        <img src="" alt="Bonnie Anise Laframboise" class="img-responsive">
       </div>
 
       <div class="rcmp-missing-card-content">

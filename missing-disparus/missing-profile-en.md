@@ -37,11 +37,13 @@ lang_url: missing-disparus-fr.html
 .rcmp-missing-card {
     position: relative;
     display: block;
-    width: 100%;
+    width: 348px;
+    max-width: 348px;
     box-sizing: border-box;
     background-color: #ffffff;
-    border: 2px solid #0b0c0c;
-    padding: 2rem;
+    border: 2px solid var(--rcmp-red-dark);
+    padding: 2.25rem 1.5rem;
+    overflow: hidden;
 
 }
 
@@ -61,12 +63,15 @@ lang_url: missing-disparus-fr.html
 
 .rcmp-missing-card-image {
     display: flex;
+    flex-direction: column;
+    aspect-ratio: 16 / 9;
     justify-content: center;
     align-items: center;
     background-color: var(--rcmp-grey-md);
     margin: 0 15px;
     padding: 0;
     min-height: 205px;
+    overflow: hidden;
 }
 
 /* Image */

@@ -159,7 +159,7 @@ lang_url: missing-disparus-fr.html
  </style>
 <h1>Bonnie Shirley AINSLIE LAFRAMBOISE</h1>
 <p class="lead mrgn-tp-0 mrgn-bttm-0">Case reference: 2020008707
-</br>Missing from: Toronto, ON</p>
+<br>Missing from: Toronto, ON</p>
 
 
   <div class="gcds-card">

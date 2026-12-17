@@ -130,6 +130,86 @@ lang_url: missing-disparus-fr.html
     } */
   }
 }
+<!--new-->
+/* Card container */
+.card {
+  box-sizing: border-box;
+  width: 348px;
+  max-width: 348px;
+  padding: 36px 24px;
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #8c8c8c;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  overflow: hidden;
+}
+
+/* Card image */
+.card-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #b1b4b6;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card text container */
+.card-text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+/* Card title */
+.card-title {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+/* Headline */
+.card-headline {
+  color: #1f497a;
+  font-family: "Lato", sans-serif;
+  font-size: 29px;
+  font-weight: 700;
+  line-height: 40px;
+  text-decoration: underline;
+  overflow-wrap: break-word;
+}
+
+/* Description */
+.card-description {
+  margin: 0;
+  color: #333333;
+  font-family: "Noto Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 32px;
+  overflow-wrap: break-word;
+}
+
+/* Badge */
+.card-badge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0 32px;
+  background: #82373e;
+  color: #ffffff;
+  font-family: "Noto Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
 
 <!--figma-->
 /* 
@@ -163,19 +243,34 @@ lang_url: missing-disparus-fr.html
 <p class="lead mrgn-tp-0 mrgn-bttm-0">Case reference: 2020008707
 <br>Missing from: Toronto, ON</p>
 
-<div data-layer="Card" data-badge?="true" data-description?="true" data-device="Desktop (4 columns)" data-image?="true" data-state="Rest" class="Card" style="width: 348px; max-width: 348px; min-width: 348px; padding-left: 24px; padding-right: 24px; padding-top: 36px; padding-bottom: 36px; position: relative; background: var(--background-white, white); overflow: hidden; outline: 1px var(--border-default, #8C8C8C) solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: inline-flex">
-  <div data-layer="Card image" data-aspect-ratio="16:9 image" class="CardImage" style="align-self: stretch; position: relative; background: #B1B4B6; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
-    <div data-layer="your content goes here" class="YourContentGoesHere" style="width: 300px; height: 168px; left: 0px; top: 0px; position: absolute"></div>
+<div class="card">
+
+  <div class="card-image">
+    <img src="https://dummyimage.com/365x205/000000/FFFFFF.png" alt="">
   </div>
-  <div data-layer="Text" class="Text" style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10px; display: flex">
-    <div data-layer="Card title" class="CardTitle" style="align-self: stretch; justify-content: flex-start; align-items: flex-start; gap: 10px; display: inline-flex">
-      <div data-layer="Headline" class="Headline" style="flex: 1 1 0; color: var(--link-default, #1F497A); font-size: 29px; font-family: Lato; font-weight: 700; text-decoration: underline; line-height: 40px; word-wrap: break-word">Bonnie Shirley AINSLIE LAFRAMBOISE</div>
+
+  <div class="card-text">
+
+    <div class="card-title">
+      <a href="#" class="card-headline">
+        Bonnie Shirley AINSLIE LAFRAMBOISE
+      </a>
     </div>
-    <div data-layer="Description or supporting text relating to the headline." class="DescriptionOrSupportingTextRelatingToTheHeadline" style="align-self: stretch; color: var(--text-primary, #333333); font-size: 20px; font-family: Noto Sans; font-weight: 400; line-height: 32px; word-wrap: break-word">On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.</div>
+
+    <p class="card-description">
+      On the evening of June 23, 1978, Bonnie Ainslie
+      Laframboise was seen for the last time as she went
+      for a walk in Toronto, Ontario. Shortly after
+      midnight, Bonnie called her husband to tell him
+      she was lost.
+    </p>
+
   </div>
-  <div data-layer="Badge" data-device="Desktop" class="Badge" style="padding-left: 32px; padding-right: 32px; left: 0px; top: 0px; position: absolute; background: #82373E; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 10px; display: inline-flex">
-    <div data-layer="New" class="New" style="color: white; font-size: 18px; font-family: Noto Sans; font-weight: 700; line-height: 28px; word-wrap: break-word">New</div>
+
+  <div class="card-badge">
+    New
   </div>
+
 </div>
  <!-- <div class="gcds-card">
     <span id="gcds-badge" class="gcds-badge"><strong>Missing person</strong></span><img src="{imgSrc}" alt="{imgAlt ? imgAlt : ''}" class="gcds-card__image"><gcds-link href="{href}"><slot name="title">{cardTitle}</slot></gcds-link>On the evening of June 23, 1978, Bonnie Ainslie Laframboise was seen for the last time as she went for a walk in Toronto, Ontario. Shortly after midnight, Bonnie called her husband to tell him she was lost.

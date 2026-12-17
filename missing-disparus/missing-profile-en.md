@@ -37,13 +37,15 @@ lang_url: missing-disparus-fr.html
 .rcmp-missing-card {
     position: relative;
     display: block;
-    width: 348px;
-    max-width: 348px;
+    height: 100%;
+    max-width: 34.125rem;
     box-sizing: border-box;
     background-color: #ffffff;
     border: 2px solid var(--rcmp-red-dark);
     padding: 2.25rem 1.5rem;
     overflow: hidden;
+    outline: 1px var(--rcmp-red-dark) solid;
+    outline-offset: -1px;
 
 }
 

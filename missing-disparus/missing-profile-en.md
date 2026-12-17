@@ -449,7 +449,7 @@ lang_url: missing-disparus-fr.html
 </div>
 <!-- Reporting -->
 
-<div class="row rcmp-profile-sections">
+<div class="rcmp-profile-sections">
 
   <section class="rcmp-profile-section" aria-labelledby="reporting">
     <h2 id="reporting-title">Submit a tip</h2>
@@ -479,6 +479,7 @@ lang_url: missing-disparus-fr.html
         </li>
       </ol>
     </section>
+  </section>
 </div>
 
 

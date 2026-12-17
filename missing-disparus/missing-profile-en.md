@@ -142,6 +142,9 @@ lang_url: missing-disparus-fr.html
     overflow: hidden;
     margin-bottom: 20px;
     box-sizing: border-box;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    margin: 10px 0 25px;
+    overflow: hidden;
 }
 
 /* Category label */

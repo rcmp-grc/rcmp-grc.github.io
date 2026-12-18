@@ -650,13 +650,15 @@ lang_url: missing-disparus-fr.html
   </div>
 </section>
 
-<section class="focus page-width" aria-labelledby="focus-title">
-  <h2>Focus on</h2>
+<!-- Focus on -->
+<section class="focus container" aria-labelledby="focus-title">
+
+  <h2 id="focus-title">Focus on</h2>
 
   <div class="focus-grid">
 
     <div>
-      <a href="#">Search current cases</a>
+      <h3><a href="#">Search current cases</a></h3>
       <ul>
         <li>Missing children</li>
         <li>Missing adults</li>
@@ -667,7 +669,7 @@ lang_url: missing-disparus-fr.html
     </div>
 
     <div>
-      <a href="#">Reporting</a>
+      <h3><a href="#">Reporting</a></h3>
       <ul>
         <li>Report a missing person or unidentified remains</li>
         <li>Report a sighting of a missing person</li>
@@ -676,7 +678,7 @@ lang_url: missing-disparus-fr.html
     </div>
 
     <div>
-      <a href="#">Specialized services</a>
+      <h3><a href="#">Specialized services</a></h3>
       <ul>
         <li>Computer photo age progression</li>
         <li>Travel reunification services</li>
@@ -685,7 +687,7 @@ lang_url: missing-disparus-fr.html
     </div>
 
     <div>
-      <a href="#">Partnerships</a>
+      <h3><a href="#">Partnerships</a></h3>
       <ul>
         <li>AMBER Alert</li>
         <li>Our Missing Children</li>
@@ -694,5 +696,6 @@ lang_url: missing-disparus-fr.html
         <li>International Partners</li>
       </ul>
     </div>
+
   </div>
 </section>

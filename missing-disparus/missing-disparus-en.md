@@ -142,27 +142,6 @@ lang_url: missing-disparus-fr.html
   text-decoration-thickness: 2px;
 }
 
-/* Content warning */
-
-.intro .alert-warning {
-  margin-top: 30px;
-  padding: 16px 20px;
-
-  border: 0;
-  border-left: 4px solid var(--rcmp-gold-warn);
-  background: #fcf8e3;
-  color: var(--rcmp-black);
-}
-
-.intro .alert-warning h3 {
-  margin-top: 0;
-  font-weight: 700;
-}
-
-.intro .alert-warning p {
-  margin-bottom: 0;
-  line-height: 1.5;
-}
 
 /* Current topics */
 
@@ -566,6 +545,7 @@ lang_url: missing-disparus-fr.html
           <h3>Content warning</h3>
           <p>Images and information contained in this website may be disturbing to some viewers. Reasonable effort has been made to present cases of unidentified remains in a way that is not offensive or uncomfortable for the viewer or disrespectful of the deceased.</p>
         </section>
+        
       </div>
 
       <div class="col-md-4">

@@ -488,13 +488,11 @@ lang_url: missing-search-rechearce-fr.html
         The Advanced Search tool helps you explore missing persons and unidentified remains cases across Canada using detailed search criteria. Select one or more filters below to narrow your results and find records that match the information available to you.
     </p>
 
-    <div class="alert-info">
-        <h2 class="h4">Filtering</h2>
-        <p>
-            Filtering on fields which only apply to missing persons, unidentified remains, or associated persons will exclude the other types of records from your results.
-        </p>
-    </div>
-
+    <section class="alert alert-info">
+     <h2 class="h4">Filtering</h2>
+     <p>Filtering on fields which only apply to missing persons, unidentified remains, or associated persons will exclude the other types of records from your results.</p>
+    </section>
+    
     <div class="row mrgn-tp-lg" id="re-page">
 
         <div class="col-md-3 col-sm-4" id="re-sidebar">

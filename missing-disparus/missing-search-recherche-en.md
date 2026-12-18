@@ -7,21 +7,8 @@ lang: en
 lang_url: missing-search-rechearce-fr.html
 ---
 <style>
-.alert {
-    background-clip: content-box;
-    background-color: inherit;
-    border-left: 6px solid #000;
-    margin-bottom: 23px;
-    margin-left: 10px;
-    padding: 0 0 0 15px
-}
 
 
-
-    .alert-info {
-    background: #d7faff;
-    border-color: #269abc
-}
     #re-filters {
         border: 1px solid var(--c-grey-border);
         padding: 0;
@@ -696,29 +683,7 @@ lang_url: missing-search-rechearce-fr.html
                 <p aria-live="polite" id="re-count"><strong id="re-count-num">0</strong>&nbsp;<span id="re-count-text">cases found</span></p>
             </div>
             <ul aria-label="Cases" class="list-unstyled" id="re-grid">
-            <li class="result-card">
-            <span class="result-header">Missing person</span>
-            <div class="result-body">
-
-                    <div class="result-image">
-                        <img src="https://via.placeholder.com/220x170" alt="">
-                    </div>
-
-                    <div class="result-content">
-                        <h3>
-                            <a href="#">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
-                        </h3>
-                        <dl class="dl-horizontal">
-                        <dt>Born</dt>
-                        <dd>October 29, 1942</dd>
-                        <dt>Missing since</dt>
-                        <dd>November 4, 1995</dd>
-                        <dt>Missing from</dt>
-                        <dd>Kuuchisinivamiskahikan, QC</dd>
-                        </dl>
-                    </div>
-                </div>
-            </li>
+            
 <article class="result-card">
 
                 <div class="result-header">Missing person</div>

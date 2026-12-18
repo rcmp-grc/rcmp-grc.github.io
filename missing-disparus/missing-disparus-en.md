@@ -355,43 +355,6 @@ lang_url: missing-disparus-fr.html
   text-align: center;
 }
 
-/* Focus on */
-
-.focus {
-  padding-top: 34px;
-  padding-bottom: 60px;
-}
-
-.focus h2 {
-  margin: 0 0 32px;
-}
-
-.focus-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 42px 30px;
-}
-
-.focus-grid h3 {
-  margin: 0;
-
-  color: #1f497a;
-  font-size: 21px;
-  font-weight: 700;
-  line-height: 1.4;
-}
-
-.focus-grid ul {
-  margin: 15px 0 0;
-  padding-left: 24px;
-
-  list-style: disc;
-  line-height: 1.5;
-}
-
-.focus-grid li {
-  margin-bottom: 8px;
-}
 
 /* Tablet */
 
@@ -412,9 +375,7 @@ lang_url: missing-disparus-fr.html
     flex-basis: 320px;
   }
 
-  .focus-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+
 }
 
 /* Mobile */
@@ -483,10 +444,7 @@ lang_url: missing-disparus-fr.html
     height: 50px;
   }
 
-  .focus-grid {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
+
 }
 
 /* Reduced motion */

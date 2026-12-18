@@ -686,9 +686,9 @@ lang_url: missing-disparus-fr.html
 
   <h2 id="focus-title">Focus on</h2>
 
-  <div class="focus-grid">
+  <div class="row wb-eqht-grd">
 
-    <div>
+    <div class="col-md-4">
       <h3><a href="#">Search current cases</a></h3>
       <ul>
         <li>Missing children</li>
@@ -699,7 +699,7 @@ lang_url: missing-disparus-fr.html
       </ul>
     </div>
 
-    <div>
+    <div class="col-md-4">
       <h3><a href="#">Reporting</a></h3>
       <ul>
         <li>Report a missing person or unidentified remains</li>
@@ -708,7 +708,7 @@ lang_url: missing-disparus-fr.html
       </ul>
     </div>
 
-    <div>
+    <div class="col-md-4">
       <h3><a href="#">Specialized services</a></h3>
       <ul>
         <li>Computer photo age progression</li>
@@ -717,7 +717,7 @@ lang_url: missing-disparus-fr.html
       </ul>
     </div>
 
-    <div>
+    <div class="col-md-4">
       <h3><a href="#">Partnerships</a></h3>
       <ul>
         <li>AMBER Alert</li>

@@ -280,15 +280,15 @@ lang_url: missing-disparus-fr.html
   line-height: 1.5;
 }
 
-.case-details dt {
+/* .case-details dt {
   margin: 0;
   font-weight: 700;
-}
+} */
 
-.case-details dd {
+/* .case-details dd {
   margin: 2px 0 0;
   color: #333;
-}
+} */
 
 /* Carousel controls */
 

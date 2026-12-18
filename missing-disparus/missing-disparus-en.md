@@ -275,10 +275,10 @@ lang_url: missing-disparus-fr.html
   margin: 0;
 }
 
-.case-details > div {
+/* .case-details > div {
   display: block;
   line-height: 1.5;
-}
+} */
 
 /* .case-details dt {
   margin: 0;

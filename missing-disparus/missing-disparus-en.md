@@ -264,25 +264,6 @@ lang_url: missing-disparus-fr.html
   text-align: center;
 }
 
-/* Case names */
-
-.case-name {
-  margin: 24px 0 16px;
-
-  font-size: 21px;
-  font-weight: 700;
-  line-height: 1.4;
-  overflow-wrap: anywhere;
-}
-
-.case-name a {
-  color: #1f497a;
-  text-decoration: underline;
-}
-
-.case-name a:hover {
-  text-decoration-thickness: 2px;
-}
 
 /* Case details */
 

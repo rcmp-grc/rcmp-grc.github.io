@@ -13,6 +13,6 @@ lang_url: index-fr.html
   <a href="missing-profile-en.html" class="list-group-item">Canada's Missing - Profile</a>
 </div>  
 <div class="list-group">
-  <a href=missing-search-recherche-en.html" class="list-group-item">Search Canada's missing</a>
+  <a href="missing-search-recherche-en.html" class="list-group-item">Search Canada's missing</a>
 </div>  
 

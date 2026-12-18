@@ -682,9 +682,9 @@ lang_url: missing-disparus-fr.html
 </section>
 
 <!-- Focus on -->
-<section class="focus container" aria-labelledby="focus-title">
+<section>
 
-  <h2 id="focus-title">Focus on</h2>
+  <h2>Focus on</h2>
 
   <div class="row wb-eqht-grd">
 

@@ -193,7 +193,7 @@ a.news-topic:hover, a.news-topic:active {
 </section>
 <section id="gallery">
 <h2 class="h3" aria-labelledby="gallery-heading">Image gallery</h2>	
-<div class="wb-lbx lbx-gal">
+<div class="wb-lbx lbx-gal mrgn-lft-md">
     <ul aria-label="Additional photographs of SpongeBob SquarePants" class="list-inline">
 		<li>
 			<a href="https://dummyimage.com/480x600/000/fff" title="SpongeBob SquarePants character image">

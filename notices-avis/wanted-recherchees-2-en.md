@@ -117,16 +117,18 @@ a.news-topic:hover, a.news-topic:active {
 </div>
 </div>
 <div class="col-md-4 pull-right">
-	<div class="wp-wanted-frame">
+	<div class="wp-wanted-frame" id="wp-photo-col">
 			<p class="wp-wanted-label">Wanted</p>
-	  <figure>
-	  <img alt="Mugshot of wanted person SpongeBob SquarePants" class="img-responsive" src="https://dummyimage.com/480x600/000/fff">
-      <figcaption>
-      <p class="small"><strong>SpongeBob SquarePants</strong><br>
-	  File number: 32473043</p>
-      </figcaption>
-	 </figure>
-  </div>
+			<figure>
+				<img alt="Mugshot of wanted person SpongeBob SquarePants" class="img-responsive" src="https://dummyimage.com/480x600/000/fff">
+				<figcaption>
+					<strong>SpongeBob SquarePants</strong>
+					<div class="d-flex file-number">
+						<span class="mrgn-rght-sm">File number:</span> <span>32473043</span>
+					</div>
+				</figcaption>
+			</figure>
+		</div>
 </div>
  <div class="mrgn-lft-md">	
 <section id="page-navigation" class="article-content mrgn-bttm-lg">

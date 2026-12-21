@@ -144,20 +144,20 @@ a.news-topic:hover, a.news-topic:active {
 <ul class="lst-spcd">
 				<li><strong>Name</strong>: SpongeBob SquarePants</li>
 				<li><strong>Year of birth</strong>: 1986</li>
-				<li><strong>Age at disappearance</strong>: N/A</li>
+				<li><strong>Age at disappearance</strong>: <abbr title="not applicable">N/A</abbr></li>
 				<li><strong>Gender</strong>: Male</li>
-	<li><strong>Height</strong>: 10 cm (4 in)</li>
 </ul></div>
 <div class="col-md-4">	
 <ul class="lst-spcd">	
+	<li><strong>Height</strong>: 10 cm (4 in)</li>
 				<li><strong>Weight</strong>: 28 g (1 oz)</li>
 				<li><strong>Hair colour</strong>: None</li>
 				<li><strong>Left eye colour</strong>: Blue</li>
-	<li><strong>Right eye colour</strong>: Blue</li>
 </ul></div>
 <div class="col-md-4">	
 <ul class="lst-spcd">
-				<li><strong>Ethnicity</strong>: Not applicable (fictional species)</li>
+	<li><strong>Right eye colour</strong>: Blue</li>
+				<li><strong>Ethnicity</strong>: N/A (fictional species)</li>
 				<li><strong>Build</strong>: Rectangular / sponge-like</li>
 				<li><strong>Complexion</strong>: Yellow, porous</li>
 			</ul>

@@ -141,14 +141,14 @@ a.news-topic:hover, a.news-topic:active {
 <h2 class="h3">Personal information</h2>
 <div class="row wb-eqht">
 <div class="col-md-4">	
-<ul classs="lst-spcd">
+<ul class="lst-spcd">
 				<li><strong>Name</strong>: SpongeBob SquarePants</li>
 				<li><strong>Year of birth</strong>: 1986</li>
 				<li><strong>Age at disappearance</strong>: Not applicable</li>
 				<li><strong>Gender</strong>: Male</li>
 </ul></div>
 <div class="col-md-4">	
-<ul classs="lst-spcd">	
+<ul class="lst-spcd">	
 				<li><strong>Height</strong>: 10 <abbr title="centimetres">cm</abbr> (4 <abbr title="inches">in</abbr>)</li>
 				<li><strong>Weight</strong>: 28 g (1 oz)</li>
 				<li><strong>Hair colour</strong>: None</li>
@@ -156,7 +156,7 @@ a.news-topic:hover, a.news-topic:active {
 	<li><strong>Right eye colour</strong>: Blue</li>
 </ul></div>
 <div class="col-md-4">	
-<ul classs="lst-spcd">
+<ul class="lst-spcd">
 				<li><strong>Ethnicity</strong>: Not applicable (fictional species)</li>
 				<li><strong>Build</strong>: Rectangular / sponge-like</li>
 				<li><strong>Complexion</strong>: Yellow, porous</li>
@@ -165,7 +165,7 @@ a.news-topic:hover, a.news-topic:active {
 </section>
 <section id="s2" aria-labelledby="s2-heading">
 <h2 class="h3">Last seen</h2>
-<ul classs="lst-spcd">
+<ul class="lst-spcd">
 				<li><strong>Date</strong>: <time datetime="1999-05-01T00:00:00Z">1999-05-01</time></li>
 				<li><strong>Time</strong>: Approximately N/A</li>
 				<li><strong>Location</strong>: Bikini Bottom, Pacific Ocean</li>
@@ -174,7 +174,7 @@ a.news-topic:hover, a.news-topic:active {
 </section>
 <section id="s3" aria-labelledby="s3-heading">	 
 <h2 class="h3" aria-labelledby="s3-heading">Identifying features</h2>
-<ul classs="lst-spcd">
+<ul class="lst-spcd">
 				<li><strong>Hair style</strong>: None</li>
 				<li><strong>Facial hair</strong>: None</li>
 				<li><strong>Distinctive features</strong>: Square body shape, large front teeth, porous sponge texture, prominent freckles</li>

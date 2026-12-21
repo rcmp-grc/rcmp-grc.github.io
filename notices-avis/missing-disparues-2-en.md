@@ -143,7 +143,7 @@ a.news-topic:hover, a.news-topic:active {
 <h2 class="h3">Personal information</h2>
 <div class="row wb-eqht">
 <div class="col-md-4">	
-<dl class="dl-horizontal brdr-0">
+<dl>
 				<dt>Name</dt>
 				<dd>SpongeBob SquarePants</dd>
 				<dt>Year of birth</dt>
@@ -154,7 +154,7 @@ a.news-topic:hover, a.news-topic:active {
 				<dd>Male</dd>
 </dl></div>
 <div class="col-md-4">	
-<dl class="dl-horizontal brdr-0">	
+<dl>	
 				<dt>Height</dt>
 				<dd>10 <abbr title="centimetres">cm</abbr> (4 <abbr title="inches">in</abbr>)</dd>
 				<dt>Weight</dt>
@@ -165,7 +165,7 @@ a.news-topic:hover, a.news-topic:active {
 				<dd>Blue</dd>
 </dl></div>
 <div class="col-md-4">	
-<dl class="dl-horizontal brdr-0">	
+<dl>	
 				<dt>Right eye colour</dt>
 				<dd>Blue</dd>
 				<dt>Ethnicity</dt>

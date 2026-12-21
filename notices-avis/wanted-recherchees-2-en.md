@@ -142,8 +142,8 @@ a.news-topic:hover, a.news-topic:active {
     <li><a href="#gc-contact">Contact us</a></li>
 	</ul>
 </section>	
-<p class="mrgn-bttm-md"><strong>Charges:</strong></p>
-<ul aria-label="Charges against SpongeBob SquarePants" id="wp-charges-list">
+<p class="mrgn-bttm-xs"><strong>Charges:</strong></p>
+<ul aria-label="Charges against SpongeBob SquarePants" id="wp-charges-list" class="mrgn-bttm-md">
 			<li>Theft of Krabby Patty formula</li>
 			<li>Conspiracy</li>
 			<li>Unlawfully at large</li>
@@ -156,8 +156,9 @@ a.news-topic:hover, a.news-topic:active {
 <div class="col-md-4">	
 <ul class="lst-spcd">
 				<li><strong>Name</strong>: SpongeBob SquarePants</li>
+	            <li><strong>Also known as</strong>: SpongeBoy, SB</li>
 				<li><strong>Year of birth</strong>: 1986</li>
-				<li><strong>Age at disappearance</strong>: <abbr title="not applicable">N/A</abbr></li>
+				<li><strong>Age</strong>: <abbr title="not applicable">N/A</abbr></li>
 				<li><strong>Gender</strong>: Male</li>
 </ul></div>
 <div class="col-md-4">	
@@ -177,11 +178,11 @@ a.news-topic:hover, a.news-topic:active {
 </div></div>
 </section>
 <section id="s2" aria-labelledby="s2-heading">
-<h2 class="h3">Last seen</h2>
+<h2 class="h3">Last known location</h2>
 <div class="row wb-eqht">	
 <div class="col-md-4">		
 <ul class="lst-spcd">
-				<li><strong>Date</strong>: <time datetime="1999-05-01T00:00:00Z">1999-05-01</time></li>
+				<li><strong>Date last seen</strong>: <time datetime="1999-05-01T00:00:00Z">1999-05-01</time></li>
 				<li><strong>Time</strong>: Approximately N/A</li>
 	<li><strong>Location</strong>: Bikini Bottom, Pacific Ocean</li>
 </ul>
@@ -189,6 +190,8 @@ a.news-topic:hover, a.news-topic:active {
 <div class="col-md-8">	
 	<ul class="lst-spcd">
 				<li><strong>Last known clothing</strong>: White short-sleeve shirt, red tie, brown square pants, black shoes</li>
+			</ul>
+	<li><strong>Likely whereabouts</strong>: Krusty Krab restaurant; Jellyfish Fields; Patrick Star's residence</li>
 			</ul>
 </div>
 </div>

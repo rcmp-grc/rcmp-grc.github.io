@@ -120,7 +120,6 @@ a.news-topic:hover, a.news-topic:active {
       <figcaption>
       <p class="small"><strong>SpongeBob SquarePants</strong><br>
 	  File number:32473043</p>
-				</div>
       </figcaption>
 	 </figure>
   </div>
@@ -183,12 +182,14 @@ a.news-topic:hover, a.news-topic:active {
 </section>   
 <section id="video" aria-labelledby="video-heading">	
 <h2 class="h3">Video</h2>
+<div class="col-md-8">	
 <figure class="wb-mltmd">
 		<video title="We are your next career">
 			<source type="video/youtube" src="https://www.youtube.com/watch?v=ow1Buo0PrTE">
 		</video>
 		<figcaption>
-<div class="accordion"><details class="acc-group"><summary class="wb-toggle tgl-tab" data-toggle="{&quot;parent&quot;: &quot;.accordion&quot;, &quot;group&quot;: &quot;.acc-group&quot;}">Video description - Prince George <abbr title="Royal Canadian Mounted Police">RCMP</abbr> Restorative Justice</summary><div class="tgl-panel"><p><b>Text overlay stating:</b> We acknowledge the land on which we live is the traditional, ancestral and unceded territories of the Lheidli T’enneh First Nations.</p><p><b>Described video:</b> the digits “2021” in the middle of the screen. Numbers rapidly scroll back to stop at 1989. The last digit turns into a red sphere.</p><p><b>Voice:</b> For over thirty years the Canadian Justice system has focused on a fairly standard process. An offender commits a crime, charges are laid in the courts, some combination of judges and juries will consider the charges, and if found guilty, will provide some form of a conviction in the form of restitution, probation, jail time or some combination of the three.</p><p><b>Described video:</b> the 8 and 9 drop out and the red sphere moves close to the 1. The sphere bumps into the 1 and it breaks into pieces. A courtroom setting drops down from above, with the red sphere representing the offender. There is a jury box full of multi-coloured spheres and a judge sitting in a separate box. The boxes are brown in colour. The judge and jury and the boxes drop away from the screen, and the red sphere turns into a letter “S” with two grey bars overlaid to represent a dollar sign. The grey bars zoom in and become jail cell bars and the red sphere reappears behind the bars.</p><p><b>Voice: </b>The problem with this method is it often doesn’t address the root cause of the crime, or take into account the reason for the person’s actions.</p></div></details></div></figcaption></figure></section>
+<div class="accordion"><details class="acc-group"><summary class="wb-toggle tgl-tab" data-toggle="{&quot;parent&quot;: &quot;.accordion&quot;, &quot;group&quot;: &quot;.acc-group&quot;}">Video description - Prince George <abbr title="Royal Canadian Mounted Police">RCMP</abbr> Restorative Justice</summary><div class="tgl-panel"><p><b>Text overlay stating:</b> We acknowledge the land on which we live is the traditional, ancestral and unceded territories of the Lheidli T’enneh First Nations.</p><p><b>Described video:</b> the digits “2021” in the middle of the screen. Numbers rapidly scroll back to stop at 1989. The last digit turns into a red sphere.</p><p><b>Voice:</b> For over thirty years the Canadian Justice system has focused on a fairly standard process. An offender commits a crime, charges are laid in the courts, some combination of judges and juries will consider the charges, and if found guilty, will provide some form of a conviction in the form of restitution, probation, jail time or some combination of the three.</p><p><b>Described video:</b> the 8 and 9 drop out and the red sphere moves close to the 1. The sphere bumps into the 1 and it breaks into pieces. A courtroom setting drops down from above, with the red sphere representing the offender. There is a jury box full of multi-coloured spheres and a judge sitting in a separate box. The boxes are brown in colour. The judge and jury and the boxes drop away from the screen, and the red sphere turns into a letter “S” with two grey bars overlaid to represent a dollar sign. The grey bars zoom in and become jail cell bars and the red sphere reappears behind the bars.</p><p><b>Voice: </b>The problem with this method is it often doesn’t address the root cause of the crime, or take into account the reason for the person’s actions.</p></div></details></div></figcaption></figure></div>
+</section>
 <section id="gallery">
 <h2 class="h3" aria-labelledby="gallery-heading">Image gallery</h2>	
 <div class="wb-lbx lbx-gal">

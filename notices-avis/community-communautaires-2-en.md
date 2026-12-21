@@ -126,7 +126,7 @@ a.news-topic:hover, a.news-topic:active {
 </section>	
 </div>
 	<div class="row mrgn-bttm-md">
-    <div class="col-md-10">
+    <div class="col-md-10 col-md-offset-1">
       <figure id="cn-hero">
         <img alt="RCMP Constable SpongeBob SquarePants kneeling on a sunlit street to greet Gary the snail, surrounded by smiling residents of Bikini Bottom" class="img-responsive" src="https://dummyimage.com/1200x600/000/fff">
         <figcaption>
@@ -152,16 +152,19 @@ a.news-topic:hover, a.news-topic:active {
 <p>"I had a feeling someone was missing him," Constable SquarePants said. "He didn't seem frightened. Just a little lost." The officer stayed nearby with Gary for several minutes and offered him a small piece of lunch while checking with people in the area to see if anyone recognised the snail.</p>
 <p>Before long, a resident passing by identified Gary and directed the officer toward Conch Street.</p>
 <p>Less than two hours after Gary was found, Ms. Krabs arrived at the detachment to bring him home. According to witnesses, the reunion was immediate. Gary circled around her feet before settling beside her while neighbours nearby applauded and cheered.</p>
-		<section id="h1">
+		<section id="s1">
         <h2>A community built through small connections</h2>
         <p>For many residents, the story was not only about a lost pet returning home. It was also about the relationships that helped make it happen so quickly.</p>
         <p>Neighbours recognised Gary. Residents knew the officer walking through the area that morning. People stopped to help without hesitation. In a busy world, those small moments of familiarity can matter more than people sometimes realise.</p>
+		<div class="col-md-8">
         <figure class="cn-inline-figure">
           <img alt="Residents of Conch Street gathered outside on a sunny morning, chatting with an RCMP officer and holding handmade welcome-home signs for Gary the snail" class="img-responsive" src="https://dummyimage.com/800x450/000/fff">
           <figcaption>
             Residents of Conch Street gathered to welcome Gary home. More than thirty neighbours attended the informal celebration. Photo: Bikini Bottom Detachment / RCMP
           </figcaption>
         </figure>
+		</div>
+			<div class="clearfix"></div>
         <p>The Bikini Bottom Detachment's community walk program has supported those kinds of connections for the past three years. Officers regularly patrol neighbourhoods on foot, speaking with residents, visiting local businesses and spending time in public spaces.</p>
 	 <p>"People interact differently when you're walking beside them instead of driving past in a vehicle," said Staff Sergeant Patrick Star, who oversees the program. "You have conversations you might not otherwise have. Trust grows over time, often through simple everyday interactions."</p>
 	 </section>
@@ -174,7 +177,7 @@ a.news-topic:hover, a.news-topic:active {
 </section>
 <section id="video" aria-labelledby="video-heading">	
 <h2 class="h3">Video</h2>
-<div class="col-md-10">
+<div class="col-md-8">
 <figure class="wb-mltmd">
 		<video title="We are your next career">
 			<source type="video/youtube" src="https://www.youtube.com/watch?v=ow1Buo0PrTE">

@@ -103,19 +103,7 @@ a.news-topic:hover, a.news-topic:active {
 }	
 </style>
 <article>
-<div class="row">
-  <div class="news-alert pull-right col-sm-4">
-	  <h2><span class="label label-default">Updated</span></h2>
-	  <ul>
-	  <li>Changed from a month-long campaign to a week, 15:22:03</li>
-      <li>Added tip: Wear all the gear, all the time, 11:22:33</li>
-	  </ul>
-  </div>
-  <div class="mrgn-lft-md">
-   <p class="lead">SpongeBob is a good-natured, naive, and enthusiastic sea sponge. </p>
- </div>
-</div>
-<div class="clearfix"></div>
+<p class="lead">SpongeBob is a good-natured, naive, and enthusiastic sea sponge. </p>
 <div class="explore">
 <div class="byline">	
 <ol class="list-inline">
@@ -130,8 +118,7 @@ a.news-topic:hover, a.news-topic:active {
 	  <figure>
 	  <img src="https://dummyimage.com/480x600/000/fff" class="img-responsive full-width" alt=" " />
       <figcaption>
-      <p class="small">SpongeBob SquarePants</p>
-      <strong>SpongeBob SquarePants</strong>
+      <p class="small"><strong>SpongeBob SquarePants</strong></p>
 				<div class="d-flex file-number">
 					<span class="mrgn-rght-sm">File number:</span> <span>32473043</span>
 				</div>
@@ -145,8 +132,8 @@ a.news-topic:hover, a.news-topic:active {
 		<li><a href="#s1">Personal information</a></li>
 		<li><a href="#s2">Last seen</a></li>
 		<li><a href="#s3">Identifying features</a></li>
-    <li><a href="#video">Identifying features</a></li>
-    <li><a href="#gallery">Image galllery</a></li>
+    <li><a href="#video">Video</a></li>
+    <li><a href="#gallery">Image gallery</a></li>
     <li><a href="#information">Do you have any information</a></li>
     <li><a href="#contact">Media contact</a></li>
 	</ul>
@@ -205,7 +192,7 @@ a.news-topic:hover, a.news-topic:active {
 				<dd>Square body shape, large front teeth, porous sponge texture, prominent freckles</dd>
 			</dl>
 </section>   
-<section id="video">	
+<section id="video" aria-labelledby="video-heading">	
 <h2 class="h3">Video</h2>
 <figure class="wb-mltmd">
 		<video title="We are your next career">

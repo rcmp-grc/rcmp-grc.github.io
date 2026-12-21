@@ -119,7 +119,7 @@ a.news-topic:hover, a.news-topic:active {
 	  <img src="https://dummyimage.com/480x600/000/fff" class="img-responsive full-width" alt=" " />
       <figcaption>
       <p class="small"><strong>SpongeBob SquarePants</strong><br>
-	  File number:32473043</p>
+	  File number: 32473043</p>
       </figcaption>
 	 </figure>
   </div>

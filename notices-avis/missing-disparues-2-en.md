@@ -141,6 +141,8 @@ a.news-topic:hover, a.news-topic:active {
 <p>SpongeBob is a good-natured, naive, and enthusiastic sea sponge. He lives in a submerged pineapple with his pet snail Gary in the fictional underwater city of Bikini Bottom, which is also home to other anthropomorphic sea creatures. SpongeBob is often seen in the company of his best friend Patrick Star. He is obsessively attached to his job as a fry cook at the Krusty Krab. His boss is Mr. Krabs, and his co-worker Squidward Tentacles works as the cashier.</p>
 <section id="s1" aria-labelledby="s1-heading">
 <h2 class="h3">Personal information</h2>
+<div class="row wb-eqht">
+<div class="col-md-4">	
 <dl class="dl-horizontal brdr-0">
 				<dt>Name</dt>
 				<dd>SpongeBob SquarePants</dd>
@@ -150,6 +152,9 @@ a.news-topic:hover, a.news-topic:active {
 				<dd>Not applicable</dd>
 				<dt>Gender</dt>
 				<dd>Male</dd>
+</dl></div>
+<div class="col-md-4">	
+<dl class="dl-horizontal brdr-0">	
 				<dt>Height</dt>
 				<dd>10 <abbr title="centimetres">cm</abbr> (4 <abbr title="inches">in</abbr>)</dd>
 				<dt>Weight</dt>
@@ -158,6 +163,9 @@ a.news-topic:hover, a.news-topic:active {
 				<dd>None</dd>
 				<dt>Left eye colour</dt>
 				<dd>Blue</dd>
+</dl></div>
+<div class="col-md-4">	
+<dl class="dl-horizontal brdr-0">	
 				<dt>Right eye colour</dt>
 				<dd>Blue</dd>
 				<dt>Ethnicity</dt>
@@ -167,6 +175,7 @@ a.news-topic:hover, a.news-topic:active {
 				<dt>Complexion</dt>
 				<dd>Yellow, porous</dd>
 			</dl>
+</div></div>
 </section>
 <section id="s2" aria-labelledby="s2-heading">
 <h2 class="h3">Last seen</h2>

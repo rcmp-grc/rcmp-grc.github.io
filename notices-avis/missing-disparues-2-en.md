@@ -165,20 +165,35 @@ a.news-topic:hover, a.news-topic:active {
 </section>
 <section id="s2" aria-labelledby="s2-heading">
 <h2 class="h3">Last seen</h2>
+<div class="row wb-eqht">	
+<div class="col-md-4">		
 <ul class="lst-spcd">
 				<li><strong>Date</strong>: <time datetime="1999-05-01T00:00:00Z">1999-05-01</time></li>
 				<li><strong>Time</strong>: Approximately N/A</li>
+</ul>
+</div>
+<div class="col-md-8">	
+	<ul class="lst-spcd">
 				<li><strong>Location</strong>: Bikini Bottom, Pacific Ocean</li>
 				<li><strong>Last known clothing</strong>: White short-sleeve shirt, red tie, brown square pants, black shoes</li>
 			</ul>
+</div>
+</div>
 </section>
 <section id="s3" aria-labelledby="s3-heading">	 
 <h2 class="h3" aria-labelledby="s3-heading">Identifying features</h2>
+<div class="row wb-eqht">	
+<div class="col-md-4">	
 <ul class="lst-spcd">
 				<li><strong>Hair style</strong>: None</li>
 				<li><strong>Facial hair</strong>: None</li>
+</ul>
+<div class="col-md-8">	
+<ul class="lst-spcd">	
 				<li><strong>Distinctive features</strong>: Square body shape, large front teeth, porous sponge texture, prominent freckles</li>
 			</ul>
+</div>
+</div>
 </section>   
 <section id="video" aria-labelledby="video-heading">	
 <h2 class="h3">Video</h2>

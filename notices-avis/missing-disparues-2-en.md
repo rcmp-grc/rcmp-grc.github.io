@@ -115,7 +115,6 @@ a.news-topic:hover, a.news-topic:active {
 	</ol>
 </div>
 </div>
-	<div class="row">
 <div class="col-md-4 pull-right">
 	  <figure>
 	  <img src="https://dummyimage.com/480x600/000/fff" class="img-responsive full-width" alt=" " />
@@ -258,6 +257,5 @@ a.news-topic:hover, a.news-topic:active {
 	</div>
 	</div>
    </section>
-</div>
 </div>
 <div class="clearfix"></div>		

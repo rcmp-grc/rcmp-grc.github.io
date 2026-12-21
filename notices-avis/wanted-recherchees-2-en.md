@@ -116,8 +116,8 @@ a.news-topic:hover, a.news-topic:active {
 	</ol>
 </div>
 </div>
-<div class="col-md-4 pull-right">
-	<div class="wp-wanted-frame" id="wp-photo-col">
+<div class="col-md-4 pull-right" id="wp-photo-col">
+	<div class="wp-wanted-frame">
 			<p class="wp-wanted-label">Wanted</p>
 			<figure>
 				<img alt="Mugshot of wanted person SpongeBob SquarePants" class="img-responsive" src="https://dummyimage.com/480x600/000/fff">

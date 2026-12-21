@@ -142,7 +142,7 @@ a.news-topic:hover, a.news-topic:active {
     <li><a href="#gc-contact">Contact us</a></li>
 	</ul>
 </section>	
-<p class="mrgn-bttm-xs"><strong>Charges:</strong></p>
+<p class="mrgn-bttm-md"><strong>Charges:</strong></p>
 <ul aria-label="Charges against SpongeBob SquarePants" id="wp-charges-list">
 			<li>Theft of Krabby Patty formula</li>
 			<li>Conspiracy</li>

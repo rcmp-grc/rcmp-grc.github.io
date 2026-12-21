@@ -145,7 +145,7 @@ a.news-topic:hover, a.news-topic:active {
 <div class="col-md-4">	
 <ul>
 				<li><strong>Name</strong>: SpongeBob SquarePants</li>
-				<li><strong>Year of birth</strong>: 1986</dd>
+				<li><strong>Year of birth</strong>: 1986</li>
 				<li><strong>Age at disappearance</strong>: Not applicable</li>
 				<li><strong>Gender</strong>: Male</li>
 </ul></div>

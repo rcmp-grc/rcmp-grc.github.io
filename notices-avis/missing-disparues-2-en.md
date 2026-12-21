@@ -136,7 +136,7 @@ a.news-topic:hover, a.news-topic:active {
     <li><a href="#gc-contact">Media contact</a></li>
 	</ul>
 </section>	
-<p>SpongeBob is a good-natured, naive, and enthusiastic sea sponge. He lives in a submerged pineapple with his pet snail Gary in the fictional underwater city of Bikini Bottom, which is also home to other anthropomorphic sea creatures. SpongeBob is often seen in the company of his best friend Patrick Star. He is obsessively attached to his job as a fry cook at the Krusty Krab. His boss is Mr. Krabs, and his co-worker Squidward Tentacles works as the cashier.</p>
+<p>SpongeBob lives in a submerged pineapple with his pet snail Gary in the fictional underwater city of Bikini Bottom, which is also home to other anthropomorphic sea creatures. SpongeBob is often seen in the company of his best friend Patrick Star. He is obsessively attached to his job as a fry cook at the Krusty Krab. His boss is Mr. Krabs, and his co-worker Squidward Tentacles works as the cashier.</p>
 <section id="s1" aria-labelledby="s1-heading">
 <h2 class="h3">Personal information</h2>
 <div class="row wb-eqht">
@@ -144,12 +144,12 @@ a.news-topic:hover, a.news-topic:active {
 <ul class="lst-spcd">
 				<li><strong>Name</strong>: SpongeBob SquarePants</li>
 				<li><strong>Year of birth</strong>: 1986</li>
-				<li><strong>Age at disappearance</strong>: Not applicable</li>
+				<li><strong>Age at disappearance</strong>: N/A</li>
 				<li><strong>Gender</strong>: Male</li>
+	<li><strong>Height</strong>: 10 cm (4 in)</li>
 </ul></div>
 <div class="col-md-4">	
 <ul class="lst-spcd">	
-				<li><strong>Height</strong>: 10 <abbr title="centimetres">cm</abbr> (4 <abbr title="inches">in</abbr>)</li>
 				<li><strong>Weight</strong>: 28 g (1 oz)</li>
 				<li><strong>Hair colour</strong>: None</li>
 				<li><strong>Left eye colour</strong>: Blue</li>

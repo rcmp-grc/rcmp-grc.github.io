@@ -183,7 +183,7 @@ a.news-topic:hover, a.news-topic:active {
 </section>   
 <section id="video" aria-labelledby="video-heading">	
 <h2 class="h3">Video</h2>
-<div class="col-md-8 mrgn-lft-sm">
+<div class="col-md-8">
 <figure class="wb-mltmd">
 		<video title="We are your next career">
 			<source type="video/youtube" src="https://www.youtube.com/watch?v=ow1Buo0PrTE">
@@ -206,11 +206,6 @@ a.news-topic:hover, a.news-topic:active {
 		</li>
 	</ul>
 </div>
-</section>
-<section id="information" aria-labelledby="information-heading">
-<h2 class="h3">Do you have any information</h2>	
-<blockquote class="cn-pullquote"><p>Community policing is about relationships. Sometimes those relationships include a six-foot polar bear mascot wearing an RCMP scarf.<br>
-<span class="small"><cite>RCMP Community Engagement Officer</cite></span></p></blockquote>
 </section>	
 <section id="gc-contact" class="contact-us">
 	<h2 class="h3">Contact us</h2>

@@ -112,6 +112,16 @@ a.news-topic:hover, a.news-topic:active {
   <li><span class="author-name"><i class="fa-regular fa-circle-user"></i>&nbsp;&nbsp;<a href="#">British Columbia RCMP</a></span></li>
 	</ol>
 </div>
+	<div class="row mrgn-bttm-md">
+    <div class="col-md-10 col-md-offset-1">
+      <figure id="cn-hero">
+        <img alt="RCMP Constable SpongeBob SquarePants kneeling on a sunlit street to greet Gary the snail, surrounded by smiling residents of Bikini Bottom" class="img-responsive" src="https://dummyimage.com/1200x600/000/fff">
+        <figcaption>
+          <strong>Constable SpongeBob SquarePants with Gary shortly before the reunion — Bikini Bottom, May 2026</strong> Residents gathered outside the Krusty Krab to celebrate Gary's safe return home. Photo: Bikini Bottom Detachment / RCMP
+        </figcaption>
+      </figure>
+    </div>
+  </div>
 	<section id="page-navigation" class="article-content mrgn-bttm-lg">
 	<h2 class="h3 mrgn-tp-0">On this page</h2>
 	<ul>
@@ -125,16 +135,6 @@ a.news-topic:hover, a.news-topic:active {
 	</ul>
 </section>	
 </div>
-	<div class="row mrgn-bttm-md">
-    <div class="col-md-10 col-md-offset-1">
-      <figure id="cn-hero">
-        <img alt="RCMP Constable SpongeBob SquarePants kneeling on a sunlit street to greet Gary the snail, surrounded by smiling residents of Bikini Bottom" class="img-responsive" src="https://dummyimage.com/1200x600/000/fff">
-        <figcaption>
-          <strong>Constable SpongeBob SquarePants with Gary shortly before the reunion — Bikini Bottom, May 2026</strong> Residents gathered outside the Krusty Krab to celebrate Gary's safe return home. Photo: Bikini Bottom Detachment / RCMP
-        </figcaption>
-      </figure>
-    </div>
-  </div>
  <div id="cn-body">
         <div aria-label="Story highlights" class="cn-infobox" role="note">
           <h2 class="h3">Story highlights</h2>

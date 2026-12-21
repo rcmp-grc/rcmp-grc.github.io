@@ -188,6 +188,7 @@ a.news-topic:hover, a.news-topic:active {
 				<li><strong>Hair style</strong>: None</li>
 				<li><strong>Facial hair</strong>: None</li>
 </ul>
+</div>	
 <div class="col-md-8">	
 <ul class="lst-spcd">	
 				<li><strong>Distinctive features</strong>: Square body shape, large front teeth, porous sponge texture, prominent freckles</li>

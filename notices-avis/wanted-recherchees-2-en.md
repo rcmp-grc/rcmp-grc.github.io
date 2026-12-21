@@ -105,7 +105,6 @@ a.news-topic:hover, a.news-topic:active {
 <div aria-live="polite" class="alert alert-danger" role="alert">
 	<h2 class="h4">Warning — Do not approach this person.</h2>
 	<p>This suspect may be armed and dangerous. Do not attempt to apprehend them yourself. Report any sightings immediately through the channels below.</p>
-	<p>Tips submitted through Crime Stoppers are fully anonymous, you will never need to speak to an investigator.</p>
 </div>
 <p>SpongeBob SquarePants is a good-natured but allegedly deceptive sea sponge currently wanted in connection with the theft of the Krabby Patty secret formula.</p>
 <div class="explore">
@@ -128,6 +127,7 @@ a.news-topic:hover, a.news-topic:active {
       </figcaption>
 	 </figure>
   </div>
+</div>
  <div class="mrgn-lft-md">	
 <section id="page-navigation" class="article-content mrgn-bttm-lg">
 	<h2 class="h3 mrgn-tp-0">On this page</h2>
@@ -147,6 +147,7 @@ a.news-topic:hover, a.news-topic:active {
 			<li>Unlawfully at large</li>
 </ul>	 
 <p>SpongeBob SquarePants was last observed in the Bikini Bottom area. He is known to frequent the Krusty Krab and Jellyfish Fields, and may be in the company of Patrick Star. Approach is not advised, contact authorities immediately if located.</p>
+<p>Tips submitted through Crime Stoppers are fully anonymous, you will never need to speak to an investigator.</p>
 <section id="s1" aria-labelledby="s1-heading">
 <h2 class="h3">Personal information</h2>
 <div class="row wb-eqht">

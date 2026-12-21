@@ -103,11 +103,7 @@ a.news-topic:hover, a.news-topic:active {
 }	
 </style>
 <article>
-  <div class="mrgn-lft-md">
    <p class="lead">After a retired sea snail wandered away from home, one RCMP officer's simple act of kindness helped bring a neighbourhood together and reminded residents of the value of looking out for one another.</p>
- </div>
-</div>
-<div class="clearfix"></div>
 <div class="explore">
 <div class="byline">	
 <ol class="list-inline">
@@ -130,7 +126,7 @@ a.news-topic:hover, a.news-topic:active {
 </section>	
 </div>
 	<div class="row mrgn-bttm-md">
-    <div class="col-md-10 col-md-offset-1">
+    <div class="col-md-10">
       <figure id="cn-hero">
         <img alt="RCMP Constable SpongeBob SquarePants kneeling on a sunlit street to greet Gary the snail, surrounded by smiling residents of Bikini Bottom" class="img-responsive" src="https://dummyimage.com/1200x600/000/fff">
         <figcaption>
@@ -149,13 +145,13 @@ a.news-topic:hover, a.news-topic:active {
             <li>The detachment's community walk program has been in place for three years</li>
           </ul>
         </div>
-	 <p>It started with a quiet meow.</p>
-        <p>On a warm morning in early May, Constable SpongeBob SquarePants of the Bikini Bottom RCMP Detachment was finishing a routine community walk when he noticed a small silver-shelled snail moving slowly along the sidewalk outside the Krusty Krab. The snail appeared calm, but clearly far from home.</p>
-        <p>The snail, later identified as Gary, had wandered away from his home on Conch Street sometime the night before. His owner, retired jellyfish farmer Ms. Pearl Krabs, had spent hours searching the neighbourhood before filing a lost animal report with the detachment earlier that morning.</p>
-        <p>"I had a feeling someone was missing him," Constable SquarePants said. "He didn't seem frightened. Just a little lost." The officer stayed nearby with Gary for several minutes and offered him a small piece of lunch while checking with people in the area to see if anyone recognised the snail.</p>
-        <p>Before long, a resident passing by identified Gary and directed the officer toward Conch Street.</p>
-    
-        <p>Less than two hours after Gary was found, Ms. Krabs arrived at the detachment to bring him home. According to witnesses, the reunion was immediate. Gary circled around her feet before settling beside her while neighbours nearby applauded and cheered.</p>
+ </div>
+<p>It started with a quiet meow.</p>
+<p>On a warm morning in early May, Constable SpongeBob SquarePants of the Bikini Bottom RCMP Detachment was finishing a routine community walk when he noticed a small silver-shelled snail moving slowly along the sidewalk outside the Krusty Krab. The snail appeared calm, but clearly far from home.</p>
+<p>The snail, later identified as Gary, had wandered away from his home on Conch Street sometime the night before. His owner, retired jellyfish farmer Ms. Pearl Krabs, had spent hours searching the neighbourhood before filing a lost animal report with the detachment earlier that morning.</p>
+<p>"I had a feeling someone was missing him," Constable SquarePants said. "He didn't seem frightened. Just a little lost." The officer stayed nearby with Gary for several minutes and offered him a small piece of lunch while checking with people in the area to see if anyone recognised the snail.</p>
+<p>Before long, a resident passing by identified Gary and directed the officer toward Conch Street.</p>
+<p>Less than two hours after Gary was found, Ms. Krabs arrived at the detachment to bring him home. According to witnesses, the reunion was immediate. Gary circled around her feet before settling beside her while neighbours nearby applauded and cheered.</p>
 		<section id="h1">
         <h2>A community built through small connections</h2>
         <p>For many residents, the story was not only about a lost pet returning home. It was also about the relationships that helped make it happen so quickly.</p>
@@ -175,11 +171,10 @@ a.news-topic:hover, a.news-topic:active {
         <p>Constable SquarePants said he was simply doing his job.</p>
         <p>"You see something that needs help, and you help," he said. "That's really all there was to it."</p>
         <p>For residents of Conch Street, though, the moment left a lasting impression. It was a reminder that community safety is not always about large events or major incidents. Sometimes it is found in quieter moments — a neighbour paying attention, an officer stopping to help, and a small lost snail making his way back home.</p>
-      </div>
 </section>
 <section id="video" aria-labelledby="video-heading">	
 <h2 class="h3">Video</h2>
-<div class="col-md-8">
+<div class="col-md-10">
 <figure class="wb-mltmd">
 		<video title="We are your next career">
 			<source type="video/youtube" src="https://www.youtube.com/watch?v=ow1Buo0PrTE">
@@ -265,8 +260,6 @@ a.news-topic:hover, a.news-topic:active {
 	</div>
 	</div>
    </section>
-</div>
-</div>
 <div class="clearfix"></div>		
 <div class="explore">		
 <section id="topics">

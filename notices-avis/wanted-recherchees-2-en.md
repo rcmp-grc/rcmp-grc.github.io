@@ -5,10 +5,10 @@ date_modified: 2026-12-21
 lang: en
 lang_url: missing-disparues-fr.html
 issued: 2026-12-21
-lead: Missing person
+lead: Wanted
 breadcrumbs:
-  - label: "Missing person"
-    url: "/en/notices-avis/missinglist-disparuesliste-en.html"
+  - label: "Wanted person"
+    url: "/en/notices-avis/wantedlist-rechercheesliste-en.html"
 custom_css: /assets/css/careers.css
 ---
 
@@ -103,9 +103,11 @@ a.news-topic:hover, a.news-topic:active {
 }	
 </style>
 <div aria-live="polite" class="alert alert-danger" role="alert">
-	<p>This person is reported missing, if you have information, contact your local police or RCMP detachment or call <strong class="nowrap">9-1-1</strong> in an emergency.</p>
+	<h2 class="h4">Warning — Do not approach this person.</h2>
+	<p>This suspect may be armed and dangerous. Do not attempt to apprehend them yourself. Report any sightings immediately through the channels below.</p>
+	<p>Tips submitted through Crime Stoppers are fully anonymous, you will never need to speak to an investigator.</p>
 </div>
-<p class="lead">SpongeBob is a good-natured, naive, and enthusiastic sea sponge. </p>
+<p>SpongeBob SquarePants is a good-natured but allegedly deceptive sea sponge currently wanted in connection with the theft of the Krabby Patty secret formula.</p>
 <div class="explore">
 <div class="byline">	
 <ol class="list-inline">
@@ -116,8 +118,10 @@ a.news-topic:hover, a.news-topic:active {
 </div>
 </div>
 <div class="col-md-4 pull-right">
+	<div class="wp-wanted-frame">
+			<p class="wp-wanted-label">Wanted</p>
 	  <figure>
-	  <img src="https://dummyimage.com/480x600/000/fff" class="img-responsive full-width" alt=" " />
+	  <img alt="Mugshot of wanted person SpongeBob SquarePants" class="img-responsive" src="https://dummyimage.com/480x600/000/fff">
       <figcaption>
       <p class="small"><strong>SpongeBob SquarePants</strong><br>
 	  File number: 32473043</p>
@@ -136,7 +140,13 @@ a.news-topic:hover, a.news-topic:active {
     <li><a href="#gc-contact">Contact us</a></li>
 	</ul>
 </section>	
-<p>SpongeBob lives in a submerged pineapple with his pet snail Gary in the fictional underwater city of Bikini Bottom, which is also home to other anthropomorphic sea creatures. SpongeBob is often seen in the company of his best friend Patrick Star. He is obsessively attached to his job as a fry cook at the Krusty Krab. His boss is Mr. Krabs, and his co-worker Squidward Tentacles works as the cashier.</p>
+<p class="mrgn-bttm-xs"><strong>Charges:</strong></p>
+<ul aria-label="Charges against SpongeBob SquarePants" id="wp-charges-list">
+			<li>Theft of Krabby Patty formula</li>
+			<li>Conspiracy</li>
+			<li>Unlawfully at large</li>
+</ul>	 
+<p>SpongeBob SquarePants was last observed in the Bikini Bottom area. He is known to frequent the Krusty Krab and Jellyfish Fields, and may be in the company of Patrick Star. Approach is not advised, contact authorities immediately if located.</p>
 <section id="s1" aria-labelledby="s1-heading">
 <h2 class="h3">Personal information</h2>
 <div class="row wb-eqht">

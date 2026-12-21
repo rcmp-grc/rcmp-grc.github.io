@@ -5,7 +5,7 @@ date_modified: 2026-12-21
 lang: en
 lang_url: missing-disparues-fr.html
 issued: 2026-12-21
-lead: News release
+lead: Missing person
 breadcrumbs:
   - label: "Missing person"
     url: "/en/notices-avis/missinglist-disparuesliste-en.html"
@@ -143,38 +143,26 @@ a.news-topic:hover, a.news-topic:active {
 <h2 class="h3">Personal information</h2>
 <div class="row wb-eqht">
 <div class="col-md-4">	
-<dl>
-				<dt>Name</dt>
-				<dd>SpongeBob SquarePants</dd>
-				<dt>Year of birth</dt>
-				<dd>1986</dd>
-				<dt>Age at disappearance</dt>
-				<dd>Not applicable</dd>
-				<dt>Gender</dt>
-				<dd>Male</dd>
-</dl></div>
+<ul>
+				<li><strong>Name</strong>: SpongeBob SquarePants</li>
+				<li><strong>Year of birth</strong>: 1986</dd>
+				<li><strong>Age at disappearance</strong>: Not applicable</li>
+				<li><strong>Gender</strong>: Male</li>
+</ul></div>
 <div class="col-md-4">	
-<dl>	
-				<dt>Height</dt>
-				<dd>10 <abbr title="centimetres">cm</abbr> (4 <abbr title="inches">in</abbr>)</dd>
-				<dt>Weight</dt>
-				<dd>28 g (1 oz)</dd>
-				<dt>Hair colour</dt>
-				<dd>None</dd>
-				<dt>Left eye colour</dt>
-				<dd>Blue</dd>
-</dl></div>
+<ul>	
+				<li><strong>Height</strong>: 10 <abbr title="centimetres">cm</abbr> (4 <abbr title="inches">in</abbr>)</li>
+				<li><strong>Weight</strong>: 28 g (1 oz)</li>
+				<li><strong>Hair colour</strong>: None</li>
+				<li><strong>Left eye colour</strong>: Blue</li>
+</ul></div>
 <div class="col-md-4">	
-<dl>	
-				<dt>Right eye colour</dt>
-				<dd>Blue</dd>
-				<dt>Ethnicity</dt>
-				<dd>Not applicable (fictional species)</dd>
-				<dt>Build</dt>
-				<dd>Rectangular / sponge-like</dd>
-				<dt>Complexion</dt>
-				<dd>Yellow, porous</dd>
-			</dl>
+<ul>	
+				<li><strong>Right eye colour</strong>: Blue</li>
+				<li><strong>Ethnicity</strong>: Not applicable (fictional species)</li>
+				<li><strong>Build</strong>: Rectangular / sponge-like</li>
+				<li><strong>Complexion</strong>: Yellow, porous</li>
+			</ul>
 </div></div>
 </section>
 <section id="s2" aria-labelledby="s2-heading">

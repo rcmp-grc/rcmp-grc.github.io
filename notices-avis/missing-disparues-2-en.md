@@ -133,7 +133,7 @@ a.news-topic:hover, a.news-topic:active {
 		<li><a href="#s3">Identifying features</a></li>
     <li><a href="#video">Video</a></li>
     <li><a href="#gallery">Image gallery</a></li>
-    <li><a href="#gc-contact">Media contact</a></li>
+    <li><a href="#gc-contact">Contact us</a></li>
 	</ul>
 </section>	
 <p>SpongeBob lives in a submerged pineapple with his pet snail Gary in the fictional underwater city of Bikini Bottom, which is also home to other anthropomorphic sea creatures. SpongeBob is often seen in the company of his best friend Patrick Star. He is obsessively attached to his job as a fry cook at the Krusty Krab. His boss is Mr. Krabs, and his co-worker Squidward Tentacles works as the cashier.</p>

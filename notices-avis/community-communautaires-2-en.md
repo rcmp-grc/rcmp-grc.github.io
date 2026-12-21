@@ -7,8 +7,8 @@ lang_url: news-release-communique-presse-fr.html
 issued: 2026-12-21
 lead: Community news
 breadcrumbs:
-  - label: Community news"
-    url: "/en/news"
+  - label: "Community news"
+    url: "/en/notices-avis/communitylist-communautairesliste-en.html"
 custom_css: /assets/css/careers.css
 ---
 

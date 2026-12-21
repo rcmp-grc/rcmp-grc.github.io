@@ -156,7 +156,7 @@ a.news-topic:hover, a.news-topic:active {
         <h2>A community built through small connections</h2>
         <p>For many residents, the story was not only about a lost pet returning home. It was also about the relationships that helped make it happen so quickly.</p>
         <p>Neighbours recognised Gary. Residents knew the officer walking through the area that morning. People stopped to help without hesitation. In a busy world, those small moments of familiarity can matter more than people sometimes realise.</p>
-		<div class="col-md-8">
+		<div class="col-md-8 mrgn-lft-0">
         <figure class="cn-inline-figure">
           <img alt="Residents of Conch Street gathered outside on a sunny morning, chatting with an RCMP officer and holding handmade welcome-home signs for Gary the snail" class="img-responsive" src="https://dummyimage.com/800x450/000/fff">
           <figcaption>

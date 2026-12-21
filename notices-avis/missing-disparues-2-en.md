@@ -102,7 +102,9 @@ a.news-topic:hover, a.news-topic:active {
 	border: 1px solid #595959;
 }	
 </style>
-<article>
+<div aria-live="polite" class="alert alert-danger" role="alert">
+	<p>This person is reported missing, if you have information, contact your local police or RCMP detachment or call <strong class="nowrap">9-1-1</strong> in an emergency.</p>
+</div>
 <p class="lead">SpongeBob is a good-natured, naive, and enthusiastic sea sponge. </p>
 <div class="explore">
 <div class="byline">	
@@ -132,7 +134,6 @@ a.news-topic:hover, a.news-topic:active {
 		<li><a href="#s3">Identifying features</a></li>
     <li><a href="#video">Video</a></li>
     <li><a href="#gallery">Image gallery</a></li>
-    <li><a href="#information">Do you have any information</a></li>
     <li><a href="#contact">Media contact</a></li>
 	</ul>
 </section>	
@@ -182,7 +183,7 @@ a.news-topic:hover, a.news-topic:active {
 </section>   
 <section id="video" aria-labelledby="video-heading">	
 <h2 class="h3">Video</h2>
-<div class="col-md-8 mrgn-lft-0">
+<div class="col-md-8 mrgn-lft-sm">
 <figure class="wb-mltmd">
 		<video title="We are your next career">
 			<source type="video/youtube" src="https://www.youtube.com/watch?v=ow1Buo0PrTE">

@@ -170,11 +170,11 @@ a.news-topic:hover, a.news-topic:active {
 <ul class="lst-spcd">
 				<li><strong>Date</strong>: <time datetime="1999-05-01T00:00:00Z">1999-05-01</time></li>
 				<li><strong>Time</strong>: Approximately N/A</li>
+	<li><strong>Location</strong>: Bikini Bottom, Pacific Ocean</li>
 </ul>
 </div>
 <div class="col-md-8">	
 	<ul class="lst-spcd">
-				<li><strong>Location</strong>: Bikini Bottom, Pacific Ocean</li>
 				<li><strong>Last known clothing</strong>: White short-sleeve shirt, red tie, brown square pants, black shoes</li>
 			</ul>
 </div>

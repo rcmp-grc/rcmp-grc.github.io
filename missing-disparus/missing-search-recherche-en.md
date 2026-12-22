@@ -755,10 +755,8 @@ lang_url: missing-search-rechearce-fr.html
                         </select>
                     </div>
 
-<div class="height-filter">
-
-  <fieldset>
-    <legend class="re-select-label">Height range</legend>
+                    <div class="re-select-group">
+                        <label class="re-select-label" for="re-select-appearance-appearance-teeth">Height range</label>
 
     <p id="height-instructions" class="small">
       Use the sliders or select a height from the dropdown lists.
@@ -873,7 +871,7 @@ lang_url: missing-search-rechearce-fr.html
 
     </div>
 
-  </fieldset>
+
 
 </div>
 

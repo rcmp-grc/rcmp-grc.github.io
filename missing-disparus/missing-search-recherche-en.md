@@ -758,9 +758,9 @@ lang_url: missing-search-rechearce-fr.html
 <div class="height-filter">
 
   <fieldset>
-    <legend class="h3">Height range</legend>
+    <legend class="re-select-label>Height range</legend>
 
-    <p id="height-instructions" class="height-instructions">
+    <p id="height-instructions" class="small">
       Use the sliders or select a height from the dropdown lists.
       Minimum height cannot exceed maximum height.
     </p>
@@ -768,7 +768,7 @@ lang_url: missing-search-rechearce-fr.html
     <!-- Minimum height -->
     <div class="form-group height-control">
 
-      <label for="minimum-height" class="control-label">
+      <label for="minimum-height" class="re-input-text">
         <strong>Minimum height</strong>
       </label>
 
@@ -793,7 +793,7 @@ lang_url: missing-search-rechearce-fr.html
         <span>213 cm</span>
       </div>
 
-      <label for="minimum-height-select" class="control-label">
+      <label for="minimum-height-select" class="re-input-text">
         Choose minimum height
       </label>
 
@@ -822,7 +822,7 @@ lang_url: missing-search-rechearce-fr.html
     <!-- Maximum height -->
     <div class="form-group height-control">
 
-      <label for="maximum-height" class="control-label">
+      <label for="maximum-height" class="re-input-text">
         <strong>Maximum height</strong>
       </label>
 
@@ -847,7 +847,7 @@ lang_url: missing-search-rechearce-fr.html
         <span>213 cm</span>
       </div>
 
-      <label for="maximum-height-select" class="control-label">
+      <label for="maximum-height-select" class="re-input-text">
         Choose maximum height
       </label>
 

@@ -327,6 +327,51 @@ lang_url: missing-search-rechearce-fr.html
         align-items: center;
     }
 
+  .height-filter {
+    max-width: 650px;
+  }
+
+  .height-filter .height-control {
+    margin-bottom: 30px;
+  }
+
+  .height-filter .height-value {
+    display: block;
+    font-weight: 700;
+    margin: 10px 0;
+  }
+
+  .height-filter input[type="range"] {
+    display: block;
+    width: 100%;
+    min-height: 34px;
+    accent-color: #263f70;
+    cursor: pointer;
+    margin: 15px 0;
+  }
+
+  .height-filter .height-endpoints {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+
+  .height-filter select {
+    display: block;
+    max-width: 100%;
+  }
+
+  .height-filter input[type="range"]:focus-visible,
+  .height-filter select:focus-visible {
+    outline: 3px solid #ffbf47;
+    outline-offset: 3px;
+  }
+
+  .height-filter .height-instructions {
+    margin-bottom: 20px;
+  }
+
     .results {
         display: flex;
         flex-direction: column;
@@ -668,7 +713,171 @@ lang_url: missing-search-rechearce-fr.html
                             <option value="White">White</option>
                         </select>
                     </div>
-                </details>
+                    
+                    <div class="re-select-group">
+                        <label class="re-select-label" for="re-select-appearance-appearance-hair-description">Hair description</label>
+                        <p class="small">Missing persons or unidentified remains only</p>
+                        <select class="re-select" id="re-select-appearance-appearance-hair-description" data-filter="appearance-appearance-hair-description">
+                            <option value="">All</option>
+                            <option value="Brush cut">Brush cut</option>
+                            <option value="Curly">Curly</option>
+                            <option value="Dyed">Dyed</option>
+                            <option value="Long">Long</option>
+                            <option value="Other">Other</option>
+                            <option value="Ponytail">Ponytail</option>
+                            <option value="Short">Short</option>
+                            <option value="Shoulder">Shoulder</option>
+                            <option value="Straight">Straight</option>
+                            <option value="Toupee/Wig">Toupee/Wig</option>
+                            <option value="Wavy">Wavy</option>
+                        </select>
+                    </div>
+                    
+                    <div class="re-select-group">
+                        <label class="re-select-label" for="re-select-appearance-appearance-teeth">Teeth</label>
+                        <p class="small">Missing persons or unidentified remains only</p>
+                        <select class="re-select" id="re-select-appearance-appearance-teeth" data-filter="appearance-appearance-teeth">
+                            <option value="">All</option>
+                            <option value="Braces">Braces</option>
+                            <option value="Crooked">Crooked</option>
+                            <option value="Crowded">Crowded</option>
+                            <option value="False">False</option>
+                            <option value="Gold visible">Gold visible</option>
+                            <option value="Good">Good</option>
+                            <option value="Other">Other</option>
+                            <option value="Protruding lowers">Protruding lowers</option>
+                            <option value="Protruding uppers">Protruding uppers</option>
+                            <option value="Retainers">Retainers</option>
+                            <option value="Stained">Stained</option>
+                            <option value="Visible decay">Visible decay</option>
+                            <option value="Visible missing">Visible missing</option>
+                            <option value="Visibly chipped">Visibly chipped</option>
+                        </select>
+                    </div>
+
+<div class="height-filter">
+
+  <fieldset>
+    <legend class="h3">Height range</legend>
+
+    <p id="height-instructions" class="height-instructions">
+      Use the sliders or select a height from the dropdown lists.
+      Minimum height cannot exceed maximum height.
+    </p>
+
+    <!-- Minimum height -->
+    <div class="form-group height-control">
+
+      <label for="minimum-height" class="control-label">
+        <strong>Minimum height</strong>
+      </label>
+
+      <output
+        id="minimum-height-output"
+        for="minimum-height"
+        class="height-value">
+        46 cm / 1 ft 6 in
+      </output>
+
+      <input
+        type="range"
+        id="minimum-height"
+        min="0"
+        max="11"
+        step="1"
+        value="0"
+        aria-describedby="height-instructions">
+
+      <div class="height-endpoints" aria-hidden="true">
+        <span>46 cm</span>
+        <span>213 cm</span>
+      </div>
+
+      <label for="minimum-height-select" class="control-label">
+        Choose minimum height
+      </label>
+
+      <select
+        id="minimum-height-select"
+        name="minimumHeight"
+        class="form-control">
+
+        <option value="46">46 cm / 1 ft 6 in</option>
+        <option value="61">61 cm / 2 ft 0 in</option>
+        <option value="76">76 cm / 2 ft 6 in</option>
+        <option value="91">91 cm / 3 ft 0 in</option>
+        <option value="107">107 cm / 3 ft 6 in</option>
+        <option value="122">122 cm / 4 ft 0 in</option>
+        <option value="137">137 cm / 4 ft 6 in</option>
+        <option value="152">152 cm / 5 ft 0 in</option>
+        <option value="168">168 cm / 5 ft 6 in</option>
+        <option value="183">183 cm / 6 ft 0 in</option>
+        <option value="198">198 cm / 6 ft 6 in</option>
+        <option value="213">213 cm / 7 ft 0 in</option>
+
+      </select>
+
+    </div>
+
+    <!-- Maximum height -->
+    <div class="form-group height-control">
+
+      <label for="maximum-height" class="control-label">
+        <strong>Maximum height</strong>
+      </label>
+
+      <output
+        id="maximum-height-output"
+        for="maximum-height"
+        class="height-value">
+        213 cm / 7 ft 0 in
+      </output>
+
+      <input
+        type="range"
+        id="maximum-height"
+        min="0"
+        max="11"
+        step="1"
+        value="11"
+        aria-describedby="height-instructions">
+
+      <div class="height-endpoints" aria-hidden="true">
+        <span>46 cm</span>
+        <span>213 cm</span>
+      </div>
+
+      <label for="maximum-height-select" class="control-label">
+        Choose maximum height
+      </label>
+
+      <select
+        id="maximum-height-select"
+        name="maximumHeight"
+        class="form-control">
+
+        <option value="46">46 cm / 1 ft 6 in</option>
+        <option value="61">61 cm / 2 ft 0 in</option>
+        <option value="76">76 cm / 2 ft 6 in</option>
+        <option value="91">91 cm / 3 ft 0 in</option>
+        <option value="107">107 cm / 3 ft 6 in</option>
+        <option value="122">122 cm / 4 ft 0 in</option>
+        <option value="137">137 cm / 4 ft 6 in</option>
+        <option value="152">152 cm / 5 ft 0 in</option>
+        <option value="168">168 cm / 5 ft 6 in</option>
+        <option value="183">183 cm / 6 ft 0 in</option>
+        <option value="198">198 cm / 6 ft 6 in</option>
+        <option value="213" selected>213 cm / 7 ft 0 in</option>
+
+      </select>
+
+    </div>
+
+  </fieldset>
+
+</div>
+
+                    </details>
                 <button class="btn btn-default btn-block mrgn-tp-md" id="re-clear-filters" type="button">Clear filters</button>
             </aside>
         </div>
@@ -727,3 +936,138 @@ lang_url: missing-search-rechearce-fr.html
         </div>
     </div>
 </div>
+
+<script>
+(function () {
+  "use strict";
+
+  // Height options in centimetres and feet/inches.
+  const heights = [
+    { cm: 46, imperial: "1 ft 6 in" },
+    { cm: 61, imperial: "2 ft 0 in" },
+    { cm: 76, imperial: "2 ft 6 in" },
+    { cm: 91, imperial: "3 ft 0 in" },
+    { cm: 107, imperial: "3 ft 6 in" },
+    { cm: 122, imperial: "4 ft 0 in" },
+    { cm: 137, imperial: "4 ft 6 in" },
+    { cm: 152, imperial: "5 ft 0 in" },
+    { cm: 168, imperial: "5 ft 6 in" },
+    { cm: 183, imperial: "6 ft 0 in" },
+    { cm: 198, imperial: "6 ft 6 in" },
+    { cm: 213, imperial: "7 ft 0 in" }
+  ];
+
+  const minimumSlider =
+    document.getElementById("minimum-height");
+
+  const maximumSlider =
+    document.getElementById("maximum-height");
+
+  const minimumSelect =
+    document.getElementById("minimum-height-select");
+
+  const maximumSelect =
+    document.getElementById("maximum-height-select");
+
+  const minimumOutput =
+    document.getElementById("minimum-height-output");
+
+  const maximumOutput =
+    document.getElementById("maximum-height-output");
+
+  // Convert a height index into a readable value.
+  function formatHeight(index) {
+    const height = heights[index];
+
+    return height.cm + " cm / " + height.imperial;
+  }
+
+  // Find the index corresponding to a centimetre value.
+  function findHeightIndex(cm) {
+    return heights.findIndex(function (height) {
+      return height.cm === Number(cm);
+    });
+  }
+
+  // Synchronize sliders, dropdowns and accessible values.
+  function updateHeight(source) {
+
+    let minimumIndex = Number(minimumSlider.value);
+    let maximumIndex = Number(maximumSlider.value);
+
+    // Synchronize changes made through dropdowns.
+    if (source === "minimum-select") {
+      minimumIndex = findHeightIndex(minimumSelect.value);
+    }
+
+    if (source === "maximum-select") {
+      maximumIndex = findHeightIndex(maximumSelect.value);
+    }
+
+    // Prevent minimum height from exceeding maximum height.
+    if (minimumIndex > maximumIndex) {
+
+      if (
+        source === "minimum-slider" ||
+        source === "minimum-select"
+      ) {
+        maximumIndex = minimumIndex;
+      } else {
+        minimumIndex = maximumIndex;
+      }
+
+    }
+
+    // Update slider positions.
+    minimumSlider.value = minimumIndex;
+    maximumSlider.value = maximumIndex;
+
+    // Update dropdown selections.
+    minimumSelect.value = heights[minimumIndex].cm;
+    maximumSelect.value = heights[maximumIndex].cm;
+
+    // Update visible values.
+    minimumOutput.textContent =
+      formatHeight(minimumIndex);
+
+    maximumOutput.textContent =
+      formatHeight(maximumIndex);
+
+    // Provide meaningful values to screen readers.
+    minimumSlider.setAttribute(
+      "aria-valuetext",
+      formatHeight(minimumIndex)
+    );
+
+    maximumSlider.setAttribute(
+      "aria-valuetext",
+      formatHeight(maximumIndex)
+    );
+
+  }
+
+  // Minimum slider interaction.
+  minimumSlider.addEventListener("input", function () {
+    updateHeight("minimum-slider");
+  });
+
+  // Maximum slider interaction.
+  maximumSlider.addEventListener("input", function () {
+    updateHeight("maximum-slider");
+  });
+
+  // Minimum dropdown interaction.
+  minimumSelect.addEventListener("change", function () {
+    updateHeight("minimum-select");
+  });
+
+  // Maximum dropdown interaction.
+  maximumSelect.addEventListener("change", function () {
+    updateHeight("maximum-select");
+  });
+
+  // Initialize values.
+  updateHeight("initial");
+
+})();
+</script>

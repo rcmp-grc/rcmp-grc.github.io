@@ -372,6 +372,16 @@ lang_url: missing-search-rechearce-fr.html
     margin-bottom: 20px;
   }
 
+  /* First level: Minimum height and Maximum height */
+.re-height-level-1 {
+    margin-left: 20px;
+}
+
+/* Second level: Choose minimum/maximum height */
+.re-height-level-2 {
+    margin-left: 40px;
+}
+
     .results {
         display: flex;
         flex-direction: column;
@@ -755,123 +765,188 @@ lang_url: missing-search-rechearce-fr.html
                         </select>
                     </div>
 
-                    <div class="re-select-group">
-                        <label class="re-select-label" for="re-select-appearance-appearance-teeth">Height range</label>
+<div class="re-select-group">
+
+    <div class="re-select-label">
+        Height range
+    </div>
 
     <p id="height-instructions" class="small">
-      Use the sliders or select a height from the dropdown lists.
-      Minimum height cannot exceed maximum height.
+        Use the sliders or select a height from the dropdown lists.
+        Minimum height cannot exceed maximum height.
     </p>
 
     <!-- Minimum height -->
-    <div class="form-group height-control">
+    <div class="form-group height-control re-height-level-1">
 
-      <label for="minimum-height" class="re-input-text">
-        <strong>Minimum height</strong>
-      </label>
+        <label for="minimum-height" class="re-input-text">
+            <strong>Minimum height</strong>
+        </label>
 
-      <output
-        id="minimum-height-output"
-        for="minimum-height"
-        class="height-value">
-        46 cm / 1 ft 6 in
-      </output>
+        <output
+            id="minimum-height-output"
+            for="minimum-height"
+            class="height-value">
+            46 cm / 1 ft 6 in
+        </output>
 
-      <input
-        type="range"
-        id="minimum-height"
-        min="0"
-        max="11"
-        step="1"
-        value="0"
-        aria-describedby="height-instructions">
+        <input
+            type="range"
+            id="minimum-height"
+            min="0"
+            max="11"
+            step="1"
+            value="0"
+            aria-describedby="height-instructions"
+            aria-valuetext="46 cm / 1 ft 6 in">
 
-      <div class="height-endpoints" aria-hidden="true">
-        <span>46 cm</span>
-        <span>213 cm</span>
-      </div>
+        <div class="height-endpoints" aria-hidden="true">
+            <span>46 cm</span>
+            <span>213 cm</span>
+        </div>
 
-      <label for="minimum-height-select" class="re-input-text">
-        Choose minimum height
-      </label>
+        <!-- Second indentation level -->
+        <div class="re-height-level-2">
 
-      <select
-        id="minimum-height-select"
-        name="minimumHeight"
-        class="form-control">
+            <label
+                for="minimum-height-select"
+                class="re-input-text">
+                Choose minimum height
+            </label>
 
-        <option value="46">46 cm / 1 ft 6 in</option>
-        <option value="61">61 cm / 2 ft 0 in</option>
-        <option value="76">76 cm / 2 ft 6 in</option>
-        <option value="91">91 cm / 3 ft 0 in</option>
-        <option value="107">107 cm / 3 ft 6 in</option>
-        <option value="122">122 cm / 4 ft 0 in</option>
-        <option value="137">137 cm / 4 ft 6 in</option>
-        <option value="152">152 cm / 5 ft 0 in</option>
-        <option value="168">168 cm / 5 ft 6 in</option>
-        <option value="183">183 cm / 6 ft 0 in</option>
-        <option value="198">198 cm / 6 ft 6 in</option>
-        <option value="213">213 cm / 7 ft 0 in</option>
+            <select
+                id="minimum-height-select"
+                name="minimumHeight"
+                class="form-control">
 
-      </select>
+                <option value="46" selected>
+                    46 cm / 1 ft 6 in
+                </option>
+                <option value="61">
+                    61 cm / 2 ft 0 in
+                </option>
+                <option value="76">
+                    76 cm / 2 ft 6 in
+                </option>
+                <option value="91">
+                    91 cm / 3 ft 0 in
+                </option>
+                <option value="107">
+                    107 cm / 3 ft 6 in
+                </option>
+                <option value="122">
+                    122 cm / 4 ft 0 in
+                </option>
+                <option value="137">
+                    137 cm / 4 ft 6 in
+                </option>
+                <option value="152">
+                    152 cm / 5 ft 0 in
+                </option>
+                <option value="168">
+                    168 cm / 5 ft 6 in
+                </option>
+                <option value="183">
+                    183 cm / 6 ft 0 in
+                </option>
+                <option value="198">
+                    198 cm / 6 ft 6 in
+                </option>
+                <option value="213">
+                    213 cm / 7 ft 0 in
+                </option>
+
+            </select>
+
+        </div>
 
     </div>
 
     <!-- Maximum height -->
-    <div class="form-group height-control">
+    <div class="form-group height-control re-height-level-1">
 
-      <label for="maximum-height" class="re-input-text">
-        <strong>Maximum height</strong>
-      </label>
+        <label for="maximum-height" class="re-input-text">
+            <strong>Maximum height</strong>
+        </label>
 
-      <output
-        id="maximum-height-output"
-        for="maximum-height"
-        class="height-value">
-        213 cm / 7 ft 0 in
-      </output>
+        <output
+            id="maximum-height-output"
+            for="maximum-height"
+            class="height-value">
+            213 cm / 7 ft 0 in
+        </output>
 
-      <input
-        type="range"
-        id="maximum-height"
-        min="0"
-        max="11"
-        step="1"
-        value="11"
-        aria-describedby="height-instructions">
+        <input
+            type="range"
+            id="maximum-height"
+            min="0"
+            max="11"
+            step="1"
+            value="11"
+            aria-describedby="height-instructions"
+            aria-valuetext="213 cm / 7 ft 0 in">
 
-      <div class="height-endpoints" aria-hidden="true">
-        <span>46 cm</span>
-        <span>213 cm</span>
-      </div>
+        <div class="height-endpoints" aria-hidden="true">
+            <span>46 cm</span>
+            <span>213 cm</span>
+        </div>
 
-      <label for="maximum-height-select" class="re-input-text">
-        Choose maximum height
-      </label>
+        <!-- Second indentation level -->
+        <div class="re-height-level-2">
 
-      <select
-        id="maximum-height-select"
-        name="maximumHeight"
-        class="form-control">
+            <label
+                for="maximum-height-select"
+                class="re-input-text">
+                Choose maximum height
+            </label>
 
-        <option value="46">46 cm / 1 ft 6 in</option>
-        <option value="61">61 cm / 2 ft 0 in</option>
-        <option value="76">76 cm / 2 ft 6 in</option>
-        <option value="91">91 cm / 3 ft 0 in</option>
-        <option value="107">107 cm / 3 ft 6 in</option>
-        <option value="122">122 cm / 4 ft 0 in</option>
-        <option value="137">137 cm / 4 ft 6 in</option>
-        <option value="152">152 cm / 5 ft 0 in</option>
-        <option value="168">168 cm / 5 ft 6 in</option>
-        <option value="183">183 cm / 6 ft 0 in</option>
-        <option value="198">198 cm / 6 ft 6 in</option>
-        <option value="213" selected>213 cm / 7 ft 0 in</option>
+            <select
+                id="maximum-height-select"
+                name="maximumHeight"
+                class="form-control">
 
-      </select>
+                <option value="46">
+                    46 cm / 1 ft 6 in
+                </option>
+                <option value="61">
+                    61 cm / 2 ft 0 in
+                </option>
+                <option value="76">
+                    76 cm / 2 ft 6 in
+                </option>
+                <option value="91">
+                    91 cm / 3 ft 0 in
+                </option>
+                <option value="107">
+                    107 cm / 3 ft 6 in
+                </option>
+                <option value="122">
+                    122 cm / 4 ft 0 in
+                </option>
+                <option value="137">
+                    137 cm / 4 ft 6 in
+                </option>
+                <option value="152">
+                    152 cm / 5 ft 0 in
+                </option>
+                <option value="168">
+                    168 cm / 5 ft 6 in
+                </option>
+                <option value="183">
+                    183 cm / 6 ft 0 in
+                </option>
+                <option value="198">
+                    198 cm / 6 ft 6 in
+                </option>
+                <option value="213" selected>
+                    213 cm / 7 ft 0 in
+                </option>
+
+            </select>
+
+        </div>
 
     </div>
-
-
 
 </div>
 
@@ -937,135 +1012,125 @@ lang_url: missing-search-rechearce-fr.html
 
 <script>
 (function () {
-  "use strict";
+    "use strict";
 
-  // Height options in centimetres and feet/inches.
-  const heights = [
-    { cm: 46, imperial: "1 ft 6 in" },
-    { cm: 61, imperial: "2 ft 0 in" },
-    { cm: 76, imperial: "2 ft 6 in" },
-    { cm: 91, imperial: "3 ft 0 in" },
-    { cm: 107, imperial: "3 ft 6 in" },
-    { cm: 122, imperial: "4 ft 0 in" },
-    { cm: 137, imperial: "4 ft 6 in" },
-    { cm: 152, imperial: "5 ft 0 in" },
-    { cm: 168, imperial: "5 ft 6 in" },
-    { cm: 183, imperial: "6 ft 0 in" },
-    { cm: 198, imperial: "6 ft 6 in" },
-    { cm: 213, imperial: "7 ft 0 in" }
-  ];
+    const heights = [
+        { cm: 46, imperial: "1 ft 6 in" },
+        { cm: 61, imperial: "2 ft 0 in" },
+        { cm: 76, imperial: "2 ft 6 in" },
+        { cm: 91, imperial: "3 ft 0 in" },
+        { cm: 107, imperial: "3 ft 6 in" },
+        { cm: 122, imperial: "4 ft 0 in" },
+        { cm: 137, imperial: "4 ft 6 in" },
+        { cm: 152, imperial: "5 ft 0 in" },
+        { cm: 168, imperial: "5 ft 6 in" },
+        { cm: 183, imperial: "6 ft 0 in" },
+        { cm: 198, imperial: "6 ft 6 in" },
+        { cm: 213, imperial: "7 ft 0 in" }
+    ];
 
-  const minimumSlider =
-    document.getElementById("minimum-height");
+    const minimumSlider =
+        document.getElementById("minimum-height");
 
-  const maximumSlider =
-    document.getElementById("maximum-height");
+    const maximumSlider =
+        document.getElementById("maximum-height");
 
-  const minimumSelect =
-    document.getElementById("minimum-height-select");
+    const minimumSelect =
+        document.getElementById("minimum-height-select");
 
-  const maximumSelect =
-    document.getElementById("maximum-height-select");
+    const maximumSelect =
+        document.getElementById("maximum-height-select");
 
-  const minimumOutput =
-    document.getElementById("minimum-height-output");
+    const minimumOutput =
+        document.getElementById("minimum-height-output");
 
-  const maximumOutput =
-    document.getElementById("maximum-height-output");
+    const maximumOutput =
+        document.getElementById("maximum-height-output");
 
-  // Convert a height index into a readable value.
-  function formatHeight(index) {
-    const height = heights[index];
+    function formatHeight(index) {
+        const height = heights[index];
 
-    return height.cm + " cm / " + height.imperial;
-  }
+        return height.cm + " cm / " + height.imperial;
+    }
 
-  // Find the index corresponding to a centimetre value.
-  function findHeightIndex(cm) {
-    return heights.findIndex(function (height) {
-      return height.cm === Number(cm);
+    function findHeightIndex(cm) {
+        return heights.findIndex(function (height) {
+            return height.cm === Number(cm);
+        });
+    }
+
+    function updateHeight(source) {
+
+        let minimumIndex = Number(minimumSlider.value);
+        let maximumIndex = Number(maximumSlider.value);
+
+        if (source === "minimum-select") {
+            minimumIndex = findHeightIndex(minimumSelect.value);
+        }
+
+        if (source === "maximum-select") {
+            maximumIndex = findHeightIndex(maximumSelect.value);
+        }
+
+        // Keep minimum height from exceeding maximum height.
+        if (minimumIndex > maximumIndex) {
+
+            if (
+                source === "minimum-slider" ||
+                source === "minimum-select"
+            ) {
+                maximumIndex = minimumIndex;
+            } else {
+                minimumIndex = maximumIndex;
+            }
+
+        }
+
+        // Synchronize sliders.
+        minimumSlider.value = minimumIndex;
+        maximumSlider.value = maximumIndex;
+
+        // Synchronize dropdowns.
+        minimumSelect.value = heights[minimumIndex].cm;
+        maximumSelect.value = heights[maximumIndex].cm;
+
+        // Update displayed values.
+        minimumOutput.textContent =
+            formatHeight(minimumIndex);
+
+        maximumOutput.textContent =
+            formatHeight(maximumIndex);
+
+        // Update accessible slider values.
+        minimumSlider.setAttribute(
+            "aria-valuetext",
+            formatHeight(minimumIndex)
+        );
+
+        maximumSlider.setAttribute(
+            "aria-valuetext",
+            formatHeight(maximumIndex)
+        );
+    }
+
+    minimumSlider.addEventListener("input", function () {
+        updateHeight("minimum-slider");
     });
-  }
 
-  // Synchronize sliders, dropdowns and accessible values.
-  function updateHeight(source) {
+    maximumSlider.addEventListener("input", function () {
+        updateHeight("maximum-slider");
+    });
 
-    let minimumIndex = Number(minimumSlider.value);
-    let maximumIndex = Number(maximumSlider.value);
+    minimumSelect.addEventListener("change", function () {
+        updateHeight("minimum-select");
+    });
 
-    // Synchronize changes made through dropdowns.
-    if (source === "minimum-select") {
-      minimumIndex = findHeightIndex(minimumSelect.value);
-    }
+    maximumSelect.addEventListener("change", function () {
+        updateHeight("maximum-select");
+    });
 
-    if (source === "maximum-select") {
-      maximumIndex = findHeightIndex(maximumSelect.value);
-    }
-
-    // Prevent minimum height from exceeding maximum height.
-    if (minimumIndex > maximumIndex) {
-
-      if (
-        source === "minimum-slider" ||
-        source === "minimum-select"
-      ) {
-        maximumIndex = minimumIndex;
-      } else {
-        minimumIndex = maximumIndex;
-      }
-
-    }
-
-    // Update slider positions.
-    minimumSlider.value = minimumIndex;
-    maximumSlider.value = maximumIndex;
-
-    // Update dropdown selections.
-    minimumSelect.value = heights[minimumIndex].cm;
-    maximumSelect.value = heights[maximumIndex].cm;
-
-    // Update visible values.
-    minimumOutput.textContent =
-      formatHeight(minimumIndex);
-
-    maximumOutput.textContent =
-      formatHeight(maximumIndex);
-
-    // Provide meaningful values to screen readers.
-    minimumSlider.setAttribute(
-      "aria-valuetext",
-      formatHeight(minimumIndex)
-    );
-
-    maximumSlider.setAttribute(
-      "aria-valuetext",
-      formatHeight(maximumIndex)
-    );
-
-  }
-
-  // Minimum slider interaction.
-  minimumSlider.addEventListener("input", function () {
-    updateHeight("minimum-slider");
-  });
-
-  // Maximum slider interaction.
-  maximumSlider.addEventListener("input", function () {
-    updateHeight("maximum-slider");
-  });
-
-  // Minimum dropdown interaction.
-  minimumSelect.addEventListener("change", function () {
-    updateHeight("minimum-select");
-  });
-
-  // Maximum dropdown interaction.
-  maximumSelect.addEventListener("change", function () {
-    updateHeight("maximum-select");
-  });
-
-  // Initialize values.
-  updateHeight("initial");
+    // Set initial values.
+    updateHeight("initial");
 
 })();
 </script>

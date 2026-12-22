@@ -758,7 +758,7 @@ lang_url: missing-search-rechearce-fr.html
 <div class="height-filter">
 
   <fieldset>
-    <legend class="re-select-label>Height range</legend>
+    <legend class="re-select-label">Height range</legend>
 
     <p id="height-instructions" class="small">
       Use the sliders or select a height from the dropdown lists.

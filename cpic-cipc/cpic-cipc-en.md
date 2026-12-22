@@ -28,38 +28,33 @@ issued: 2026-11-03
 </div>	
 </div>
 <section class="gc-srvinfo">
-<h2>Public searches</h2>
 <div class="row wb-eqht-grd">
 <div class="col-md-4">
-<h3><a href="sve-rve-en.html">Vehicles</a></h3>
+<h3><a href="sve-rve-en.html">Search for vehicles</a></h3>
 <p>Look up autos, trucks, vans and other vehicles by vehicle identification number (VIN).</p>   
 </div>
 <div class="col-md-4">
-<h3><a href="sbi-rve-en.html">Bicycles</a></h3>
+<h3><a href="sbi-rve-en.html">Search for bicycles</a></h3>
 <p>Search by serial number. </p>   
 </div>
 <div class="col-md-4">
-<h3><a href="spt-rpt-en.html">Property</a></h3>
+<h3><a href="spt-rpt-en.html">Search for property</a></h3>
 <p>Search for electronic devices or other items by serial number.</p>   
 </div>
 <div class="col-md-4">
-<h3><a href="sbo-rba-en.html">Boats</a></h3>
+<h3><a href="sbo-rba-en.html">Search for boats</a></h3>
 <p>Search by name, hull identification, licence, or registration number.</p>   
 </div>
 <div class="col-md-4">
-<h3><a href="sfa-raf-en.html">Firearms</a></h3>
+<h3><a href="sfa-raf-en.html">Search for firearms</a></h3>
 <p>Search by serial number. </p>   
 </div>
 <div class="col-md-4">
-<h3><a href="sbm-rmb-en.html">Boat motors</a></h3>
+<h3><a href="sbm-rmb-en.html">Search for boat motors</a></h3>
 <p>Search by type and serial number.</p>   
 </div>
-</div>
-</section>
-<div class="gc-more">
-<section class="gc-srvinfo">
-<h2 class="h4">Learn more</h2>
+<div class="col-md-4">
 <h3><a href="faq-en.html">Frequently Asked Questions</a></h3>
 <p>Find more information about stolen property and what to do. </p> 
-</section>
+</div>
 </div>

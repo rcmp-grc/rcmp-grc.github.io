@@ -82,27 +82,6 @@ font-size: 1.2em;
 margin: 18px 12px;	   
 }
 </style>
-<p>You can search for boats by one of the following criteria: </p>
-<div class="mrgn-bttm-md">
-<div id="expand-collapse">
-  <details>
-    <summary>Boat name</summary>
-    <p>Enter the boat's name. Spaces and special characters are not permitted (for example, search Canada's #1 as canadas1). If the name exceeds 13 characters, enter the first 13.</p>
-  </details>
-  <details>
-      <summary>Hull identification number</summary>
-    <p>Since 1982, Canadian and American boat manufacturers must, by law, affix an identification serial number to each hull. If this number exceeds 12 characters, enter the first 12.</p>
-  </details>
-  <details>
-      <summary>Licence number</summary>
-    <p>All boats with 10 horsepower(<abbr>hp</abbr>) or more are required, by law, to be licenced. The licence number is affixed, painted or engraved on the bow of the boat. If the licence number exceeds 10 characters, enter the first 10.</p>
-  </details>
-  <details>
-     <summary>Registration number</summary>
-    <p>Enter your vessel's registration number. If the registration number exceeds 7 characters, enter the first 7. (This includes sail numbers if the registration is not known).</p>
-  </details>
-</div>
-</div>
 <div class="panel panel-default">
 <div class="panel-body">
 <div class="wb-frmvld">
@@ -110,16 +89,25 @@ margin: 18px 12px;
 <div id="re-filters">
 <div class="input-group mrgn-bttm-sm mrgn-tp-sm">
 <fieldset>
-<legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Search criteria</span></legend>
-<label for="criteria" class="required mrgn-lft-md mrgn-rght-md"><span class="field-name">Search criteria</span> <strong class="required" aria-hidden="true">(required)</strong> <a class="wb-lbx lbx-modal" title="Entry instrutions" href="#instructions"><i class="fa-solid fa-circle-info" style="color: hsl(214, 42%, 27%);"></i></a>
-<section id="instructions" class="mfp-hide modal-dialog modal-content overlay-def">
-			<header class="modal-header">
-				<h2 class="modal-title">Instructions</h2>
-			</header>
-			<div class="modal-body">
-				<p>Please enter only letters and numbers without spaces or other special characters.</p>
+<legend class="required mrgn-lft-md"><i aria-hidden="true"></i><span aria-level="3" role="heading">Search by</span> <strong class="required" aria-hidden="true">(required)</strong></legend>
+	<div class="radio">
+				<label for="type1"><input type="radio" name="type" value="1" id="type1" data-rule-required="true"> Boat name</label>
 			</div>
-		</section>
+			<div class="radio">
+				<label for="type2"><input type="radio" name="type" value="2" id="type2"> Hull identification number</label>
+			</div>
+			<div class="radio">
+				<label for="type3"><input type="radio" name="type" value="3" id="type3"> Licence number</label>
+			</div>
+			<div class="radio">
+				<label for="type4"><input type="radio" name="type" value="4" id="type4"> Registration number</label>
+	</div>
+</fieldset>
+</div>
+<div class="input-group mrgn-bttm-sm mrgn-tp-sm">
+<fieldset>
+<legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Search criteria</span></legend>
+<label for="criteria" class="required mrgn-lft-md mrgn-rght-md"><span class="field-name">Search criteria</span> <strong class="required" aria-hidden="true">(required)</strong> 
 </label>
 <input class="re-input-text" data-rule-alphanumeric="true" data-rule-rangelength="[1,25]" id="criteria" maxlength="25" name="criteria" pattern="[A-Za-z0-9\s]{1,25}" data-column="0" required>
 </fieldset>
@@ -128,7 +116,7 @@ margin: 18px 12px;
 <fieldset class="chkbxrdio-grp mrgn-bttm-md">
  <legend class="required mrgn-lft-md"><i aria-hidden="true"></i><span class="field-name" aria-level="3" role="heading">Terms and conditions</span></legend> 
 <div>
-<p>By using this search, I understand that access to the website is granted to a user on the condition that the user shall absolve and save harmless, the Royal Canadian Mounted Police or any individual employee thereof from any damages, however caused or arising from unintentional errors, failures, disclosure or use of such information.</p>
+<p>By using this search, I understand that access to the website is granted to a user on the condition that the user shall absolve and save harmless, the RCMP or any individual employee thereof from any damages, however caused or arising from unintentional errors, failures, disclosure or use of such information.</p>
 <p>Transactions resulting from this search may be shared with law enforcement agencies upon request.</p>
 <p>To continue with your inquiry, you must agree to and accept these terms and conditions of use.</p>
 </div>		

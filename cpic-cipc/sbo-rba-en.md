@@ -109,17 +109,23 @@ margin: 18px 12px;
 <form id="queryVehicles" name="queryVehicles" method="get" action="#">
 <div id="re-filters">
 <div class="input-group mrgn-bttm-sm mrgn-tp-sm">
-<fieldset>
-<legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Search criteria</span></legend>
-<label for="criteria" class="required mrgn-lft-md mrgn-rght-md"><span class="field-name">Search criteria</span> <strong class="required" aria-hidden="true">(required)</strong> <a class="wb-lbx lbx-modal" title="Entry instrutions" href="#instructions"><i class="fa-solid fa-circle-info" style="color: hsl(214, 42%, 27%);"></i></a>
-<section id="instructions" class="mfp-hide modal-dialog modal-content overlay-def">
-			<header class="modal-header">
-				<h2 class="modal-title">Instructions</h2>
-			</header>
-			<div class="modal-body">
-				<p>Please enter only letters and numbers without spaces or other special characters.</p>
+<fieldset class="chkbxrdio-grp">
+			<legend class="required"><i aria-hidden="true"></i><span aria-level="3" role="heading"><span class="field-name">Search by</span> <strong class="required">(required)</strong></legend>
+			<div class="radio">
+				<label for="status1"><input type="radio" name="type" value="1" id="type1" data-rule-required="true"> Boat name</label>
 			</div>
-		</section>
+			<div class="radio">
+				<label for="status2"><input type="radio" name="type" value="2" id="type2"> Hull identification number</label>
+			</div>
+			<div class="radio">
+				<label for="status3"><input type="radio" name="type" value="3" id="type3"> Licence number</label>
+			</div>
+			<div class="radio">
+				<label for="status4"><input type="radio" name="type" value="4" id="type4"> Registration number</label>
+			</div>
+		</fieldset>	
+<legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Search criteria</span></legend>
+<label for="criteria" class="required mrgn-lft-md mrgn-rght-md"><span class="field-name">Search criteria</span> <strong class="required" aria-hidden="true">(required)</strong>
 </label>
 <input class="re-input-text" data-rule-alphanumeric="true" data-rule-rangelength="[1,25]" id="criteria" maxlength="25" name="criteria" pattern="[A-Za-z0-9\s]{1,25}" data-column="0" required>
 </fieldset>

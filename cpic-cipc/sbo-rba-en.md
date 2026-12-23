@@ -109,8 +109,8 @@ margin-top: 12px;
 </div>
 <div class="input-group mrgn-bttm-sm">
 <fieldset>
-<legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Name/Number</span></legend>
-<label for="criteria" class="required mrgn-lft-md mrgn-rght-md"><span class="field-name">Name/Number</span> <strong class="required" aria-hidden="true">(required)</strong> 
+<legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Name or Number</span></legend>
+<label for="criteria" class="required mrgn-lft-md mrgn-rght-md"><span class="field-name">Name or Number</span> <strong class="required" aria-hidden="true">(required)</strong> 
 </label>
 <input class="re-input-text" data-rule-alphanumeric="true" data-rule-rangelength="[1,25]" id="criteria" maxlength="25" name="criteria" pattern="[A-Za-z0-9\s]{1,25}" data-column="0" required>
 </fieldset>

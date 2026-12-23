@@ -113,7 +113,7 @@ margin: 18px 12px;
 </fieldset>
 </div>	
 <div class="input-group">
-<fieldset class="chkbxrdio-grp mrgn-bttm-md">
+<fieldset class="chkbxrdio-grp mrgn-tp-md">
  <legend class="required mrgn-lft-md"><i aria-hidden="true"></i><span class="field-name" aria-level="3" role="heading">Terms and conditions</span></legend> 
 <div>
 <p>By using this search, I understand that access to the website is granted to a user on the condition that the user shall absolve and save harmless, the RCMP or any individual employee thereof from any damages, however caused or arising from unintentional errors, failures, disclosure or use of such information.</p>

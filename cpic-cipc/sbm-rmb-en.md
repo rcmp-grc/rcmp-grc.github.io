@@ -91,7 +91,7 @@ margin: 18px 12px;
 <div class="wb-frmvld">
 <form id="queryVehicles" name="queryVehicles" method="get" action="#">
 <div id="re-filters">
-<div class="input-group mrgn-bttm-sm mrgn-tp-sm">
+<div class="input-group mrgn-tp-sm">
 <fieldset>
 <legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Search criteria</span></legend>
 <label for="criteria" class="required mrgn-lft-md mrgn-rght-md"><span class="field-name">Serial number</span> <strong class="required" aria-hidden="true">(required)</strong>
@@ -99,7 +99,7 @@ margin: 18px 12px;
 <input class="re-input-text" data-rule-alphanumeric="true" data-rule-rangelength="[1,25]" id="criteria" maxlength="25" name="criteria" pattern="[A-Za-z0-9\s]{1,25}" data-column="0" required="required">
 </fieldset>
 </div>
-<div class="input-group mrgn-bttm-sm">
+<div class="input-group">
 <fieldset>
 <legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Motor type</span></legend>
 <label for="motor" class="required re-select-label mrgn-lft-md mrgn-rght-md"><span class="field-name">Motor type</span> <strong class="required" aria-hidden="true">(required)</strong> </label>

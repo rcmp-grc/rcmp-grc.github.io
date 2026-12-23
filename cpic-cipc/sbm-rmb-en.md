@@ -91,7 +91,7 @@ margin: 18px 12px;
 <div class="wb-frmvld">
 <form id="queryVehicles" name="queryVehicles" method="get" action="#">
 <div id="re-filters">
-<div class="input-group mrgn-tp-sm">
+<div class="input-group">
 <fieldset>
 <legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Search criteria</span></legend>
 <label for="criteria" class="required mrgn-lft-md mrgn-rght-md"><span class="field-name">Serial number</span> <strong class="required" aria-hidden="true">(required)</strong>

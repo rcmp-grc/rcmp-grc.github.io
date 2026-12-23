@@ -84,28 +84,6 @@ margin: 18px 12px;	}
 margin-left: 18px;	 	
 }
 </style>
-<p>You may can search for boats by choosing one of the following criteria:</p>
-<form id="queryVehicles" name="queryVehicles" method="get" action="#">
-<div id="re-filters">
-<div class="input-group-radio">
-<fieldset class="chkbxrdio-grp">
-<legend class="required mrgn-lft-md"><i aria-hidden="true"></i><span class="field-name" aria-level="3" role="heading">Search by</span> <strong class="required" aria-hidden="true">(required)</strong></legend>
-	<div class="radio">
-				<label for="type1"><input type="radio" name="type" value="1" id="type1" data-rule-required="true"> Boat name</label>
-			</div>
-			<div class="radio">
-				<label for="type2"><input type="radio" name="type" value="2" id="type2"> Hull identification number</label>
-			</div>
-			<div class="radio">
-				<label for="type3"><input type="radio" name="type" value="3" id="type3"> Licence number</label>
-			</div>
-			<div class="radio">
-				<label for="type4"><input type="radio" name="type" value="4" id="type4"> Registration number</label>
-	</div>
-</fieldset>
-</div>
-</div>
-</form>
 <div class="panel panel-default">
 <div class="panel-body">
 <div class="wb-frmvld">

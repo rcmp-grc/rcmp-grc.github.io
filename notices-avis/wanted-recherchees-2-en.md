@@ -190,7 +190,6 @@ a.news-topic:hover, a.news-topic:active {
 <div class="col-md-8">	
 	<ul class="lst-spcd">
 				<li><strong>Last known clothing</strong>: White short-sleeve shirt, red tie, brown square pants, black shoes</li>
-			</ul>
 	<li><strong>Likely whereabouts</strong>: Krusty Krab restaurant; Jellyfish Fields; Patrick Star's residence</li>
 			</ul>
 </div>

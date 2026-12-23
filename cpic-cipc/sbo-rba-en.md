@@ -81,7 +81,8 @@ font-size: 1.2em;
 .input-group	{
 margin: 18px 12px;	}   
 .input-group-radio	{
-margin-left: 18px;	 	
+margin-left: 18px;	 
+margin-top: 12px;	
 }
 </style>
 <div class="panel panel-default">
@@ -106,7 +107,7 @@ margin-left: 18px;
 	</div>
 </fieldset>
 </div>
-<div class="input-group mrgn-bttm-sm mrgn-tp-sm">
+<div class="input-group mrgn-bttm-sm">
 <fieldset>
 <legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Search criteria</span></legend>
 <label for="criteria" class="required mrgn-lft-md mrgn-rght-md"><span class="field-name">Search criteria</span> <strong class="required" aria-hidden="true">(required)</strong> 

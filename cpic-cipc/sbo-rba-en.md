@@ -109,14 +109,14 @@ margin-top: 12px;
 </div>
 <div class="input-group mrgn-bttm-sm">
 <fieldset>
-<legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Search criteria</span></legend>
-<label for="criteria" class="required mrgn-lft-md mrgn-rght-md"><span class="field-name">Search criteria</span> <strong class="required" aria-hidden="true">(required)</strong> 
+<legend class="wb-inv"><i aria-hidden="true"></i><span aria-level="3" role="heading">Name/Number</span></legend>
+<label for="criteria" class="required mrgn-lft-md mrgn-rght-md"><span class="field-name">Name/Number</span> <strong class="required" aria-hidden="true">(required)</strong> 
 </label>
 <input class="re-input-text" data-rule-alphanumeric="true" data-rule-rangelength="[1,25]" id="criteria" maxlength="25" name="criteria" pattern="[A-Za-z0-9\s]{1,25}" data-column="0" required>
 </fieldset>
 </div>
 <div class="input-group">
-<fieldset class="chkbxrdio-grp mrgn-bttm-md">
+<fieldset class="chkbxrdio-grp mrgn-tp-md">
  <legend class="required mrgn-lft-md"><i aria-hidden="true"></i><span class="field-name" aria-level="3" role="heading">Terms and conditions</span></legend> 
 <div>
 <p>By using this search, I understand that access to the website is granted to a user on the condition that the user shall absolve and save harmless, the RCMP or any individual employee thereof from any damages, however caused or arising from unintentional errors, failures, disclosure or use of such information.</p>

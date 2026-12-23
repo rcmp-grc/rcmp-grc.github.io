@@ -6,7 +6,6 @@ date_modified: 2026-11-20
 lang: en
 lang_url: missing-search-rechearce-fr.html
 ---
-
 <style>
     #re-filters {
         border: 1px solid var(--c-grey-border);
@@ -25,7 +24,13 @@ lang_url: missing-search-rechearce-fr.html
         margin: 0;
     }
 
-    #re-filters details.wp-filter-group > summary.wp-filter-group-toggle {
+    #re-filters details.wp-filter-group {
+    border: 1px solid #b1b4b6;
+    margin: 10px;
+    background: #fff;
+}
+
+    #re-filters details.wp-filter-group>summary.wp-filter-group-toggle {
         display: flex !important;
         align-items: flex-start !important;
         flex-wrap: nowrap !important;
@@ -33,14 +38,14 @@ lang_url: missing-search-rechearce-fr.html
         white-space: normal !important;
     }
 
-    #re-filters details.wp-filter-group > summary.wp-filter-group-toggle .wp-filter-chevron {
+    #re-filters details.wp-filter-group>summary.wp-filter-group-toggle .wp-filter-chevron {
         flex-shrink: 0 !important;
         width: 14px !important;
         align-self: center !important;
         margin-top: 0 !important;
     }
 
-    #re-filters details.wp-filter-group > summary.wp-filter-group-toggle .wp-filter-summary-label {
+    #re-filters details.wp-filter-group>summary.wp-filter-group-toggle .wp-filter-summary-label {
         flex: 1 !important;
         min-width: 0 !important;
         white-space: normal !important;
@@ -73,6 +78,41 @@ lang_url: missing-search-rechearce-fr.html
     #re-filters .wp-filter-group .checkbox input[type="checkbox"] {
         margin-top: 6px !important;
         flex-shrink: 0 !important;
+    }
+
+    #re-search-form {
+        margin-bottom: 15px;
+    }
+
+    #re-search-form .input-group {
+        display: flex;
+        width: 100%;
+    }
+
+    #re-search-form .form-control {
+        flex: 1;
+        min-width: 0;
+        width: 1%;
+        height: 40px;
+        border-radius: 0;
+    }
+
+    #re-search-form .input-group-btn {
+        display: flex;
+        width: auto;
+    }
+
+    #re-search-form .re-search-button {
+        height: 40px;
+        min-width: 44px;
+        border-radius: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #re-search-form .re-search-button i {
+        font-size: 16px;
     }
 
     .re-select-group {
@@ -559,18 +599,22 @@ lang_url: missing-search-rechearce-fr.html
 
         <div class="col-md-3" id="re-sidebar">
             <h2 id="missing-filters-heading" class="h6 missing-filters-heading">Search</h2>
-
             <aside aria-labelledby="missing-filters-heading" id="missing-filters">
                 <label for="btngrp-search2" class="wb-inv">Search</label>
+                <form id="re-search-form" role="search">
+                    <label for="btngrp-search2" class="wb-inv">
+                        Search Canada's Missing
+                    </label>
 
-                <div class="input-group">
-                    <input type="text" class="form-controls" id="btngrp-search2" placeholder="Search Canada's Missing" />
-                    <span class="input-group-btn">
-                        <button class="btn btn-danger" type="submit">
-                            <span class="glyphicon-search glyphicon"></span>
-                        </button>
-                    </span>
-                </div>
+                    <div class="input-group re-search-group">
+                        <input type="search" class="form-control" id="btngrp-search2" name="search" placeholder="Search Canada's Missing">
+                        <span class="input-group-btn">
+                            <button class="btn btn-danger re-search-button" type="submit" aria-label="Search Canada's Missing">
+                                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                            </button>
+                        </span>
+                    </div>
+                </form>
 
                 <div id="re-filters">
                     <h2 class="h6 missing-filters-heading">Filter by</h2>
@@ -581,7 +625,6 @@ lang_url: missing-search-rechearce-fr.html
                             <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i>
                             <h3 class="h6 wp-filter-summary-label">Status</h3>
                         </summary>
-
                         <fieldset>
                             <legend class="wb-inv">Status</legend>
 
@@ -608,46 +651,57 @@ lang_url: missing-search-rechearce-fr.html
                             <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i>
                             <h3 class="h6 wp-filter-summary-label">Province or territory</h3>
                         </summary>
-
                         <fieldset>
                             <legend class="wb-inv">Province or territory</legend>
 
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="Alberta"><span class="cb-text">Alberta</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="British Columbia"><span class="cb-text">British Columbia</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="Manitoba"><span class="cb-text">Manitoba</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="New Brunswick"><span class="cb-text">New Brunswick</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="Newfoundland and Labrador"><span class="cb-text">Newfoundland and Labrador</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="Northwest Territories"><span class="cb-text">Northwest Territories</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="Nova Scotia"><span class="cb-text">Nova Scotia</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="Nunavut"><span class="cb-text">Nunavut</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="Ontario"><span class="cb-text">Ontario</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="Prince Edward Island"><span class="cb-text">Prince Edward Island</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="Quebec"><span class="cb-text">Quebec</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="Saskatchewan"><span class="cb-text">Saskatchewan</span></label>
                             </div>
+
                             <div class="checkbox">
                                 <label><input data-filter="province" type="checkbox" value="Yukon"><span class="cb-text">Yukon</span></label>
                             </div>
@@ -659,17 +713,14 @@ lang_url: missing-search-rechearce-fr.html
                             <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i>
                             <h3 class="h6 wp-filter-summary-label">Date last seen or date of discovery</h3>
                         </summary>
-
                         <fieldset>
                             <legend class="wb-inv">Date last seen or date of discovery</legend>
 
                             <div>
                                 <p class="small">Missing persons or unidentified remains only</p>
                             </div>
-
                             <label class="re-select-label" for="date-occurrence-from">From</label>
                             <input data-column="0" class="re-input-text" id="date-occurrence-from" name="date-occurrence-from" type="date">
-
                             <label class="re-select-label mrgn-tp-md" for="date-occurrence-to">To</label>
                             <input data-column="0" class="re-input-text" id="date-occurrence-to" name="date-occurrence-to" type="date">
                         </fieldset>
@@ -680,17 +731,14 @@ lang_url: missing-search-rechearce-fr.html
                             <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i>
                             <h3 class="h6 wp-filter-summary-label">Age now</h3>
                         </summary>
-
                         <fieldset>
                             <legend class="wb-inv">Age now</legend>
 
                             <div>
                                 <p class="small">Missing persons or unidentified remains only</p>
                             </div>
-
                             <label class="re-select-label" for="age-now-min">Minimum age</label>
                             <input data-column="0" class="re-input-text" id="age-now-min" name="age-now-min" type="number" min="0" max="120" inputmode="numeric">
-
                             <label class="re-select-label mrgn-tp-md" for="age-now-max">Maximum age</label>
                             <input data-column="0" class="re-input-text" id="age-now-max" name="age-now-max" type="number" min="0" max="120" inputmode="numeric">
                         </fieldset>
@@ -701,12 +749,11 @@ lang_url: missing-search-rechearce-fr.html
                             <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i>
                             <h3 class="h6 wp-filter-summary-label">Appearance</h3>
                         </summary>
-
                         <!-- Gender -->
+
                         <div class="re-select-group">
                             <h4 class="h6 re-select-heading">Gender</h4>
                             <label class="wb-inv" for="re-select-appearance-gender">Gender</label>
-
                             <select class="re-select" id="re-select-appearance-gender" data-filter="appearance-gender">
                                 <option value="">All</option>
                                 <option value="Female">Female</option>
@@ -715,12 +762,11 @@ lang_url: missing-search-rechearce-fr.html
                                 <option value="Unknown">Unknown</option>
                             </select>
                         </div>
-
                         <!-- Bio group -->
+
                         <div class="re-select-group">
                             <h4 class="h6 re-select-heading">Bio group</h4>
                             <label class="wb-inv" for="re-select-appearance-biogroup">Bio group</label>
-
                             <select class="re-select" id="re-select-appearance-biogroup" data-filter="appearance-biogroup">
                                 <option value="">All</option>
                                 <option value="Asian">Asian</option>
@@ -732,12 +778,11 @@ lang_url: missing-search-rechearce-fr.html
                                 <option value="White">White</option>
                             </select>
                         </div>
-
                         <!-- Eye colour -->
+
                         <div class="re-select-group">
                             <h4 class="h6 re-select-heading">Eye colour</h4>
                             <label class="wb-inv" for="re-select-appearance-eye-colour">Eye colour</label>
-
                             <select class="re-select" id="re-select-appearance-eye-colour" data-filter="appearance-eye-colour">
                                 <option value="">All</option>
                                 <option value="Black">Black</option>
@@ -748,12 +793,11 @@ lang_url: missing-search-rechearce-fr.html
                                 <option value="Hazel">Hazel</option>
                             </select>
                         </div>
-
                         <!-- Hair colour -->
+
                         <div class="re-select-group">
                             <h4 class="h6 re-select-heading">Hair colour</h4>
                             <label class="wb-inv" for="re-select-appearance-appearance-hair-colour">Hair colour</label>
-
                             <select class="re-select" id="re-select-appearance-appearance-hair-colour" data-filter="appearance-appearance-hair-colour">
                                 <option value="">All</option>
                                 <option value="Auburn">Auburn</option>
@@ -766,14 +810,12 @@ lang_url: missing-search-rechearce-fr.html
                                 <option value="White">White</option>
                             </select>
                         </div>
-
                         <!-- Hair description -->
+
                         <div class="re-select-group">
                             <h4 class="h6 re-select-heading">Hair description</h4>
                             <label class="wb-inv" for="re-select-appearance-appearance-hair-description">Hair description</label>
-
                             <p class="small">Missing persons or unidentified remains only</p>
-
                             <select class="re-select" id="re-select-appearance-appearance-hair-description" data-filter="appearance-appearance-hair-description">
                                 <option value="">All</option>
                                 <option value="Brush cut">Brush cut</option>
@@ -789,14 +831,12 @@ lang_url: missing-search-rechearce-fr.html
                                 <option value="Wavy">Wavy</option>
                             </select>
                         </div>
-
                         <!-- Teeth -->
+
                         <div class="re-select-group">
                             <h4 class="h6 re-select-heading">Teeth</h4>
                             <label class="wb-inv" for="re-select-appearance-appearance-teeth">Teeth</label>
-
                             <p class="small">Missing persons or unidentified remains only</p>
-
                             <select class="re-select" id="re-select-appearance-appearance-teeth" data-filter="appearance-appearance-teeth">
                                 <option value="">All</option>
                                 <option value="Braces">Braces</option>
@@ -815,26 +855,23 @@ lang_url: missing-search-rechearce-fr.html
                                 <option value="Visibly chipped">Visibly chipped</option>
                             </select>
                         </div>
-
                         <!-- Height range -->
+
                         <div class="re-select-group">
                             <h4 class="h6 re-select-label">Height range</h4>
-
                             <p id="height-instructions" class="small">
                                 Use the sliders or select a height from the dropdown lists.
                                 Minimum height cannot exceed maximum height.
                             </p>
-
                             <!-- Minimum height -->
+
                             <div class="form-group height-control re-height-level-1">
                                 <label for="minimum-height" class="re-input-text">
                                     <strong>Minimum height</strong>
                                 </label>
-
                                 <output id="minimum-height-output" for="minimum-height" class="height-value">
                                     46 cm / 1 ft 6 in
                                 </output>
-
                                 <input type="range" id="minimum-height" min="0" max="11" step="1" value="0" aria-describedby="height-instructions" aria-valuetext="46 cm / 1 ft 6 in">
 
                                 <div class="height-endpoints" aria-hidden="true">
@@ -846,7 +883,6 @@ lang_url: missing-search-rechearce-fr.html
                                     <label for="minimum-height-select" class="re-input-text">
                                         Choose minimum height
                                     </label>
-
                                     <select id="minimum-height-select" name="minimumHeight" class="form-control">
                                         <option value="46" selected>46 cm / 1 ft 6 in</option>
                                         <option value="61">61 cm / 2 ft 0 in</option>
@@ -863,17 +899,15 @@ lang_url: missing-search-rechearce-fr.html
                                     </select>
                                 </div>
                             </div>
-
                             <!-- Maximum height -->
+
                             <div class="form-group height-control re-height-level-1">
                                 <label for="maximum-height" class="re-input-text">
                                     <strong>Maximum height</strong>
                                 </label>
-
                                 <output id="maximum-height-output" for="maximum-height" class="height-value">
                                     213 cm / 7 ft 0 in
                                 </output>
-
                                 <input type="range" id="maximum-height" min="0" max="11" step="1" value="11" aria-describedby="height-instructions" aria-valuetext="213 cm / 7 ft 0 in">
 
                                 <div class="height-endpoints" aria-hidden="true">
@@ -885,7 +919,6 @@ lang_url: missing-search-rechearce-fr.html
                                     <label for="maximum-height-select" class="re-input-text">
                                         Choose maximum height
                                     </label>
-
                                     <select id="maximum-height-select" name="maximumHeight" class="form-control">
                                         <option value="46">46 cm / 1 ft 6 in</option>
                                         <option value="61">61 cm / 2 ft 0 in</option>
@@ -904,7 +937,6 @@ lang_url: missing-search-rechearce-fr.html
                             </div>
                         </div>
                     </details>
-
                     <button class="btn btn-default btn-block mrgn-tp-md" id="re-clear-filters" type="button">Clear filters</button>
                 </div>
             </aside>
@@ -919,7 +951,6 @@ lang_url: missing-search-rechearce-fr.html
                     <strong id="re-count-num">0</strong>&nbsp;<span id="re-count-text">cases found</span>
                 </p>
             </div>
-
             <ul aria-label="Cases" class="list-unstyled" id="re-grid">
                 <li>
                     <article class="result-card">
@@ -927,6 +958,7 @@ lang_url: missing-search-rechearce-fr.html
                         <div class="result-header">Missing person</div>
 
                         <div class="result-body">
+
                             <div class="result-image">
                                 <img src="https://via.placeholder.com/220x170" alt="">
                             </div>
@@ -935,7 +967,6 @@ lang_url: missing-search-rechearce-fr.html
                                 <h3>
                                     <a href="#">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
                                 </h3>
-
                                 <ul class="meta">
                                     <li><strong>Born</strong> October 29, 1942</li>
                                     <li><strong>Missing since</strong> November 4, 1995</li>
@@ -946,17 +977,16 @@ lang_url: missing-search-rechearce-fr.html
                     </article>
                 </li>
             </ul>
-
             <p id="re-no-results" style="display:none;">No cases match your current filters.</p>
 
             <nav aria-label="Pagination" class="rcmp-item-pagination" id="re-pagination">
+
                 <div class="rcmp-item-pagination__prev" id="re-prev-wrap">
                     <button aria-label="Previous page" class="rcmp-item-pagination__link" id="re-prev" type="button">
                         <i aria-hidden="true" class="rcmp-item-pagination__icon fa-solid fa-chevron-left"></i>
                         <span class="rcmp-item-pagination__link-title">Previous <span class="rcmp-visually-hidden">page</span></span>
                     </button>
                 </div>
-
                 <ul class="rcmp-item-pagination__list" id="re-page-list"></ul>
 
                 <div class="rcmp-item-pagination__next" id="re-next-wrap">
@@ -969,7 +999,6 @@ lang_url: missing-search-rechearce-fr.html
         </div>
     </div>
 </div>
-
 <script>
     (function () {
         "use strict";

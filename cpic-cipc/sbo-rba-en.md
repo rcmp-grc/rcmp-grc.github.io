@@ -79,9 +79,9 @@ display: inline-block;
 font-size: 1.2em;	
 }	
 .input-group	{
-margin: 18px 12px;	   
+margin: 18px 12px;	}   
 .input-group-radio	{
-margin: 18px 12px;	 	
+margin: 18px 8px;	 	
 }
 </style>
 <div class="panel panel-default">

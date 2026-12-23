@@ -80,6 +80,8 @@ font-size: 1.2em;
 }	
 .input-group	{
 margin: 18px 12px;	   
+.input-group-radio	{
+margin: 9px 9px;	 	
 }
 </style>
 <div class="panel panel-default">
@@ -87,7 +89,7 @@ margin: 18px 12px;
 <div class="wb-frmvld">
 <form id="queryVehicles" name="queryVehicles" method="get" action="#">
 <div id="re-filters">
-<div class="input-group">
+<div class="input-group-radio">
 <fieldset class="chkbxrdio-grp">
 <legend class="required mrgn-lft-md"><i aria-hidden="true"></i><span class="field-name" aria-level="3" role="heading">Search by</span> <strong class="required" aria-hidden="true">(required)</strong></legend>
 	<div class="radio">

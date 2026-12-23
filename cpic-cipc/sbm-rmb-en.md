@@ -82,7 +82,7 @@ font-size: 1.2em;
 	outline-offset: 0;	
 }
 .input-group	{
-margin: 18px 10px;	   
+margin: 18px 12px;	   
 }
 </style>
 <p>You can search for boat motors using the serial number. Please enter the serial number using only letters and numbers without spaces or other special characters, and select the type of motor.</p>

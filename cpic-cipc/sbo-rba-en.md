@@ -88,7 +88,7 @@ margin: 18px 12px;
 <form id="queryVehicles" name="queryVehicles" method="get" action="#">
 <div id="re-filters">
 <div class="input-group">
-<fieldset class="chkbxrdio-grp mrgn-bttm-md">
+<fieldset class="chkbxrdio-grp">
 <legend class="required mrgn-lft-md"><i aria-hidden="true"></i><span class="field-name" aria-level="3" role="heading">Search by</span> <strong class="required" aria-hidden="true">(required)</strong></legend>
 	<div class="radio">
 				<label for="type1"><input type="radio" name="type" value="1" id="type1" data-rule-required="true"> Boat name</label>

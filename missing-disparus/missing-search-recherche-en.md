@@ -7,8 +7,6 @@ lang: en
 lang_url: missing-search-rechearce-fr.html
 ---
 <style>
-
-
     #re-filters {
         border: 1px solid var(--c-grey-border);
         padding: 0;
@@ -327,60 +325,60 @@ lang_url: missing-search-rechearce-fr.html
         align-items: center;
     }
 
-  .height-filter {
-    max-width: 650px;
-  }
+    .height-filter {
+        max-width: 650px;
+    }
 
-  .height-filter .height-control {
-    margin-bottom: 30px;
-  }
+    .height-filter .height-control {
+        margin-bottom: 30px;
+    }
 
-  .height-filter .height-value {
-    display: block;
-    font-weight: 700;
-    margin: 10px 0;
-  }
+    .height-filter .height-value {
+        display: block;
+        font-weight: 700;
+        margin: 10px 0;
+    }
 
-  .height-filter input[type="range"] {
-    display: block;
-    width: 100%;
-    min-height: 34px;
-    accent-color: #263f70;
-    cursor: pointer;
-    margin: 15px 0;
-  }
+    .height-filter input[type="range"] {
+        display: block;
+        width: 100%;
+        min-height: 34px;
+        accent-color: #263f70;
+        cursor: pointer;
+        margin: 15px 0;
+    }
 
-  .height-filter .height-endpoints {
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    margin-bottom: 15px;
-  }
+    .height-filter .height-endpoints {
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        margin-bottom: 15px;
+    }
 
-  .height-filter select {
-    display: block;
-    max-width: 100%;
-  }
+    .height-filter select {
+        display: block;
+        max-width: 100%;
+    }
 
-  .height-filter input[type="range"]:focus-visible,
-  .height-filter select:focus-visible {
-    outline: 3px solid #ffbf47;
-    outline-offset: 3px;
-  }
+    .height-filter input[type="range"]:focus-visible,
+    .height-filter select:focus-visible {
+        outline: 3px solid #ffbf47;
+        outline-offset: 3px;
+    }
 
-  .height-filter .height-instructions {
-    margin-bottom: 20px;
-  }
+    .height-filter .height-instructions {
+        margin-bottom: 20px;
+    }
 
-  /* First level: Minimum height and Maximum height */
-.re-height-level-1 {
-    margin-left: 20px;
-}
+    /* First level: Minimum height and Maximum height */
+    .re-height-level-1 {
+        margin-left: 10px;
+    }
 
-/* Second level: Choose minimum/maximum height */
-.re-height-level-2 {
-    margin-left: 40px;
-}
+    /* Second level: Choose minimum/maximum height */
+    .re-height-level-2 {
+        margin-left: 20px;
+    }
 
     .results {
         display: flex;
@@ -424,8 +422,8 @@ lang_url: missing-search-rechearce-fr.html
         gap: 16px;
         align-items: start;
     }
- 
-        .result-body-orig {
+
+    .result-body-orig {
         display: grid;
         grid-template-columns: 220px 1fr;
         gap: 1rem;
@@ -462,35 +460,33 @@ lang_url: missing-search-rechearce-fr.html
         text-decoration: underline;
     }
 
-.result-content .dl-horizontal dt {
-    width: 110px;
-    text-align: left;
-    font-weight: 700;
-}
+    .result-content .dl-horizontal dt {
+        width: 110px;
+        text-align: left;
+        font-weight: 700;
+    }
 
-.result-content .dl-horizontal dd {
-    margin-left: 120px;
-}
+    .result-content .dl-horizontal dd {
+        margin-left: 120px;
+    }
 
-.result-content .dl-horizontal dd,
-.result-content .dl-horizontal dt {
-    border-bottom: 0;
-}
-
-
+    .result-content .dl-horizontal dd,
+    .result-content .dl-horizontal dt {
+        border-bottom: 0;
+    }
 
     .meta {
         margin: 10px 0 0;
     }
 
     .meta li {
-    font-size: 0.88em;
-    color: black;
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    line-height: 1.4;
-    max-width: none;
+        font-size: 0.88em;
+        color: black;
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        line-height: 1.4;
+        max-width: none;
         margin-bottom: .5rem;
     }
 
@@ -499,24 +495,24 @@ lang_url: missing-search-rechearce-fr.html
     }
 
     .meta-dl {
-    margin: 0;
-}
+        margin: 0;
+    }
 
-.meta-dl dt {
-    font-weight: 700;
-    margin: 0;
-    line-height: 1.3;
-}
+    .meta-dl dt {
+        font-weight: 700;
+        margin: 0;
+        line-height: 1.3;
+    }
 
-.meta-dl dd {
-    margin: 0 0 8px 0;
-    line-height: 1.3;
-}
+    .meta-dl dd {
+        margin: 0 0 8px 0;
+        line-height: 1.3;
+    }
 
-.meta-dl dt i {
-    width: 16px;
-    margin-right: 6px;
-}
+    .meta-dl dt i {
+        width: 16px;
+        margin-right: 6px;
+    }
 
     .icon {
         display: inline-block;
@@ -544,414 +540,378 @@ lang_url: missing-search-rechearce-fr.html
     </p>
 
     <section class="alert alert-info">
-     <h2 class="h4">Filtering</h2>
-     <p>Filtering on fields which only apply to missing persons, unidentified remains, or associated persons will exclude the other types of records from your results.</p>
+        <h2 class="h4">Filtering</h2>
+        <p>Filtering on fields which only apply to missing persons, unidentified remains, or associated persons will exclude the other types of records from your results.</p>
     </section>
-    
+
     <div class="row mrgn-tp-lg" id="re-page">
 
-        <div class="col-md-3 col-sm-4" id="re-sidebar">
-            <aside aria-labelledby="re-filters-heading" id="re-filters">
-                <h2 class="h4" id="re-filters-heading">Filter by</h2>
-                <p class="small mrgn-lft-md mrgn-tp-md">Select any of the following filters to narrow your search</p>
-                <details class="wp-filter-group">
-                    <summary class="wp-filter-group-toggle">
-                        <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Status</span>
-                    </summary>
-                    <fieldset>
-                        <legend class="wb-inv">Status</legend>
+        <div class="col-md-3" id="re-sidebar">
+            <h2 class="h6 news-filters-heading">Search</h2>
+            <aside aria-labelledby="news-filters-heading" id="news-filters">
+                <label for="btngrp-search2" class="wb-inv">Search</label>
 
-                        <div class="checkbox">
-                            <label><input data-filter="statusType" type="checkbox" value="Missing adult"><span class="cb-text">Missing adult</span></label>
-                        </div>
+                <div class="input-group">
+                    <input type="text" class="form-controls" id="btngrp-search2" placeholder="Search news" />
+                    <span class="input-group-btn">
+                        <button class="btn btn-danger" type="submit"><span class="glyphicon-search glyphicon"></span></button>
+                    </span>
+                </div>
 
-                        <div class="checkbox">
-                            <label><input data-filter="statusType" type="checkbox" value="Missing child"><span class="cb-text">Missing child</span></label>
-                        </div>
+                <div id="re-filters">
+                    <h2 class="h6 news-filters-heading">Filter by</h2>
+                    <p class="small mrgn-lft-md mrgn-tp-md">Select any of the following filters to narrow your search</p>
 
-                        <div class="checkbox">
-                            <label><input data-filter="statusType" type="checkbox" value="Unidentified remains"><span class="cb-text">Unidentified remains</span></label>
-                        </div>
+                    <details class="wp-filter-group">
+                        <summary class="wp-filter-group-toggle">
+                            <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i>
+                            <h3 class="h6 wp-filter-summary-label">Status</h3>
+                        </summary>
+                        <fieldset>
+                            <legend class="wb-inv">Status</legend>
 
-                        <div class="checkbox">
-                            <label><input data-filter="statusType" type="checkbox" value="Associated persons"><span class="cb-text">Associated persons</span></label>
-                        </div>
-                    </fieldset>
-                </details>
-                <details class="wp-filter-group">
-                    <summary class="wp-filter-group-toggle">
-                        <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span aria-level="3" class="wp-filter-summary-label" role="heading">Province or territory</span>
-                    </summary>
-                    <fieldset>
-                        <legend class="wb-inv">Province or territory</legend>
+                            <div class="checkbox">
+                                <label><input data-filter="statusType" type="checkbox" value="Missing adult"><span class="cb-text">Missing adult</span></label>
+                            </div>
 
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="Alberta"><span class="cb-text">Alberta</span></label>
-                        </div>
+                            <div class="checkbox">
+                                <label><input data-filter="statusType" type="checkbox" value="Missing child"><span class="cb-text">Missing child</span></label>
+                            </div>
 
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="British Columbia"><span class="cb-text">British Columbia</span></label>
-                        </div>
+                            <div class="checkbox">
+                                <label><input data-filter="statusType" type="checkbox" value="Unidentified remains"><span class="cb-text">Unidentified remains</span></label>
+                            </div>
 
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="Manitoba"><span class="cb-text">Manitoba</span></label>
-                        </div>
-
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="New Brunswick"><span class="cb-text">New Brunswick</span></label>
-                        </div>
-
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="Newfoundland and Labrador"><span class="cb-text">Newfoundland and Labrador</span></label>
-                        </div>
-
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="Northwest Territories"><span class="cb-text">Northwest Territories</span></label>
-                        </div>
-
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="Nova Scotia"><span class="cb-text">Nova Scotia</span></label>
-                        </div>
-
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="Nunavut"><span class="cb-text">Nunavut</span></label>
-                        </div>
-
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="Ontario"><span class="cb-text">Ontario</span></label>
-                        </div>
-
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="Prince Edward Island"><span class="cb-text">Prince Edward Island</span></label>
-                        </div>
-
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="Quebec"><span class="cb-text">Quebec</span></label>
-                        </div>
-
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="Saskatchewan"><span class="cb-text">Saskatchewan</span></label>
-                        </div>
-
-                        <div class="checkbox">
-                            <label><input data-filter="province" type="checkbox" value="Yukon"><span class="cb-text">Yukon</span></label>
-                        </div>
-                    </fieldset>
-                </details>
-                <details class="wp-filter-group">
-                    <summary class="wp-filter-group-toggle">
-                        <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Date last seen or date of discovery</span>
-                    </summary>
-                    <fieldset>
-                        <legend class="wb-inv">Date last seen or date of discovery</legend>
-
-                        <div>
-                            <p class="small">Missing persons or unidentified remains only</p>
-                        </div>
-                        <label class="re-select-label" for="date-occurrence-from">From</label><input data-column="0" class="re-input-text" id="date-occurrence-from" name="date-occurrence-from" type="date">
-                        <label class="re-select-label mrgn-tp-md" for="date-occurrence-to">To</label><input data-column="0" class="re-input-text" id="date-occurrence-to" name="date-occurrence-to" type="date">
-                    </fieldset>
-                </details>
-                <details class="wp-filter-group">
-                    <summary class="wp-filter-group-toggle">
-                        <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Age now</span>
-                    </summary>
-                    <fieldset>
-                        <legend class="wb-inv">Age now</legend>
-
-                        <div>
-                            <p class="small">Missing persons or unidentified remains only</p>
-                        </div>
-                        <label class="re-select-label" for="age-now-min">Minimum age</label><input data-column="0" class="re-input-text" id="age-now-min" name="age-now-min" type="number" min="0" max="120" inputmode="numeric">
-                        <label class="re-select-label mrgn-tp-md" for="age-now-max">Maximum age</label><input data-column="0" class="re-input-text" id="age-now-max" name="age-now-max" type="number" min="0" max="120" inputmode="numeric">
-                    </fieldset>
-                </details>
-                <details class="wp-filter-group">
-                    <summary class="wp-filter-group-toggle">
-                        <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Appearance</span>
-                    </summary>
-
-                    <div class="re-select-group">
-                        <label class="re-select-label" for="re-select-appearance-gender">Gender</label>
-                        <select class="re-select" id="re-select-appearance-gender" data-filter="appearance-gender">
-                            <option value="">All</option>
-                            <option value="Female">Female</option>
-                            <option value="Male">Male</option>
-                            <option value="Other">Other</option>
-                            <option value="Unknown">Unknown</option>
-                        </select>
-                    </div>
-
-                    <div class="re-select-group">
-                        <label class="re-select-label" for="re-select-appearance-biogroup">Bio group</label>
-                        <select class="re-select" id="re-select-appearance-biogroup" data-filter="appearance-biogroup">
-                            <option value="">All</option>
-                            <option value="Asian">Asian</option>
-                            <option value="Black">Black</option>
-                            <option value="East Indian">East Indian</option>
-                            <option value="Indigenous">Indigenous</option>
-                            <option value="Other">Other</option>
-                            <option value="Unknown">Unknown</option>
-                            <option value="White">White</option>
-                        </select>
-                    </div>
-
-                    <div class="re-select-group">
-                        <label class="re-select-label" for="re-select-appearance-eye-colour">Eye colour</label>
-                        <select class="re-select" id="re-select-appearance-eye-colour" data-filter="appearance-eye-colour">
-                            <option value="">All</option>
-                            <option value="Black">Black</option>
-                            <option value="Blue">Blue</option>
-                            <option value="Brown">Brown</option>
-                            <option value="Green">Green</option>
-                            <option value="Grey">Grey</option>
-                            <option value="Hazel">Hazel</option>
-                        </select>
-                    </div>
-
-                    <div class="re-select-group">
-                        <label class="re-select-label" for="re-select-appearance-appearance-hair-colour">Hair colour</label>
-                        <select class="re-select" id="re-select-appearance-appearance-hair-colour" data-filter="appearance-appearance-hair-colour">
-                            <option value="">All</option>
-                            <option value="Auburn">Auburn</option>
-                            <option value="Bald">Bald</option>
-                            <option value="Black">Black</option>
-                            <option value="Blonde">Blonde</option>
-                            <option value="Brown">Brown</option>
-                            <option value="Grey">Grey</option>
-                            <option value="Red">Red</option>
-                            <option value="White">White</option>
-                        </select>
-                    </div>
-                    
-                    <div class="re-select-group">
-                        <label class="re-select-label" for="re-select-appearance-appearance-hair-description">Hair description</label>
-                        <p class="small">Missing persons or unidentified remains only</p>
-                        <select class="re-select" id="re-select-appearance-appearance-hair-description" data-filter="appearance-appearance-hair-description">
-                            <option value="">All</option>
-                            <option value="Brush cut">Brush cut</option>
-                            <option value="Curly">Curly</option>
-                            <option value="Dyed">Dyed</option>
-                            <option value="Long">Long</option>
-                            <option value="Other">Other</option>
-                            <option value="Ponytail">Ponytail</option>
-                            <option value="Short">Short</option>
-                            <option value="Shoulder">Shoulder</option>
-                            <option value="Straight">Straight</option>
-                            <option value="Toupee/Wig">Toupee/Wig</option>
-                            <option value="Wavy">Wavy</option>
-                        </select>
-                    </div>
-                    
-                    <div class="re-select-group">
-                        <label class="re-select-label" for="re-select-appearance-appearance-teeth">Teeth</label>
-                        <p class="small">Missing persons or unidentified remains only</p>
-                        <select class="re-select" id="re-select-appearance-appearance-teeth" data-filter="appearance-appearance-teeth">
-                            <option value="">All</option>
-                            <option value="Braces">Braces</option>
-                            <option value="Crooked">Crooked</option>
-                            <option value="Crowded">Crowded</option>
-                            <option value="False">False</option>
-                            <option value="Gold visible">Gold visible</option>
-                            <option value="Good">Good</option>
-                            <option value="Other">Other</option>
-                            <option value="Protruding lowers">Protruding lowers</option>
-                            <option value="Protruding uppers">Protruding uppers</option>
-                            <option value="Retainers">Retainers</option>
-                            <option value="Stained">Stained</option>
-                            <option value="Visible decay">Visible decay</option>
-                            <option value="Visible missing">Visible missing</option>
-                            <option value="Visibly chipped">Visibly chipped</option>
-                        </select>
-                    </div>
-
-<div class="re-select-group">
-
-    <div class="re-select-label">
-        Height range
-    </div>
-
-    <p id="height-instructions" class="small">
-        Use the sliders or select a height from the dropdown lists.
-        Minimum height cannot exceed maximum height.
-    </p>
-
-    <!-- Minimum height -->
-    <div class="form-group height-control re-height-level-1">
-
-        <label for="minimum-height" class="re-input-text">
-            <strong>Minimum height</strong>
-        </label>
-
-        <output
-            id="minimum-height-output"
-            for="minimum-height"
-            class="height-value">
-            46 cm / 1 ft 6 in
-        </output>
-
-        <input
-            type="range"
-            id="minimum-height"
-            min="0"
-            max="11"
-            step="1"
-            value="0"
-            aria-describedby="height-instructions"
-            aria-valuetext="46 cm / 1 ft 6 in">
-
-        <div class="height-endpoints" aria-hidden="true">
-            <span>46 cm</span>
-            <span>213 cm</span>
-        </div>
-
-        <!-- Second indentation level -->
-        <div class="re-height-level-2">
-
-            <label
-                for="minimum-height-select"
-                class="re-input-text">
-                Choose minimum height
-            </label>
-
-            <select
-                id="minimum-height-select"
-                name="minimumHeight"
-                class="form-control">
-
-                <option value="46" selected>
-                    46 cm / 1 ft 6 in
-                </option>
-                <option value="61">
-                    61 cm / 2 ft 0 in
-                </option>
-                <option value="76">
-                    76 cm / 2 ft 6 in
-                </option>
-                <option value="91">
-                    91 cm / 3 ft 0 in
-                </option>
-                <option value="107">
-                    107 cm / 3 ft 6 in
-                </option>
-                <option value="122">
-                    122 cm / 4 ft 0 in
-                </option>
-                <option value="137">
-                    137 cm / 4 ft 6 in
-                </option>
-                <option value="152">
-                    152 cm / 5 ft 0 in
-                </option>
-                <option value="168">
-                    168 cm / 5 ft 6 in
-                </option>
-                <option value="183">
-                    183 cm / 6 ft 0 in
-                </option>
-                <option value="198">
-                    198 cm / 6 ft 6 in
-                </option>
-                <option value="213">
-                    213 cm / 7 ft 0 in
-                </option>
-
-            </select>
-
-        </div>
-
-    </div>
-
-    <!-- Maximum height -->
-    <div class="form-group height-control re-height-level-1">
-
-        <label for="maximum-height" class="re-input-text">
-            <strong>Maximum height</strong>
-        </label>
-
-        <output
-            id="maximum-height-output"
-            for="maximum-height"
-            class="height-value">
-            213 cm / 7 ft 0 in
-        </output>
-
-        <input
-            type="range"
-            id="maximum-height"
-            min="0"
-            max="11"
-            step="1"
-            value="11"
-            aria-describedby="height-instructions"
-            aria-valuetext="213 cm / 7 ft 0 in">
-
-        <div class="height-endpoints" aria-hidden="true">
-            <span>46 cm</span>
-            <span>213 cm</span>
-        </div>
-
-        <!-- Second indentation level -->
-        <div class="re-height-level-2">
-
-            <label
-                for="maximum-height-select"
-                class="re-input-text">
-                Choose maximum height
-            </label>
-
-            <select
-                id="maximum-height-select"
-                name="maximumHeight"
-                class="form-control">
-
-                <option value="46">
-                    46 cm / 1 ft 6 in
-                </option>
-                <option value="61">
-                    61 cm / 2 ft 0 in
-                </option>
-                <option value="76">
-                    76 cm / 2 ft 6 in
-                </option>
-                <option value="91">
-                    91 cm / 3 ft 0 in
-                </option>
-                <option value="107">
-                    107 cm / 3 ft 6 in
-                </option>
-                <option value="122">
-                    122 cm / 4 ft 0 in
-                </option>
-                <option value="137">
-                    137 cm / 4 ft 6 in
-                </option>
-                <option value="152">
-                    152 cm / 5 ft 0 in
-                </option>
-                <option value="168">
-                    168 cm / 5 ft 6 in
-                </option>
-                <option value="183">
-                    183 cm / 6 ft 0 in
-                </option>
-                <option value="198">
-                    198 cm / 6 ft 6 in
-                </option>
-                <option value="213" selected>
-                    213 cm / 7 ft 0 in
-                </option>
-
-            </select>
-
-        </div>
-
-    </div>
-
-</div>
-
+                            <div class="checkbox">
+                                <label><input data-filter="statusType" type="checkbox" value="Associated persons"><span class="cb-text">Associated persons</span></label>
+                            </div>
+                        </fieldset>
                     </details>
-                <button class="btn btn-default btn-block mrgn-tp-md" id="re-clear-filters" type="button">Clear filters</button>
+
+                    <details class="wp-filter-group">
+                        <summary class="wp-filter-group-toggle">
+                            <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span aria-level="3" class="wp-filter-summary-label" role="heading">Province or territory</span>
+                        </summary>
+                        <fieldset>
+                            <legend class="wb-inv">Province or territory</legend>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="Alberta"><span class="cb-text">Alberta</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="British Columbia"><span class="cb-text">British Columbia</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="Manitoba"><span class="cb-text">Manitoba</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="New Brunswick"><span class="cb-text">New Brunswick</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="Newfoundland and Labrador"><span class="cb-text">Newfoundland and Labrador</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="Northwest Territories"><span class="cb-text">Northwest Territories</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="Nova Scotia"><span class="cb-text">Nova Scotia</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="Nunavut"><span class="cb-text">Nunavut</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="Ontario"><span class="cb-text">Ontario</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="Prince Edward Island"><span class="cb-text">Prince Edward Island</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="Quebec"><span class="cb-text">Quebec</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="Saskatchewan"><span class="cb-text">Saskatchewan</span></label>
+                            </div>
+
+                            <div class="checkbox">
+                                <label><input data-filter="province" type="checkbox" value="Yukon"><span class="cb-text">Yukon</span></label>
+                            </div>
+                        </fieldset>
+                    </details>
+
+                    <details class="wp-filter-group">
+                        <summary class="wp-filter-group-toggle">
+                            <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Date last seen or date of discovery</span>
+                        </summary>
+                        <fieldset>
+                            <legend class="wb-inv">Date last seen or date of discovery</legend>
+
+                            <div>
+                                <p class="small">Missing persons or unidentified remains only</p>
+                            </div>
+                            <label class="re-select-label" for="date-occurrence-from">From</label><input data-column="0" class="re-input-text" id="date-occurrence-from" name="date-occurrence-from" type="date">
+                            <label class="re-select-label mrgn-tp-md" for="date-occurrence-to">To</label><input data-column="0" class="re-input-text" id="date-occurrence-to" name="date-occurrence-to" type="date">
+                        </fieldset>
+                    </details>
+
+                    <details class="wp-filter-group">
+                        <summary class="wp-filter-group-toggle">
+                            <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Age now</span>
+                        </summary>
+                        <fieldset>
+                            <legend class="wb-inv">Age now</legend>
+
+                            <div>
+                                <p class="small">Missing persons or unidentified remains only</p>
+                            </div>
+                            <label class="re-select-label" for="age-now-min">Minimum age</label><input data-column="0" class="re-input-text" id="age-now-min" name="age-now-min" type="number" min="0" max="120" inputmode="numeric">
+                            <label class="re-select-label mrgn-tp-md" for="age-now-max">Maximum age</label><input data-column="0" class="re-input-text" id="age-now-max" name="age-now-max" type="number" min="0" max="120" inputmode="numeric">
+                        </fieldset>
+                    </details>
+
+                    <details class="wp-filter-group">
+                        <summary class="wp-filter-group-toggle">
+                            <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Appearance</span>
+                        </summary>
+
+                        <div class="re-select-group">
+                            <label class="re-select-label" for="re-select-appearance-gender">Gender</label>
+                            <select class="re-select" id="re-select-appearance-gender" data-filter="appearance-gender">
+                                <option value="">All</option>
+                                <option value="Female">Female</option>
+                                <option value="Male">Male</option>
+                                <option value="Other">Other</option>
+                                <option value="Unknown">Unknown</option>
+                            </select>
+                        </div>
+
+                        <div class="re-select-group">
+                            <label class="re-select-label" for="re-select-appearance-biogroup">Bio group</label>
+                            <select class="re-select" id="re-select-appearance-biogroup" data-filter="appearance-biogroup">
+                                <option value="">All</option>
+                                <option value="Asian">Asian</option>
+                                <option value="Black">Black</option>
+                                <option value="East Indian">East Indian</option>
+                                <option value="Indigenous">Indigenous</option>
+                                <option value="Other">Other</option>
+                                <option value="Unknown">Unknown</option>
+                                <option value="White">White</option>
+                            </select>
+                        </div>
+
+                        <div class="re-select-group">
+                            <label class="re-select-label" for="re-select-appearance-eye-colour">Eye colour</label>
+                            <select class="re-select" id="re-select-appearance-eye-colour" data-filter="appearance-eye-colour">
+                                <option value="">All</option>
+                                <option value="Black">Black</option>
+                                <option value="Blue">Blue</option>
+                                <option value="Brown">Brown</option>
+                                <option value="Green">Green</option>
+                                <option value="Grey">Grey</option>
+                                <option value="Hazel">Hazel</option>
+                            </select>
+                        </div>
+
+                        <div class="re-select-group">
+                            <label class="re-select-label" for="re-select-appearance-appearance-hair-colour">Hair colour</label>
+                            <select class="re-select" id="re-select-appearance-appearance-hair-colour" data-filter="appearance-appearance-hair-colour">
+                                <option value="">All</option>
+                                <option value="Auburn">Auburn</option>
+                                <option value="Bald">Bald</option>
+                                <option value="Black">Black</option>
+                                <option value="Blonde">Blonde</option>
+                                <option value="Brown">Brown</option>
+                                <option value="Grey">Grey</option>
+                                <option value="Red">Red</option>
+                                <option value="White">White</option>
+                            </select>
+                        </div>
+
+                        <div class="re-select-group">
+                            <label class="re-select-label" for="re-select-appearance-appearance-hair-description">Hair description</label>
+                            <p class="small">Missing persons or unidentified remains only</p>
+                            <select class="re-select" id="re-select-appearance-appearance-hair-description" data-filter="appearance-appearance-hair-description">
+                                <option value="">All</option>
+                                <option value="Brush cut">Brush cut</option>
+                                <option value="Curly">Curly</option>
+                                <option value="Dyed">Dyed</option>
+                                <option value="Long">Long</option>
+                                <option value="Other">Other</option>
+                                <option value="Ponytail">Ponytail</option>
+                                <option value="Short">Short</option>
+                                <option value="Shoulder">Shoulder</option>
+                                <option value="Straight">Straight</option>
+                                <option value="Toupee/Wig">Toupee/Wig</option>
+                                <option value="Wavy">Wavy</option>
+                            </select>
+                        </div>
+
+                        <div class="re-select-group">
+                            <label class="re-select-label" for="re-select-appearance-appearance-teeth">Teeth</label>
+                            <p class="small">Missing persons or unidentified remains only</p>
+                            <select class="re-select" id="re-select-appearance-appearance-teeth" data-filter="appearance-appearance-teeth">
+                                <option value="">All</option>
+                                <option value="Braces">Braces</option>
+                                <option value="Crooked">Crooked</option>
+                                <option value="Crowded">Crowded</option>
+                                <option value="False">False</option>
+                                <option value="Gold visible">Gold visible</option>
+                                <option value="Good">Good</option>
+                                <option value="Other">Other</option>
+                                <option value="Protruding lowers">Protruding lowers</option>
+                                <option value="Protruding uppers">Protruding uppers</option>
+                                <option value="Retainers">Retainers</option>
+                                <option value="Stained">Stained</option>
+                                <option value="Visible decay">Visible decay</option>
+                                <option value="Visible missing">Visible missing</option>
+                                <option value="Visibly chipped">Visibly chipped</option>
+                            </select>
+                        </div>
+
+                        <div class="re-select-group">
+
+                            <div class="re-select-label">
+                                Height range
+                            </div>
+                            <p id="height-instructions" class="small">
+                                Use the sliders or select a height from the dropdown lists.
+                                Minimum height cannot exceed maximum height.
+                            </p>
+                            <!-- Minimum height -->
+
+                            <div class="form-group height-control re-height-level-1">
+                                <label for="minimum-height" class="re-input-text">
+                                    <strong>Minimum height</strong>
+                                </label>
+                                <output id="minimum-height-output" for="minimum-height" class="height-value">
+                                    46 cm / 1 ft 6 in
+                                </output>
+                                <input type="range" id="minimum-height" min="0" max="11" step="1" value="0" aria-describedby="height-instructions" aria-valuetext="46 cm / 1 ft 6 in">
+
+                                <div class="height-endpoints" aria-hidden="true">
+                                    <span>46 cm</span>
+                                    <span>213 cm</span>
+                                </div>
+                                <!-- Second indentation level -->
+
+                                <div class="re-height-level-2">
+                                    <label for="minimum-height-select" class="re-input-text">
+                                        Choose minimum height
+                                    </label>
+                                    <select id="minimum-height-select" name="minimumHeight" class="form-control">
+                                        <option value="46" selected>
+                                            46 cm / 1 ft 6 in
+                                        </option>
+                                        <option value="61">
+                                            61 cm / 2 ft 0 in
+                                        </option>
+                                        <option value="76">
+                                            76 cm / 2 ft 6 in
+                                        </option>
+                                        <option value="91">
+                                            91 cm / 3 ft 0 in
+                                        </option>
+                                        <option value="107">
+                                            107 cm / 3 ft 6 in
+                                        </option>
+                                        <option value="122">
+                                            122 cm / 4 ft 0 in
+                                        </option>
+                                        <option value="137">
+                                            137 cm / 4 ft 6 in
+                                        </option>
+                                        <option value="152">
+                                            152 cm / 5 ft 0 in
+                                        </option>
+                                        <option value="168">
+                                            168 cm / 5 ft 6 in
+                                        </option>
+                                        <option value="183">
+                                            183 cm / 6 ft 0 in
+                                        </option>
+                                        <option value="198">
+                                            198 cm / 6 ft 6 in
+                                        </option>
+                                        <option value="213">
+                                            213 cm / 7 ft 0 in
+                                        </option>
+                                    </select>
+                                </div>
+                            </div>
+                            <!-- Maximum height -->
+
+                            <div class="form-group height-control re-height-level-1">
+                                <label for="maximum-height" class="re-input-text">
+                                    <strong>Maximum height</strong>
+                                </label>
+                                <output id="maximum-height-output" for="maximum-height" class="height-value">
+                                    213 cm / 7 ft 0 in
+                                </output>
+                                <input type="range" id="maximum-height" min="0" max="11" step="1" value="11" aria-describedby="height-instructions" aria-valuetext="213 cm / 7 ft 0 in">
+
+                                <div class="height-endpoints" aria-hidden="true">
+                                    <span>46 cm</span>
+                                    <span>213 cm</span>
+                                </div>
+                                <!-- Second indentation level -->
+
+                                <div class="re-height-level-2">
+                                    <label for="maximum-height-select" class="re-input-text">
+                                        Choose maximum height
+                                    </label>
+                                    <select id="maximum-height-select" name="maximumHeight" class="form-control">
+                                        <option value="46">
+                                            46 cm / 1 ft 6 in
+                                        </option>
+                                        <option value="61">
+                                            61 cm / 2 ft 0 in
+                                        </option>
+                                        <option value="76">
+                                            76 cm / 2 ft 6 in
+                                        </option>
+                                        <option value="91">
+                                            91 cm / 3 ft 0 in
+                                        </option>
+                                        <option value="107">
+                                            107 cm / 3 ft 6 in
+                                        </option>
+                                        <option value="122">
+                                            122 cm / 4 ft 0 in
+                                        </option>
+                                        <option value="137">
+                                            137 cm / 4 ft 6 in
+                                        </option>
+                                        <option value="152">
+                                            152 cm / 5 ft 0 in
+                                        </option>
+                                        <option value="168">
+                                            168 cm / 5 ft 6 in
+                                        </option>
+                                        <option value="183">
+                                            183 cm / 6 ft 0 in
+                                        </option>
+                                        <option value="198">
+                                            198 cm / 6 ft 6 in
+                                        </option>
+                                        <option value="213" selected>
+                                            213 cm / 7 ft 0 in
+                                        </option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+                    <button class="btn btn-default btn-block mrgn-tp-md" id="re-clear-filters" type="button">Clear filters</button>
             </aside>
         </div>
 
@@ -963,37 +923,30 @@ lang_url: missing-search-rechearce-fr.html
                 <p aria-live="polite" id="re-count"><strong id="re-count-num">0</strong>&nbsp;<span id="re-count-text">cases found</span></p>
             </div>
             <ul aria-label="Cases" class="list-unstyled" id="re-grid">
-            
-<article class="result-card">
+                <article class="result-card">
 
-                <div class="result-header">Missing person</div>
+                    <div class="result-header">Missing person</div>
 
-                <div class="result-body">
+                    <div class="result-body">
 
-                    <div class="result-image">
-                        <img src="https://via.placeholder.com/220x170" alt="">
+                        <div class="result-image">
+                            <img src="https://via.placeholder.com/220x170" alt="">
+                        </div>
+
+                        <div class="result-content">
+                            <h3>
+                                <a href="#">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
+                            </h3>
+                            <ul class="meta">
+                                <li><strong>Born</strong> October 29, 1942</li>
+                                <li><strong>Missing since</strong> November 4, 1995</li>
+                                <li><strong>Missing from</strong> Kuuchisinivamiskahikan, QC</li>
+                            </ul>
+                        </div>
                     </div>
-
-                    <div class="result-content">
-                        <h3>
-                            <a href="#">AINSLIE LAFRAMBOISE, Bonnie Shirley</a>
-                        </h3>
-                        <ul class="meta">
-                            <li><strong>Born</strong> October 29, 1942</li>
-                            <li><strong>Missing since</strong> November 4, 1995</li>
-                            <li><strong>Missing from</strong> Kuuchisinivamiskahikan, QC</li>
-                        </ul>
-                    </div>
-                </div>
-            </article>
-        
-            
-            
-            
+                </article>
             </ul>
-
-
-                    <p id="re-no-results" style="display:none;">No cases match your current filters.</p>
+            <p id="re-no-results" style="display:none;">No cases match your current filters.</p>
 
             <nav aria-label="Pagination" class="rcmp-item-pagination" id="re-pagination">
 
@@ -1009,128 +962,127 @@ lang_url: missing-search-rechearce-fr.html
         </div>
     </div>
 </div>
-
 <script>
-(function () {
-    "use strict";
+    (function () {
+        "use strict";
 
-    const heights = [
-        { cm: 46, imperial: "1 ft 6 in" },
-        { cm: 61, imperial: "2 ft 0 in" },
-        { cm: 76, imperial: "2 ft 6 in" },
-        { cm: 91, imperial: "3 ft 0 in" },
-        { cm: 107, imperial: "3 ft 6 in" },
-        { cm: 122, imperial: "4 ft 0 in" },
-        { cm: 137, imperial: "4 ft 6 in" },
-        { cm: 152, imperial: "5 ft 0 in" },
-        { cm: 168, imperial: "5 ft 6 in" },
-        { cm: 183, imperial: "6 ft 0 in" },
-        { cm: 198, imperial: "6 ft 6 in" },
-        { cm: 213, imperial: "7 ft 0 in" }
-    ];
+        const heights = [
+            { cm: 46, imperial: "1 ft 6 in" },
+            { cm: 61, imperial: "2 ft 0 in" },
+            { cm: 76, imperial: "2 ft 6 in" },
+            { cm: 91, imperial: "3 ft 0 in" },
+            { cm: 107, imperial: "3 ft 6 in" },
+            { cm: 122, imperial: "4 ft 0 in" },
+            { cm: 137, imperial: "4 ft 6 in" },
+            { cm: 152, imperial: "5 ft 0 in" },
+            { cm: 168, imperial: "5 ft 6 in" },
+            { cm: 183, imperial: "6 ft 0 in" },
+            { cm: 198, imperial: "6 ft 6 in" },
+            { cm: 213, imperial: "7 ft 0 in" }
+        ];
 
-    const minimumSlider =
-        document.getElementById("minimum-height");
+        const minimumSlider =
+            document.getElementById("minimum-height");
 
-    const maximumSlider =
-        document.getElementById("maximum-height");
+        const maximumSlider =
+            document.getElementById("maximum-height");
 
-    const minimumSelect =
-        document.getElementById("minimum-height-select");
+        const minimumSelect =
+            document.getElementById("minimum-height-select");
 
-    const maximumSelect =
-        document.getElementById("maximum-height-select");
+        const maximumSelect =
+            document.getElementById("maximum-height-select");
 
-    const minimumOutput =
-        document.getElementById("minimum-height-output");
+        const minimumOutput =
+            document.getElementById("minimum-height-output");
 
-    const maximumOutput =
-        document.getElementById("maximum-height-output");
+        const maximumOutput =
+            document.getElementById("maximum-height-output");
 
-    function formatHeight(index) {
-        const height = heights[index];
+        function formatHeight(index) {
+            const height = heights[index];
 
-        return height.cm + " cm / " + height.imperial;
-    }
-
-    function findHeightIndex(cm) {
-        return heights.findIndex(function (height) {
-            return height.cm === Number(cm);
-        });
-    }
-
-    function updateHeight(source) {
-
-        let minimumIndex = Number(minimumSlider.value);
-        let maximumIndex = Number(maximumSlider.value);
-
-        if (source === "minimum-select") {
-            minimumIndex = findHeightIndex(minimumSelect.value);
+            return height.cm + " cm / " + height.imperial;
         }
 
-        if (source === "maximum-select") {
-            maximumIndex = findHeightIndex(maximumSelect.value);
+        function findHeightIndex(cm) {
+            return heights.findIndex(function (height) {
+                return height.cm === Number(cm);
+            });
         }
 
-        // Keep minimum height from exceeding maximum height.
-        if (minimumIndex > maximumIndex) {
+        function updateHeight(source) {
 
-            if (
-                source === "minimum-slider" ||
-                source === "minimum-select"
-            ) {
-                maximumIndex = minimumIndex;
-            } else {
-                minimumIndex = maximumIndex;
+            let minimumIndex = Number(minimumSlider.value);
+            let maximumIndex = Number(maximumSlider.value);
+
+            if (source === "minimum-select") {
+                minimumIndex = findHeightIndex(minimumSelect.value);
             }
 
+            if (source === "maximum-select") {
+                maximumIndex = findHeightIndex(maximumSelect.value);
+            }
+
+            // Keep minimum height from exceeding maximum height.
+            if (minimumIndex > maximumIndex) {
+
+                if (
+                    source === "minimum-slider" ||
+                    source === "minimum-select"
+                ) {
+                    maximumIndex = minimumIndex;
+                } else {
+                    minimumIndex = maximumIndex;
+                }
+
+            }
+
+            // Synchronize sliders.
+            minimumSlider.value = minimumIndex;
+            maximumSlider.value = maximumIndex;
+
+            // Synchronize dropdowns.
+            minimumSelect.value = heights[minimumIndex].cm;
+            maximumSelect.value = heights[maximumIndex].cm;
+
+            // Update displayed values.
+            minimumOutput.textContent =
+                formatHeight(minimumIndex);
+
+            maximumOutput.textContent =
+                formatHeight(maximumIndex);
+
+            // Update accessible slider values.
+            minimumSlider.setAttribute(
+                "aria-valuetext",
+                formatHeight(minimumIndex)
+            );
+
+            maximumSlider.setAttribute(
+                "aria-valuetext",
+                formatHeight(maximumIndex)
+            );
         }
 
-        // Synchronize sliders.
-        minimumSlider.value = minimumIndex;
-        maximumSlider.value = maximumIndex;
+        minimumSlider.addEventListener("input", function () {
+            updateHeight("minimum-slider");
+        });
 
-        // Synchronize dropdowns.
-        minimumSelect.value = heights[minimumIndex].cm;
-        maximumSelect.value = heights[maximumIndex].cm;
+        maximumSlider.addEventListener("input", function () {
+            updateHeight("maximum-slider");
+        });
 
-        // Update displayed values.
-        minimumOutput.textContent =
-            formatHeight(minimumIndex);
+        minimumSelect.addEventListener("change", function () {
+            updateHeight("minimum-select");
+        });
 
-        maximumOutput.textContent =
-            formatHeight(maximumIndex);
+        maximumSelect.addEventListener("change", function () {
+            updateHeight("maximum-select");
+        });
 
-        // Update accessible slider values.
-        minimumSlider.setAttribute(
-            "aria-valuetext",
-            formatHeight(minimumIndex)
-        );
+        // Set initial values.
+        updateHeight("initial");
 
-        maximumSlider.setAttribute(
-            "aria-valuetext",
-            formatHeight(maximumIndex)
-        );
-    }
-
-    minimumSlider.addEventListener("input", function () {
-        updateHeight("minimum-slider");
-    });
-
-    maximumSlider.addEventListener("input", function () {
-        updateHeight("maximum-slider");
-    });
-
-    minimumSelect.addEventListener("change", function () {
-        updateHeight("minimum-select");
-    });
-
-    maximumSelect.addEventListener("change", function () {
-        updateHeight("maximum-select");
-    });
-
-    // Set initial values.
-    updateHeight("initial");
-
-})();
+    })();
 </script>

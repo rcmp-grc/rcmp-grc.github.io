@@ -81,7 +81,7 @@ font-size: 1.2em;
 .input-group	{
 margin: 18px 12px;	   
 .input-group-radio	{
-margin: 9px 9px;	 	
+margin: 10px 5px;	 	
 }
 </style>
 <div class="panel panel-default">

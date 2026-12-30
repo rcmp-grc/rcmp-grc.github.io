@@ -144,14 +144,12 @@ custom_css: /assets/css/careers.css
       <p>Information for procurement of security equipment items and for using the Supply Arrangement.</p>
     </section>
 </div>
-<div class="row">
   <div class="col-md-4">
     <section class="gc-drmt">
       <h2 class="h5" data-emptytext="Media"><a href="https://rcmp-grc.github.io/equipment-equipement/test-en.html">Custom testing</a></h2>
       <p>Find information how to submit a custom testing request.</p>
     </section>
 </div>
-<div class="row">
   <div class="col-md-4">
     <section class="gc-drmt">
       <h2 class="h5" data-emptytext="Media"><a href="#">Links</a></h2>

@@ -158,6 +158,7 @@ custom_css: /assets/css/careers.css
       <p>Find technical and other information on security standards and procurement.</p>
     </section>
 </div>
+</div>
 <div class="row">
   <div class="col-md-4">
     <section class="gc-drmt">

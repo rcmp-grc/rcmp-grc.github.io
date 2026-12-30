@@ -180,170 +180,86 @@ custom_css: /assets/css/careers.css
 		<h2 class="h6 news-filters-heading">Filter by</h2>
 		<p class="small mrgn-lft-md mrgn-tp-md">Select any of the following filters to narrow your search</p>	
 	    <details class="wp-filter-group">
-        <summary class="wp-filter-group-toggle"><i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span aria-level="3" class="wp-filter-summary-label" role="heading">Topic</span></summary>
+        <summary class="wp-filter-group-toggle"><i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span aria-level="3" class="wp-filter-summary-label" role="heading">Storage</span></summary>
 		<fieldset>	
-          <legend class="wb-inv">Topic</legend>
+          <legend class="wb-inv">Storage</legend>
           <div class="checkbox">
-            <label><input data-filter="category" type="checkbox" value="Assault"><span class="cb-text">Assault</span></label>
+            <label><input data-filter="category" type="checkbox" value="Assault"><span class="cb-text">List of storage equipment</span></label>
           </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="National security"><span class="cb-text">National security</span></label>
+          <label><input data-filter="category" type="checkbox" value="National security"><span class="cb-text">Storage equipment archived</span></label>
 		  </div>
           <div class="checkbox">
-            <label><input data-filter="category" type="checkbox" value="Break and Enter"><span class="cb-text">Break and enter</span></label>
+            <label><input data-filter="category" type="checkbox" value="Break and Enter"><span class="cb-text">Selection table: utility padlocks</span></label>
           </div>
           <div class="checkbox">
-            <label><input data-filter="category" type="checkbox" value="Disturbance"><span class="cb-text">Disturbance</span></label>
+            <label><input data-filter="category" type="checkbox" value="Disturbance"><span class="cb-text">Selection table: containers for valuables</span></label>
           </div>
 			<div class="checkbox">
-            <label><input data-filter="category" type="checkbox" value="Emergency"><span class="cb-text">Emergency</span></label>
+            <label><input data-filter="category" type="checkbox" value="Emergency"><span class="cb-text">Guide: Lock up requirements</span></label>
           </div>
           <div class="checkbox">
-            <label><input data-filter="category" type="checkbox" value="Homicide"><span class="cb-text">Homicide</span></label>
+            <label><input data-filter="category" type="checkbox" value="Homicide"><span class="cb-text">Guide: mobile shelving retrofit (G1-028)</span></label>
           </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Human trafficking"><span class="cb-text">Human trafficking</span></label>
+          <label><input data-filter="category" type="checkbox" value="Human trafficking"><span class="cb-text">General info: types of security containers</span></label>
 		  </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Illicit drugs"><span class="cb-text">Illicit drugs</span></label>
+          <label><input data-filter="category" type="checkbox" value="Illicit drugs"><span class="cb-text">General info: security containers</span></label>
 		  </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Missing persons"><span class="cb-text">Missing persons</span></label>
+          <label><input data-filter="category" type="checkbox" value="Missing persons"><span class="cb-text">General info: padlocks</span></label>
 		  </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Organized crime"><span class="cb-text">Organized crime</span></label>
+          <label><input data-filter="category" type="checkbox" value="Organized crime"><span class="cb-text">General info: combination locks</span></label>
 		  </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Property damage"><span class="cb-text">Property damage</span></label>
+          <label><input data-filter="category" type="checkbox" value="Property damage"><span class="cb-text">General info: decommissioning security containers</span></label>
 		  </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Public interest"><span class="cb-text">Public interest</span></label>
-		  </div>
-		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Theft"><span class="cb-text">Theft</span></label>
-		  </div>
-		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Traffic"><span class="cb-text">Traffic</span></label>
-		  </div>
-		   <div class="checkbox">
-           <label><input data-filter="category" type="checkbox" value="Wanted persons"><span class="cb-text">Wanted persons</span></label>
-		 </div>
-		<div class="checkbox">
-        <label><input data-filter="category" type="checkbox" value="Weapons"><span class="cb-text">Weapons</span></label>
-		</div>	
+          <label><input data-filter="category" type="checkbox" value="Public interest"><span class="cb-text">General info: laptock locking cables</span></label>
+		  </div>	
 		</fieldset>
 	  </details>
 		<details class="wp-filter-group">
         <summary class="wp-filter-group-toggle">
-           <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Province or territories</span>
+           <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Destruction</span>
         </summary>
 			<fieldset>
-          <legend class="wb-inv">Territory or province</legend>
+          <legend class="wb-inv">Destruction</legend>
             <div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="Alberta"><span class="cb-text">Alberta</span></label>
+            <label><input data-filter="destruction" type="checkbox" value="List of destruction equipment"><span class="cb-text">List of destruction equipment</span></label>
           </div>
 				<div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="British Columbia"><span class="cb-text">British Columbia</span></label>
+            <label><input data-filter="destruction" type="checkbox" value="Destruction equipment archived"><span class="cb-text">Destruction equipment archived</span></label>
           </div>
 			<div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="Manitoba"><span class="cb-text">Manitoba</span></label>
-          </div>
-				<div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="New Brunswick"><span class="cb-text">New Brunswick</span></label>
-          </div>
-		  <div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="Newfoundland and Labrador"><span class="cb-text">Newfoundland and Labrador</span></label>
-          </div>
- <div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="Northwest Territories"><span class="cb-text">Northwest Territories</span></label>
-          </div>
-		  <div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="Nova Scotia"><span class="cb-text">Nova Scotia</span></label>
-          </div>
-<div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="Nunavut"><span class="cb-text">Nunavut</span></label>
-          </div>
-		  <div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="Ontario"><span class="cb-text">Ontario</span></label>
-          </div>
-		  <div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="Prince Edward Island"><span class="cb-text">Prince Edward Island</span></label>
-          </div>
-		  <div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="Quebec"><span class="cb-text">Quebec</span></label>
-          </div>
-<div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="Saskatchewan"><span class="cb-text">Saskatchewan</span></label>
-          </div>
-<div class="checkbox">
-            <label><input data-filter="territory" type="checkbox" value="Yukon"><span class="cb-text">Yukon</span></label>
-          </div>
+            <label><input data-filter="destruction" type="checkbox" value="Destruction equipment selection guide"><span class="cb-text">Destruction equipment selection guide</span></label>
+          </div>    
 			</fieldset>
 </details>
 <details class="wp-filter-group">
         <summary class="wp-filter-group-toggle">
-           <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">National, divisional, regional policing</span>
+           <i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Transport and transmittal</span>
         </summary>
 			<fieldset>
-		    <legend class="wb-inv">National, divisional, regional policing</legend>
+		    <legend class="wb-inv">Transport and transmittal</legend>
 		<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="National Headquarters"><span class="cb-text">National Headquarters</span></label>
+            <label><input data-filter="transport and transmittal" type="checkbox" value="List of equipment<"><span class="cb-text">List of equipment</span></label>
           </div>
 <div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Alberta RCMP"><span class="cb-text">Alberta RCMP</span></label>
+            <label><input data-filter="transport and transmittal" type="checkbox" value="Equipment archived"><span class="cb-text">Equipment archived</span></label>
           </div>
 			<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="British Columbia RCMP"><span class="cb-text">British Columbia RCMP</span></label>
-          </div>	
- <div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Manitoba RCMP"><span class="cb-text">Manitoba RCMP</span></label>
+            <label><input data-filter="transport and transmittal" type="checkbox" value="High security carrier service guide"><span class="cb-text">High security carrier service guide</span></label>
           </div>
-<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="New Brunswick RCMP"><span class="cb-text">New Brunswick RCMP</span></label>
-          </div>
-<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Newfoundland and Labrador RCMP"><span class="cb-text">Newfoundland and Labrador RCMP</span></label>
-          </div>
-<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Northwest Territories RCMP"><span class="cb-text">Northwest Territories RCMP</span></label>
-          </div>
-<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Nova Scotia RCMP"><span class="cb-text">Nova Scotia RCMP</span></label>
-          </div>
-<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Nunavut RCMP"><span class="cb-text">Nunavut RCMP</span></label>
-          </div>
-<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Prince Edward Island RCMP"><span class="cb-text">Prince Edward Island RCMP</span></label>
-          </div>
-<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="RCMP Depot"><span class="cb-text">RCMP Depot</span></label>
-          </div>
-<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Saskatchewan RCMP"><span class="cb-text">Saskatchewan RCMP</span></label>
-          </div>
-			<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Yukon RCMP"><span class="cb-text">Yukon RCMP</span></label>
-          </div>
-			<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Central Region"><span class="cb-text">Central Region</span></label>
-          </div>	
-<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Eastern Region"><span class="cb-text">Eastern Region</span></label>
-          </div>
-<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Northwest Region"><span class="cb-text">Northwest Region</span></label>
-          </div>
-			<div class="checkbox">
-            <label><input data-filter="region" type="checkbox" value="Pacific Region"><span class="cb-text">Pacific Region</span></label>
-          </div>	
 		 </fieldset>
       </details>	
 		<details class="wp-filter-group">
-        <summary class="wp-filter-group-toggle"><i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Publish date</span>
+        <summary class="wp-filter-group-toggle"><i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Approved date</span>
         </summary>
 			<fieldset>
-			 <legend class="wb-inv">Publish date</legend>
+			 <legend class="wb-inv">Approved date</legend>
 			 <div><p class="small">For example, 2005, 21/11/2014, May 27, 2024</p></div>
              <label class="re-select-label" for="dt_mindate">Before</label><input data-column="0" class="re-input-text" id="dt_mindate" name="dt_mindate" type="text"> 
 			 <label class="re-select-label mrgn-tp-md" for="dt_maxdate">After</label><input data-column="0" class="re-input-text" id="dt_maxdate" name="dt_maxdate" type="text">
@@ -353,10 +269,10 @@ custom_css: /assets/css/careers.css
 	</aside>
 	</div>
   <div class="col-md-9" id="wp-results-col">
-	  <h2 class="wb-inv">List of news</h2>
+	  <h2 class="wb-inv">List of security equipment items</h2>
      <div aria-label="Active filters" aria-live="polite" id="news-active-filters" role="status"></div> 
      <div id="wp-toolbar">
-     <p id="news-count" aria-live="polite"><strong id="news-count-num">0</strong>&nbsp;news and communications items found</p>
+     <p id="news-count" aria-live="polite"><strong id="news-count-num">0</strong>&nbsp;security equipment items found</p>
       <div id="wp-sort">
         <label for="news-sort-select">Sort by:</label>
         <select aria-label="Sort profiles" id="news-sort-select">
@@ -383,7 +299,7 @@ custom_css: /assets/css/careers.css
       </div>
     </nav>
 	  </div>
-</div> 
+</div>  
 <script>
 	(function () {
   'use strict';

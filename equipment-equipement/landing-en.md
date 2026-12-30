@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Security equipment guide
+title: SEG landing page
 description: My page description
 date_modified: 2026-12-30
 lang: en
@@ -116,32 +116,53 @@ custom_css: /assets/css/careers.css
    border-radius: 0;
 }		
 </style>
-<p>Access the most recent 1000&nbsp;RCMP news and communications.</p>
+<p>This guide was developed to provide security staff and office managers in government institutions with prcatical advice on physical security equipment and measures required for the protection of assets.</p>
 <div class="row mrgn-bttm-md">
   <div class="col-md-4">
     <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Executive"><a href="/en/news/comm-en.html">Read communications from our executive</a></h2>
-      <p>News shared by the leaders of the RCMP across Canada</p>
+      <h2 class="h5" data-emptytext="Executive"><a href="https://rcmp-grc.github.io/equipment-equipement/protection-en.html">Protection of information</a></h2>
+      <p>Locate equipment approved for storage, destruction, or transport and transmittal of protected information.</p>
     </section>
   </div>
 	<div class="col-md-4">
     <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Feeds"><a href="https://rcmp-grc.github.io/news-nouvelles/advanced-avance-en.html">Advanced search</a></h2>
-      <p>Search all news and communication</p>
+      <h2 class="h5" data-emptytext="Feeds"><a href="https://rcmp-grc.github.io/equipment-equipement/news-nouvelles-en.html">News and bulletins</a></h2>
+      <p>Search all news and bulletins</p>
     </section>
   </div>
 	<div class="col-md-4">
     <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Feeds"><a href="https://rcmp-grc.github.io/news-nouvelles/feeds-fils-en.html">Access news feeds</a></h2>
-      <p>RCMP news feeds by division, Federal Policing regions, National Headquarters and topics</p>
+      <h2 class="h5" data-emptytext="Feeds"><a href="https://rcmp-grc.github.io/equipment-equipement/guides-en.html">Guides</a></h2>
+      <p>Background information of the security guides.</p>
     </section>
   </div>
 </div>
 <div class="row">
   <div class="col-md-4">
     <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Media"><a href="#">Contact media relations</a></h2>
-      <p>Contact information for the media relations office in the divisions, Federal Policing regions and at National Headquarters</p>
+      <h2 class="h5" data-emptytext="Media"><a href="https://rcmp-grc.github.io/equipment-equipement/procurement-en.html">Procurement</a></h2>
+      <p>Information for procurement of security equipment items and for using the Supply Arrangement.</p>
+    </section>
+</div>
+<div class="row">
+  <div class="col-md-4">
+    <section class="gc-drmt">
+      <h2 class="h5" data-emptytext="Media"><a href="https://rcmp-grc.github.io/equipment-equipement/test-en.html">Custom testing</a></h2>
+      <p>Find information how to obtain custom testing requests.</p>
+    </section>
+</div>
+<div class="row">
+  <div class="col-md-4">
+    <section class="gc-drmt">
+      <h2 class="h5" data-emptytext="Media"><a href="#">Links</a></h2>
+      <p>Find technical and other information on security standards and procurement.</p>
+    </section>
+</div>
+<div class="row">
+  <div class="col-md-4">
+    <section class="gc-drmt">
+      <h2 class="h5" data-emptytext="Media"><a href="#">Contact us</a></h2>
+      <p>Contact information for Department Security Representatives and Security Equipment Coordinators.</p>
     </section>
 </div>
 </div>

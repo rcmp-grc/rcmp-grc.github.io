@@ -2,7 +2,7 @@
 layout: default
 title: SEG landing page
 description: My page description
-date_modified: 2026-12-30
+date_modified: 2026-12-31
 lang: en
 lang_url: landing-fr.html
 author:
@@ -120,58 +120,19 @@ custom_css: /assets/css/careers.css
 <div class="row mrgn-bttm-md">
   <div class="col-md-4">
     <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Executive"><a href="https://rcmp-grc.github.io/equipment-equipement/protection-en.html">Protection of information</a></h2>
+      <h2 class="h5" data-emptytext="Protection"><a href="https://rcmp-grc.github.io/equipment-equipement/protection-en.html">Protection of information</a></h2>
       <p>Locate equipment approved for storage, destruction, or transport and transmittal of protected information.</p>
     </section>
   </div>
-	<div class="col-md-4">
-    <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Feeds"><a href="https://rcmp-grc.github.io/equipment-equipement/news-nouvelles-en.html">News and bulletins</a></h2>
-      <p>Search all news and bulletins</p>
-    </section>
-  </div>
-	<div class="col-md-4">
-    <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Feeds"><a href="https://rcmp-grc.github.io/equipment-equipement/guides-en.html">Guides</a></h2>
-      <p>Background information of the security guides.</p>
-    </section>
-  </div>
 </div>
-<div class="row">
-  <div class="col-md-4">
-    <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Media"><a href="https://rcmp-grc.github.io/equipment-equipement/procurement-en.html">Procurement</a></h2>
-      <p>Information for procurement of security equipment items and for using the Supply Arrangement.</p>
-    </section>
-</div>
-  <div class="col-md-4">
-    <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Media"><a href="https://rcmp-grc.github.io/equipment-equipement/test-en.html">Custom testing</a></h2>
-      <p>Find information how to submit a custom testing request.</p>
-    </section>
-</div>
-  <div class="col-md-4">
-    <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Media"><a href="#">Links</a></h2>
-      <p>Find technical and other information on security standards and procurement.</p>
-    </section>
-</div>
-</div>
-<div class="row">
-  <div class="col-md-4">
-    <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Media"><a href="#">Contact us</a></h2>
-      <p>Contact information for Department Security Representatives and Security Equipment Coordinators.</p>
-    </section>
-</div>
-</div>
+
 <div class="row mrgn-tp-lg" id="re-page">
 	<div class="col-md-3" id="re-sidebar">
 	<h2 class="h6 news-filters-heading">Search</h2>	
     <aside aria-labelledby="news-filters-heading" id="news-filters"> 	 
     <label for="btngrp-search2" class="wb-inv">Search</label>
   <div class="input-group">
-    <input type="text" class="form-controls" id="btngrp-search2" placeholder="Search news" />
+    <input type="text" class="form-controls" id="btngrp-search2" placeholder="Search security equipment" />
     <span class="input-group-btn">
      <button class="btn btn-danger" type="submit"><span class="glyphicon-search glyphicon"></span></button>
     </span>
@@ -193,31 +154,31 @@ custom_css: /assets/css/careers.css
             <label><input data-filter="category" type="checkbox" value="Break and Enter"><span class="cb-text">Selection table: utility padlocks</span></label>
           </div>
           <div class="checkbox">
-            <label><input data-filter="category" type="checkbox" value="Disturbance"><span class="cb-text">Selection table: containers for valuables</span></label>
+            <label><input data-filter="category" type="checkbox" value="Selection table: containers for valuables"><span class="cb-text">Selection table: containers for valuables</span></label>
           </div>
 			<div class="checkbox">
-            <label><input data-filter="category" type="checkbox" value="Emergency"><span class="cb-text">Guide: Lock up requirements</span></label>
+            <label><input data-filter="category" type="checkbox" value="Guide: Lock up requirements"><span class="cb-text">Guide: Lock up requirements</span></label>
           </div>
           <div class="checkbox">
-            <label><input data-filter="category" type="checkbox" value="Homicide"><span class="cb-text">Guide: mobile shelving retrofit (G1-028)</span></label>
+            <label><input data-filter="category" type="checkbox" value="Guide: mobile shelving retrofit"><span class="cb-text">Guide: mobile shelving retrofit (G1-028)</span></label>
           </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Human trafficking"><span class="cb-text">General info: types of security containers</span></label>
+          <label><input data-filter="category" type="checkbox" value="General info: types of security containers"><span class="cb-text">General info: types of security containers</span></label>
 		  </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Illicit drugs"><span class="cb-text">General info: security containers</span></label>
+          <label><input data-filter="category" type="checkbox" value="General info: security containers"><span class="cb-text">General info: security containers</span></label>
 		  </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Missing persons"><span class="cb-text">General info: padlocks</span></label>
+          <label><input data-filter="category" type="checkbox" value="General info: padlocks"><span class="cb-text">General info: padlocks</span></label>
 		  </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Organized crime"><span class="cb-text">General info: combination locks</span></label>
+          <label><input data-filter="category" type="checkbox" value="General info: combination locks"><span class="cb-text">General info: combination locks</span></label>
 		  </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Property damage"><span class="cb-text">General info: decommissioning security containers</span></label>
+          <label><input data-filter="category" type="checkbox" value="General info: decommissioning security containers"><span class="cb-text">General info: decommissioning security containers</span></label>
 		  </div>
 		  <div class="checkbox">
-          <label><input data-filter="category" type="checkbox" value="Public interest"><span class="cb-text">General info: laptock locking cables</span></label>
+          <label><input data-filter="category" type="checkbox" value="General info: laptock locking cables"><span class="cb-text">General info: laptock locking cables</span></label>
 		  </div>	
 		</fieldset>
 	  </details>
@@ -282,7 +243,7 @@ custom_css: /assets/css/careers.css
 	  </div>
 	</div>
     <div aria-label="News" id="news-grid" role="list"></div>
-    <p id="news-no-results">No news or communications match your current filters.</p>
+    <p id="news-no-results">No security equipment items match your current filters.</p>
    <nav aria-label="Pagination" class="rcmp-item-pagination" id="rcmp-content-page">
       <div class="rcmp-item-pagination__prev" id="news-prev-wrap">
         <button aria-label="Previous page" class="rcmp-item-pagination__link" id="news-prev" type="button">

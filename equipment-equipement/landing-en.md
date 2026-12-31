@@ -118,6 +118,7 @@ custom_css: /assets/css/careers.css
 </style>
 <p>This guide was developed to provide security staff and office managers in government institutions with prcatical advice on physical security equipment and measures required for the protection of assets.</p>
 <p>Locate equipment approved for storage, destruction, or transport and transmittal of protected information.</p>
+
 <div class="row mrgn-tp-lg" id="re-page">
 	<div class="col-md-3" id="re-sidebar">
 	<h2 class="h6 news-filters-heading">Search</h2>	
@@ -213,6 +214,16 @@ custom_css: /assets/css/careers.css
         </summary>
 			<fieldset>
 			 <legend class="wb-inv">Approved date</legend>
+			 <div><p class="small">For example, 2005, 21/11/2014, May 27, 2024</p></div>
+             <label class="re-select-label" for="dt_mindate">Before</label><input data-column="0" class="re-input-text" id="dt_mindate" name="dt_mindate" type="text"> 
+			 <label class="re-select-label mrgn-tp-md" for="dt_maxdate">After</label><input data-column="0" class="re-input-text" id="dt_maxdate" name="dt_maxdate" type="text">
+			</fieldset>
+		</details>
+        		<details class="wp-filter-group">
+        <summary class="wp-filter-group-toggle"><i aria-hidden="true" class="fa-solid fa-chevron-down wp-filter-chevron"></i><span class="wp-filter-summary-label">Archived date</span>
+        </summary>
+			<fieldset>
+			 <legend class="wb-inv">Archived date</legend>
 			 <div><p class="small">For example, 2005, 21/11/2014, May 27, 2024</p></div>
              <label class="re-select-label" for="dt_mindate">Before</label><input data-column="0" class="re-input-text" id="dt_mindate" name="dt_mindate" type="text"> 
 			 <label class="re-select-label mrgn-tp-md" for="dt_maxdate">After</label><input data-column="0" class="re-input-text" id="dt_maxdate" name="dt_maxdate" type="text">

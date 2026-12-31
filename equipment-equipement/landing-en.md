@@ -117,15 +117,7 @@ custom_css: /assets/css/careers.css
 }		
 </style>
 <p>This guide was developed to provide security staff and office managers in government institutions with prcatical advice on physical security equipment and measures required for the protection of assets.</p>
-<div class="row mrgn-bttm-md">
-  <div class="col-md-4">
-    <section class="gc-drmt">
-      <h2 class="h5" data-emptytext="Protection"><a href="https://rcmp-grc.github.io/equipment-equipement/protection-en.html">Protection of information</a></h2>
-      <p>Locate equipment approved for storage, destruction, or transport and transmittal of protected information.</p>
-    </section>
-  </div>
-</div>
-
+<p>Locate equipment approved for storage, destruction, or transport and transmittal of protected information.</p>
 <div class="row mrgn-tp-lg" id="re-page">
 	<div class="col-md-3" id="re-sidebar">
 	<h2 class="h6 news-filters-heading">Search</h2>	
